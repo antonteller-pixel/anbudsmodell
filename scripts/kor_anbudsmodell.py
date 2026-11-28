@@ -11,12 +11,13 @@ warnings.filterwarnings('ignore')
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 from anbud.model import Model
 from anbud.model_v3 import ModelV3
+from anbud.model_v4 import ModelV4
 import json
 from anbud import export
 
 cfg = sys.argv[1] if len(sys.argv) > 1 else 'projekt/bergkristallen2/config.json'
 out = os.path.join(os.path.dirname(cfg), 'ut' + ('_' + os.path.basename(cfg)[7:-5] if os.path.basename(cfg).startswith('config_') else ''))
-m = (ModelV3 if json.load(open(cfg)).get('modell') == 'v3' else Model)(cfg).run()
+m = {'v3': ModelV3, 'v4': ModelV4}.get(json.load(open(cfg)).get('modell'), Model)(cfg).run()
 df, sm, st, ar = export.write_tables(m, out)
 export.write_report(m, df, sm, st, out)
 export.write_plots(m, out)

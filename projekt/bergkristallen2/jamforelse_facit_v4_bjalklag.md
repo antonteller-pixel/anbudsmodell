@@ -1,0 +1,39 @@
+# Bergkristallen 2: bjälklag v4 jämfört med facit
+
+v4 (`config_v4.json`, `anbud/model_v4.py`) är byggd blint från samma A-ritningar. Bara bjälklagsindelningen och bärningen av podiebjälklaget är omgjorda; väggar, balkonger och fasader är som i v3. Reglerna är lärda av hur konstruktören har delat in plattbärlag och HDF i facit. Inga mängder är kopierade.
+
+## Lärdomar ur facit (generella regler)
+- **Plattorna ligger i fält mellan bärlinjer.** Varje rum mellan bärande väggar är ett fält. Plattorna läggs raka och parallella med kortast spann. Typiskt spann är 6,1 m (lägenhetsdjup), och längsta platta i facit är 8,0 m.
+- **Korridorer** får plattor på 2,4 m som spänner tvärs över korridoren (spann 1,6 m), inte långa plattor längs den.
+- **Bredder:** 73 % av plattorna är 2,4 m. Passbitarna ligger i fältets ena kant och är 1,2–2,1 m breda.
+- **Podiebjälklaget** följer inom huskropparna samma indelning som bostadsplanen ovanför. Väggarna bärs av balk eller plattan.
+- **Gården** har HDF 1,2 m med spann upp till 8,9 m. HDF:en är upplagd på husens fasadlinjer, förlängda över gården, och på podiets fasad och väggar. Där spannen är kortare används plattbärlag.
+- **Hiss- och trapphål** lämnas öppna.
+
+## Ändrat i v4
+1. **Fält:** fälten bildas av bärande väggar (väggelementen plus A-27B-linjer och svarta fyllningar direkt ur ritningen). Dörrhål sluts. Väggstumpar och små pelare inne i ett fält bryter inte plattorna.
+2. **Riktning:** byggnadens huvudriktningar (0°/90° och 27°/117°) tas ur konturen. Varje fält får riktningen från sina egna dominerande kanter, och av dessa väljs kortast spann.
+3. **Utläggning:** raka band på 2,4 m (HDF 1,2 m). Sista bandet blir passbit. Är resten mindre än 0,6 m delas de två sista lika. Plattor längre än max spann delas.
+4. **Full täckning:** podiets kontur stängs så att hela gården mellan husen täcks. Det var den stora ytan som saknades i v3.
+5. **Gårdens bärning:** husens fasadlinjer förlängs över gården som balk. Fält som fortfarande har för långt spann får mellanbalk och pelare. FB längs podiets fasad är borttagna, eftersom helsandwich bär där.
+
+## Resultat
+
+| | v3 | v4 | Facit |
+|---|---|---|---|
+| Plattbärlag, antal | 563 | 677 | 632 |
+| Plattbärlag, area | 6 168 m² | 6 571 m² | 6 933 m² |
+| Plattbärlag per typplan | 79 | 105 | 98 |
+| Plattbärlag, medianlängd / max | – / 17 m (fel) | 5,9 / 8,3 m | 6,1 / 8,0 m |
+| Andel hela 2,4 m-plattor | 69 % | 55 % | 73 % |
+| HDF, antal / area | 49 / 429 m² | 82 / 474 m² | 65 / 557 m² |
+| HDF, max längd | cirka 20 m (fel) | 7,2 m | 8,9 m |
+| Bjälklagsyta plan 11 (PB + HDF) | ≈1 200 m² (gården saknades) | 1 527 m² | 1 605 m² |
+| Bjälklagsyta typplan | 1 006 m² | 1 007 m² | 1 067 m² (inklusive upplag på väggar) |
+| Balkar under bjälklag 11 | 47 st / 242 m | 51 st / 289 m | 36 st / 201 m |
+
+## Kvar att göra
+- **För många passbitar (45 % mot 27 %):** fält som inte är rektangulära ger snedskurna plattor. Konstruktören lägger i stället hela plattor och kapar bara en passbit per fält.
+- **Felaktigt sammanslagna fält:** i två lägenheter i västra raden i Hus 7 och i sydvästra hörnet i Hus 8 saknas en skiljevägg. Där slås två rum ihop och plattorna går åt fel håll.
+- **HDF något kortare än i facit:** fler mellanbalkar läggs än konstruktören behöver (7,2 m mot 8,9 m). Därför blir det 51 balkar mot 36.
+- **Gården mot söder:** podiets kontur tar med en liten kil utanför södra fasaden (trappa eller ramp på marken). Den ska bort.

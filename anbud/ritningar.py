@@ -20,8 +20,11 @@ def _poly(ax, g, **kw):
             ax.add_patch(MPoly(list(p.exterior.coords), closed=True, **kw))
 
 
+VERSION = 'v3'
+
+
 def _titel(fig, projekt, titel, nr, skala='~1:200 (A3)'):
-    fig.text(0.985, 0.03, f'{projekt}\n{titel}\nBlind anbudsmodell v3 – ej konstruktionshandling\n'
+    fig.text(0.985, 0.03, f'{projekt}\n{titel}\nBlind anbudsmodell {VERSION} – ej konstruktionshandling\n'
                           f'Skala {skala} · {datetime.date.today():%Y-%m-%d} · Ritning {nr}',
              ha='right', va='bottom', fontsize=9, family='monospace',
              bbox=dict(boxstyle='square', fc='white', ec='black'))
@@ -134,6 +137,9 @@ def bjalklagsplan(model, plan, pdf, nr):
     walls = [e for e in model.elements if e.kategori in ('Yttervägg', 'Innervägg') and e.plan == plan]
     for e in walls:
         _poly(ax, _wall_rect(e), fc='#777777', ec='none', alpha=0.35)
+    for e in model.elements:
+        if e.kategori == 'Balk' and e.plan.endswith(f'under bjälklag {plan.split()[-1]})'):
+            _poly(ax, e.geom.buffer(e.bredd / 2, cap_style=2), fc='none', ec='#d62728', lw=1.0, ls='--')
     for e in els:
         key = 'HDF' if e.kategori == 'HDF' else ('PBpass' if 'passbit' in e.typ else 'PB')
         _poly(ax, e.geom, fc=COL[key], ec='#3d6b99', lw=0.4)
@@ -218,13 +224,15 @@ def sektion(model, cut, namn, pdf, nr):
 
 
 def write_pdf(model, path, sektioner):
+    global VERSION
+    VERSION = model.cfg.get('modell', 'v3')
     with PdfPages(path) as pdf:
         nr = 1
         for plan, t in [('Plan 10 (under bjälklag 11)', '– BÄRNING UNDER BJÄLKLAG 11 (balkar, pelare)'), ('Plan 10', ''),
                         ('Plan 11', ''), ('Plan 12', '(typplan 12–14)'), ('Plan 15', ''), ('Plan 16', '')]:
             stomplan(model, plan, pdf, f'K-{nr:02d}', t)
             nr += 1
-        for plan in ['Plan 11', 'Plan 13', 'Tak Hus 8']:
+        for plan in model.cfg.get('bjalklagsplaner', ['Plan 11', 'Plan 13', 'Tak Hus 8']):
             bjalklagsplan(model, plan, pdf, f'K-{nr:02d}')
             nr += 1
         for namn, cut in sektioner:
