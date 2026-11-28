@@ -57,6 +57,9 @@ def as_polys(g):
     return [h for h in getattr(g, 'geoms', []) if h.geom_type == 'Polygon']
 
 
+PLANK_SCORE = 'farst_plattor'
+
+
 def plank_layout(slab, sup, W, dirs, gap_close=0.85, min_area=0.4, wall_angles=None):
     """Lägg ut plattbärlag (bredd W) i fält mellan bärlinjer.
 
@@ -96,7 +99,11 @@ def plank_layout(slab, sup, W, dirs, gap_close=0.85, min_area=0.4, wall_angles=N
                 if not pcs:
                     continue
                 maxspan = max(L for L, p in pcs)
-                score = (maxspan > 8.0, len(pcs) + 0.5 * maxspan)
+                meanspan = sum(L for L, p in pcs) / len(pcs)
+                if PLANK_SCORE == 'kortast_spann':
+                    score = (maxspan > 8.0, meanspan)
+                else:
+                    score = (maxspan > 8.0, len(pcs) + 0.5 * maxspan)
                 if best is None or score < best[0]:
                     best = (score, a, pcs)
         if best:
@@ -363,6 +370,12 @@ class Model:
                                             wall_angles=self._wall_angles(sup_storey, b, poly))
         self.plank_records = getattr(self, 'plank_records', []) + [(plan, z - t, t, planks)]
         area = poly.area
+        if A.get('bjalklag_netto_utan_vaggar'):
+            # nettoarea = innanför ytterväggarnas tjocklek, minus bärande innerväggar under
+            inner = poly.buffer(-A['yttervagg_tjocklek_ritad'], join_style=2)
+            iw = unary_union([r for bb in (sup_storey[3].buildings if sup_storey else [])
+                              if bb in (b, 'Podium') for c, tt, r in sup_storey[3].walls_in(bb)]) if sup_storey else Polygon()
+            area = inner.difference(iw).area
         big = sum(a for s, a in spans if s > A['hdf_rekommenderas_over_spann'])
         typ = f'Plattbärlag 50+{int(round((t - 0.05) * 1000))}'
         anm = f'{tot_n} st plattbärlag à {W} m (uppskattat ur fält mellan bärlinjer)'
@@ -411,6 +424,8 @@ class Model:
 
         maxlen = A.get('balk_max_langd', 9.0)
         for kind, b, ln in lines:
+            if kind == 'Yttervägg' and not A.get('fasadbalk_under_ytterväggar', True):
+                continue  # helsandwich i plan 10 antas bära som väggbalk över öppningar
             free = ln.difference(supb)
             ivs = []
             for seg in ([free] if free.geom_type == 'LineString' else list(getattr(free, 'geoms', []))):
@@ -465,6 +480,8 @@ class Model:
 
     # ------------------------------------------------------------- kör
     def run(self):
+        global PLANK_SCORE
+        PLANK_SCORE = self.A.get('plattbarlag_val', 'farst_plattor')
         for sname, z, h, pd in self.storeys():
             self.build_walls(sname, z, h, pd)
         self.build_slabs()

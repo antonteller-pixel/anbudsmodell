@@ -13,7 +13,7 @@ from anbud.model import Model
 from anbud import export
 
 cfg = sys.argv[1] if len(sys.argv) > 1 else 'projekt/bergkristallen2/config.json'
-out = os.path.join(os.path.dirname(cfg), 'ut')
+out = os.path.join(os.path.dirname(cfg), 'ut' + ('_' + os.path.basename(cfg)[7:-5] if os.path.basename(cfg).startswith('config_') else ''))
 m = Model(cfg).run()
 df, sm, st, ar = export.write_tables(m, out)
 export.write_report(m, df, sm, st, out)

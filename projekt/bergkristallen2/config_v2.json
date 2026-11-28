@@ -1,0 +1,141 @@
+{
+  "projekt": "Bergkristallen 2 (Täby Park kv 2)",
+  "underlag_dir": "../..",
+  "skala": 100,
+  "kommentar": "v2: samma blinda modell med regeljusteringar efter jämförelse mot facit (se jamforelse_facit.md). Inga mängder kopierade från facit.",
+  "byggnader": {
+    "Hus 8": {
+      "xmin": 0,
+      "xmax": 46
+    },
+    "Hus 7": {
+      "xmin": 46,
+      "xmax": 80
+    },
+    "Podium": {
+      "xmin": 0,
+      "xmax": 80
+    }
+  },
+  "plan": [
+    {
+      "namn": "Plan 09",
+      "blad": "Bergkristallen_2_BL_ritningar 2.pdf",
+      "golv": 18.8,
+      "hojd": 2.65,
+      "antal": 1,
+      "typ": "kallare",
+      "yttervagg": "Källarvägg betong (platsgjuten/massivelement)",
+      "byggnader": [
+        "Podium"
+      ]
+    },
+    {
+      "namn": "Plan 10",
+      "blad": "Bergkristallen_2_BL_ritningar 3.pdf",
+      "golv": 21.45,
+      "hojd": 4.35,
+      "antal": 1,
+      "typ": "entreplan",
+      "yttervagg": "Helsandwich",
+      "byggnader": [
+        "Podium"
+      ]
+    },
+    {
+      "namn": "Plan 11",
+      "blad": "Bergkristallen_2_BL_ritningar 4.pdf",
+      "golv": 25.8,
+      "hojd": 3.03,
+      "antal": 1,
+      "typ": "bostad",
+      "yttervagg": "Halvsandwich",
+      "byggnader": [
+        "Hus 8",
+        "Hus 7"
+      ]
+    },
+    {
+      "namn": "Plan 12-14",
+      "blad": "Bergkristallen_2_BL_ritningar 5.pdf",
+      "golv": 28.83,
+      "hojd": 3.03,
+      "antal": 3,
+      "typ": "bostad",
+      "yttervagg": "Halvsandwich",
+      "byggnader": [
+        "Hus 8",
+        "Hus 7"
+      ]
+    },
+    {
+      "namn": "Plan 15",
+      "blad": "Bergkristallen_2_BL_ritningar 6.pdf",
+      "golv": 37.92,
+      "hojd": 3.03,
+      "antal": 1,
+      "typ": "bostad",
+      "yttervagg": "Halvsandwich",
+      "byggnader": [
+        "Hus 8",
+        "Hus 7"
+      ]
+    },
+    {
+      "namn": "Plan 16",
+      "blad": "Bergkristallen_2_BL_ritningar 7.pdf",
+      "golv": 40.95,
+      "hojd": 3.03,
+      "antal": 1,
+      "typ": "bostad",
+      "yttervagg": "Halvsandwich",
+      "byggnader": [
+        "Hus 8"
+      ]
+    }
+  ],
+  "antaganden": {
+    "bjalklag_typ": "Plattbärlag 50 mm + pågjutning",
+    "bjalklag_tjocklek_bostad": 0.27,
+    "bjalklag_tjocklek_podium": 0.4,
+    "bjalklag_tjocklek_tak": 0.27,
+    "plattbarlag_bredd": 2.4,
+    "plattbarlag_max_spann": 8.0,
+    "hdf_rekommenderas_over_spann": 8.0,
+    "yttervagg_tjocklek_ritad": 0.45,
+    "halvsandwich_innerskiva": 0.15,
+    "helsandwich_tjocklek": 0.4,
+    "innervagg_tjocklek": 0.2,
+    "element_max_langd_yttervagg": 7.2,
+    "element_max_langd_innervagg": 8.0,
+    "dorroppning_slas_ihop_max": 1.6,
+    "oppningshojd_bostad": 2.0,
+    "oppningshojd_entreplan": 3.0,
+    "balk_bredd": 0.4,
+    "balk_min_hojd": 0.5,
+    "balk_spann_hojd_kvot": 12,
+    "balk_max_spann_utan_pelare": 7.2,
+    "pelare_dim": 0.4,
+    "loggior_manuellt": {
+      "Plan 11": {
+        "Hus 7": 3,
+        "Hus 8": 1
+      },
+      "Plan 12-14": {
+        "Hus 7": 3,
+        "Hus 8": 1
+      },
+      "Plan 15": {
+        "Hus 7": 3,
+        "Hus 8": 1
+      },
+      "Plan 16": {
+        "Hus 8": 4
+      }
+    },
+    "loggia_storlek_m2": 5.0,
+    "plattbarlag_val": "kortast_spann",
+    "bjalklag_netto_utan_vaggar": true,
+    "fasadbalk_under_ytterväggar": false
+  }
+}
