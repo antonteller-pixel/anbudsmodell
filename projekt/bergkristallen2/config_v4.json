@@ -116,8 +116,8 @@
     "balk_spann_hojd_kvot": 12,
     "balk_max_spann_utan_pelare": 7.2,
     "pelare_dim": 0.4,
-    "element_max_langd_yttervagg_v3": 8.4,
-    "element_max_langd_innervagg_v3": 8.4,
+    "element_max_langd_yttervagg_v3": 9.0,
+    "element_max_langd_innervagg_v3": 9.0,
     "oppningshojd_entreplan_v3": 2.8,
     "hdf_tjocklek": 0.32,
     "huvudbarlinje_min_langd": 4.5,
@@ -127,7 +127,8 @@
     "dorrhal_slut_bjalklag": 0.7,
     "hdf_max_spann": 8.9,
     "gard_plattbarlag_max_spann": 7.0,
-    "mellanbalk_mal_spann": 7.5
+    "mellanbalk_mal_spann": 7.5,
+    "sandwich_fa_skarvar": true
   },
   "modell": "v4",
   "fasadblad": [

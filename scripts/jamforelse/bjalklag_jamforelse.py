@@ -9,6 +9,7 @@ def load(fn,dy,ismine):
         if ismine:
             if t=='IfcPlate': c='pb' if 'passbit' not in n else 'pass'
             elif t=='IfcSlab' and n.startswith('HD'): c='hdf'
+            elif t=='IfcSlab' and n.startswith('RD'): c='rd'
             elif t=='IfcWall': c='w'
             else: continue
         else:
@@ -30,7 +31,7 @@ def draw(ax,R,zs,zw,title):
             h=MultiPoint(v[:,:2]).convex_hull
             if h.area<0.05: continue
             n+=1
-            ax.add_patch(P(np.array(h.exterior.coords),fc={'pb':'#cfe1f3','pass':'#f6d7a7','hdf':'#c7e9c0'}[c],ec='#2a5d8f',lw=0.5))
+            ax.add_patch(P(np.array(h.exterior.coords),fc={'pb':'#cfe1f3','pass':'#f6d7a7','hdf':'#c7e9c0','rd':'#c9a0dc'}[c],ec='#2a5d8f',lw=0.5))
     ax.set_xlim(7,68);ax.set_ylim(4,50);ax.set_aspect('equal');ax.axis('off');ax.set_title(f'{title} ({n} st)',fontsize=14)
 for name,zs,zw in [('plan11',(25.2,25.95),(25.6,26.2)),('plan13',(31.4,32.0),(31.5,32.2))]:
     fig,ax=plt.subplots(1,2,figsize=(22,9))

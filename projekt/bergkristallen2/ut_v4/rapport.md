@@ -19,10 +19,10 @@ v4: som v3 men ny bjälklagsindelning (fält mellan bärlinjer, kortast spann, r
 | Balk              | RB 500x1000                                   |      32 |            0 |     229.8 |              0   |             0   |       114.9 |
 | Balkong           | Balkongplatta 180 (loggia)                    |      20 |            0 |      50.9 |             81.5 |            81.5 |        14.7 |
 | Balkong           | Balkongplatta 180 (utkragande)                |      48 |            0 |     137.1 |            217.7 |           217.7 |        39.2 |
-| HDF               | HDF 320 b=1200                                |      76 |           76 |     400.6 |            480.7 |           480.7 |       153.8 |
-| HDF               | HDF 320 passbit                               |       4 |            4 |      18.1 |             13.3 |            13.3 |         4.3 |
+| HDF               | HDF 320 b=1200                                |      85 |           85 |     437.1 |            524.5 |           524.5 |       167.8 |
+| HDF               | HDF 320 passbit                               |       7 |            7 |      27.6 |             20.3 |            20.3 |         6.5 |
 | Innervägg         | Gråvägg 150                                   |      18 |            0 |      53.8 |            168.5 |           166.4 |        25   |
-| Innervägg         | Gråvägg 200                                   |     275 |            0 |    1373.3 |           3952.9 |          3782.8 |       761.4 |
+| Innervägg         | Gråvägg 200                                   |     270 |            0 |    1373.3 |           3952.9 |          3780.7 |       761   |
 | Innervägg         | Gråvägg 250+ (kontrollera)                    |      11 |            0 |      10.5 |             28.9 |            28.9 |         9.6 |
 | Pelare            | RP 400x400                                    |      34 |            0 |       0   |              0   |             0   |        21.5 |
 | Pelare            | RP 450x450                                    |       8 |            0 |       0   |              0   |             0   |         6.4 |
@@ -30,13 +30,15 @@ v4: som v3 men ny bjälklagsindelning (fält mellan bärlinjer, kortast spann, r
 | Pelare (trä/stål) | Pelare 300x300 enl. A                         |      24 |            0 |       0   |              0   |             0   |         0   |
 | Pelare (trä/stål) | Pelare 300x450 enl. A                         |       1 |            0 |       0   |              0   |             0   |         0   |
 | Pelare (trä/stål) | Stålpelare VKR150 (hörnloggia)                |      16 |            0 |       0   |              0   |             0   |         0   |
-| Plattbärlag       | Plattbärlag 50 b=2400                         |     501 |          501 |    2489.3 |           5974.1 |          5974.1 |       298.7 |
-| Plattbärlag       | Plattbärlag 50 passbit                        |     137 |          137 |     668.7 |            946.6 |           946.6 |        47.3 |
-| Pågjutning        | Pågjutning 220                                |      11 |            0 |       0   |           5273.5 |          5273.5 |      1160.2 |
-| Pågjutning        | Pågjutning 350                                |       2 |            0 |       0   |           1613.4 |          1613.4 |       564.7 |
-| Yttervägg         | Halvsandwich                                  |     221 |            0 |    1237.9 |           3750.8 |          2737.6 |       410.6 |
-| Yttervägg         | Helsandwich                                   |      33 |            0 |     237.5 |           1033   |           767.1 |       306.8 |
-| Yttervägg         | Källarvägg betong (platsgjuten/massivelement) |       7 |            0 |      50.5 |            133.7 |           133.7 |        33.4 |
+| Plattbärlag       | Plattbärlag 50 b=2400                         |     478 |          478 |    2418.6 |           5804.4 |          5804.4 |       290.2 |
+| Plattbärlag       | Plattbärlag 50 passbit                        |     139 |          139 |     673   |            904.4 |           904.4 |        45.2 |
+| Pågjutning        | Pågjutning 220                                |      11 |            0 |       0   |           5032   |          5032   |      1107   |
+| Pågjutning        | Pågjutning 350                                |       2 |            0 |       0   |           1549.6 |          1549.6 |       542.4 |
+| RD                | RD massiv 270                                 |      27 |           27 |      97.6 |            241.4 |           241.4 |        65.2 |
+| RD                | RD massiv 400                                 |       8 |            8 |      27.9 |             63.8 |            63.8 |        25.5 |
+| Yttervägg         | Halvsandwich                                  |     184 |            0 |    1237.9 |           3750.8 |          2734.8 |       410.2 |
+| Yttervägg         | Helsandwich                                   |      32 |            0 |     237.5 |           1033   |           765.6 |       306.3 |
+| Yttervägg         | Källarvägg betong (platsgjuten/massivelement) |       9 |            0 |      50.5 |            133.7 |           133.7 |        33.4 |
 
 ## Antal element per plan
 
@@ -47,10 +49,10 @@ v4: som v3 men ny bjälklagsindelning (fält mellan bärlinjer, kortast spann, r
 | Balk | RB 500x1000                                        |         0 |         0 |                            32 |         0 |         0 |         0 |         0 |         0 |         0 |           0 |           0 |
 | Balkong | Balkongplatta 180 (loggia)                      |         0 |         0 |                             0 |         4 |         4 |         4 |         4 |         4 |         0 |           0 |           0 |
 | Balkong | Balkongplatta 180 (utkragande)                  |         0 |         0 |                             0 |         0 |        11 |        11 |        11 |        11 |         4 |           0 |           0 |
-| HDF | HDF 320 b=1200                                      |         0 |         0 |                             0 |        76 |         0 |         0 |         0 |         0 |         0 |           0 |           0 |
-| HDF | HDF 320 passbit                                     |         0 |         0 |                             0 |         4 |         0 |         0 |         0 |         0 |         0 |           0 |           0 |
+| HDF | HDF 320 b=1200                                      |         0 |         0 |                             0 |        85 |         0 |         0 |         0 |         0 |         0 |           0 |           0 |
+| HDF | HDF 320 passbit                                     |         0 |         0 |                             0 |         7 |         0 |         0 |         0 |         0 |         0 |           0 |           0 |
 | Innervägg | Gråvägg 150                                   |         0 |         5 |                             0 |         2 |         3 |         3 |         3 |         2 |         0 |           0 |           0 |
-| Innervägg | Gråvägg 200                                   |         0 |        27 |                             0 |        50 |        43 |        43 |        43 |        43 |        26 |           0 |           0 |
+| Innervägg | Gråvägg 200                                   |         0 |        27 |                             0 |        49 |        42 |        42 |        42 |        43 |        25 |           0 |           0 |
 | Innervägg | Gråvägg 250+ (kontrollera)                    |         0 |         0 |                             0 |         2 |         2 |         2 |         2 |         3 |         0 |           0 |           0 |
 | Pelare (trä/stål) | Pelare 300x300 enl. A                 |         0 |        24 |                             0 |         0 |         0 |         0 |         0 |         0 |         0 |           0 |           0 |
 | Pelare (trä/stål) | Pelare 300x450 enl. A                 |         0 |         1 |                             0 |         0 |         0 |         0 |         0 |         0 |         0 |           0 |           0 |
@@ -58,13 +60,15 @@ v4: som v3 men ny bjälklagsindelning (fält mellan bärlinjer, kortast spann, r
 | Pelare | RP 400x400                                       |         0 |        34 |                             0 |         0 |         0 |         0 |         0 |         0 |         0 |           0 |           0 |
 | Pelare | RP 450x450                                       |         0 |         8 |                             0 |         0 |         0 |         0 |         0 |         0 |         0 |           0 |           0 |
 | Pelare | RP 500x500                                       |         0 |         1 |                             0 |         0 |         0 |         0 |         0 |         0 |         0 |           0 |           0 |
-| Plattbärlag | Plattbärlag 50 b=2400                       |         0 |         7 |                             0 |        79 |        77 |        79 |        79 |        79 |        43 |          30 |          28 |
-| Plattbärlag | Plattbärlag 50 passbit                      |         0 |         2 |                             0 |        24 |        22 |        20 |        20 |        20 |        10 |           9 |          10 |
+| Plattbärlag | Plattbärlag 50 b=2400                       |         0 |         6 |                             0 |        73 |        76 |        75 |        75 |        75 |        42 |          29 |          27 |
+| Plattbärlag | Plattbärlag 50 passbit                      |         0 |         1 |                             0 |        22 |        21 |        22 |        22 |        22 |        10 |           9 |          10 |
 | Pågjutning | Pågjutning 220                               |         0 |         0 |                             0 |         0 |         2 |         2 |         2 |         2 |         1 |           1 |           1 |
 | Pågjutning | Pågjutning 350                               |         0 |         1 |                             0 |         1 |         0 |         0 |         0 |         0 |         0 |           0 |           0 |
-| Yttervägg | Halvsandwich                                  |         0 |         0 |                             0 |        44 |        39 |        39 |        39 |        40 |        20 |           0 |           0 |
-| Yttervägg | Helsandwich                                   |         0 |        33 |                             0 |         0 |         0 |         0 |         0 |         0 |         0 |           0 |           0 |
-| Yttervägg | Källarvägg betong (platsgjuten/massivelement) |         7 |         0 |                             0 |         0 |         0 |         0 |         0 |         0 |         0 |           0 |           0 |
+| RD | RD massiv 270                                        |         0 |         0 |                             0 |         0 |         5 |         5 |         5 |         5 |         2 |           2 |           3 |
+| RD | RD massiv 400                                        |         0 |         3 |                             0 |         5 |         0 |         0 |         0 |         0 |         0 |           0 |           0 |
+| Yttervägg | Halvsandwich                                  |         0 |         0 |                             0 |        37 |        33 |        33 |        33 |        33 |        15 |           0 |           0 |
+| Yttervägg | Helsandwich                                   |         0 |        32 |                             0 |         0 |         0 |         0 |         0 |         0 |         0 |           0 |           0 |
+| Yttervägg | Källarvägg betong (platsgjuten/massivelement) |         9 |         0 |                             0 |         0 |         0 |         0 |         0 |         0 |         0 |           0 |           0 |
 
 ## Härlett ur ritningarna
 
@@ -97,8 +101,8 @@ v4: som v3 men ny bjälklagsindelning (fält mellan bärlinjer, kortast spann, r
 - `balk_spann_hojd_kvot`: 12
 - `balk_max_spann_utan_pelare`: 7.2
 - `pelare_dim`: 0.4
-- `element_max_langd_yttervagg_v3`: 8.4
-- `element_max_langd_innervagg_v3`: 8.4
+- `element_max_langd_yttervagg_v3`: 9.0
+- `element_max_langd_innervagg_v3`: 9.0
 - `oppningshojd_entreplan_v3`: 2.8
 - `hdf_tjocklek`: 0.32
 - `huvudbarlinje_min_langd`: 4.5
@@ -109,6 +113,7 @@ v4: som v3 men ny bjälklagsindelning (fält mellan bärlinjer, kortast spann, r
 - `hdf_max_spann`: 8.9
 - `gard_plattbarlag_max_spann`: 7.0
 - `mellanbalk_mal_spann`: 7.5
+- `sandwich_fa_skarvar`: True
 
 ## Kända begränsningar
 

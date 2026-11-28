@@ -80,6 +80,38 @@ def chain_lines(lines, tol_ang=0.02, tol_off=0.1, gap=0.6):
 
 # ------------------------------------------------------------------ modell
 
+def plan_joints(L, maxl, cand, ops, margin=0.3, minlen=1.2, min_pier=0.8):
+    """Skarvlägen för ett väggelement-band med längd L.
+    - så få skarvar som möjligt (längsta element <= maxl)
+    - i första hand vid anslutande innervägg (cand), annars mitt i ett väggliv mellan öppningar
+    - aldrig i eller närmare än margin från en öppning (fönster/dörr)."""
+    def free(d):
+        return all(not (a - margin < d < b + margin) for a, b in ops)
+    cand = sorted(d for d in cand if free(d))
+    sel, cur = [0.0], 0.0
+    while L - cur > maxl:
+        lo, hi = cur + minlen, cur + maxl
+        ok = [d for d in cand if lo < d <= hi and L - d >= minlen]
+        if ok:
+            cur = max(ok)
+        else:
+            # väggliv (solida partier) mellan öppningarna inom intervallet
+            edges = sorted([(a - margin, b + margin) for a, b in ops])
+            piers, x = [], lo
+            for a, b in edges:
+                if a > x:
+                    piers.append((x, min(a, hi)))
+                x = max(x, b)
+                if x >= hi:
+                    break
+            if x < hi:
+                piers.append((x, hi))
+            piers = [(a, b) for a, b in piers if b - a >= min_pier - 2 * margin and b > a]
+            cur = (piers[-1][0] + piers[-1][1]) / 2 if piers else hi
+        sel.append(cur)
+    return sel + [L]
+
+
 class ModelV3(Model):
 
     def __init__(self, config_path):
@@ -185,6 +217,8 @@ class ModelV3(Model):
                 pts = [0.0] + [d for d in cuts2 if 0.8 < d < L - 0.8] + [L]
                 # dela för långa delar
                 maxl = A.get('element_max_langd_yttervagg_v3', 8.4)
+                if A.get('sandwich_fa_skarvar'):
+                    pts = plan_joints(L, maxl, pts[1:-1], ops, margin=A.get('skarv_avstand_oppning', 0.3))
                 pieces = []
                 for a, bb in zip(pts, pts[1:]):
                     n = max(1, math.ceil((bb - a) / maxl - 1e-6))
@@ -265,7 +299,17 @@ class ModelV3(Model):
                         if not seg.is_empty and 0.6 <= seg.length <= A['dorroppning_slas_ihop_max'] + 0.1:
                             doors.append(cl.project(Point(seg.coords[0])))
                     maxl = A.get('element_max_langd_innervagg_v3', 8.4)
-                    for piece in split_line(cl, maxl):
+                    if A.get('sandwich_fa_skarvar'):
+                        # skarv vid anslutande vägg (T/L-möte), aldrig genom dörr
+                        others = [o for o, _ in merged if o is not cl]
+                        cj = [cl.project(o.intersection(cl.buffer(0.3)).centroid) for o in others
+                              if o.distance(cl) < 0.3 and not o.intersection(cl.buffer(0.3)).is_empty]
+                        jp = plan_joints(cl.length, maxl, cj, [(d, d + 1.0) for d in doors],
+                                         margin=A.get('skarv_avstand_oppning', 0.3))
+                        parts = [LineString([cl.interpolate(a), cl.interpolate(bb)]) for a, bb in zip(jp, jp[1:])]
+                    else:
+                        parts = split_line(cl, maxl)
+                    for piece in parts:
                         a0 = cl.project(Point(piece.coords[0]))
                         ops = [(d - a0, 1.0, 0.0, 2.1) for d in doors if a0 <= d < a0 + piece.length - 0.5]
                         ar = piece.length * wall_h

@@ -51,3 +51,19 @@ Anton påpekade att facit inte har snedskurna plattor. Två regler är ändrade:
 | Area per typplan | 1 007 m² | 1 056 m² | 1 067 m² |
 | Passbitar (bredd ≠ 2,4 m) | 25 % plus 132 snedskurna | 21 % | 27 % |
 | HDF, antal / area | 82 / 474 m² | 80 / 494 m² | 65 / 557 m² |
+
+## Uppdatering v4.2: Antons önskemål (förbättringar mot facit)
+- **Gården är HDF i sin helhet**, inte plattbärlag. Plattbärlag ligger bara inom huskropparna.
+- **RD i trapphusen.** En rutnätsorienterad zon på 4,5 × 4,5 m kring trappmarkeringar (A-45C) och hisstext läggs med massiva prefabplattor, högst 3,6 m breda, i stället för små plattbärlag. Det ger 35 RD (270/400) totalt.
+- **Längre väggelement och färre skarvar.** Maxlängden är 9 m. Skarvar läggs i första hand vid anslutande innervägg. Annars hamnar skarven mitt i ett väggliv, aldrig i eller inom 0,3 m från ett fönster eller en dörr.
+
+| | v3 | v4.2 | Facit |
+|---|---|---|---|
+| Halvsandwich, antal / median | 221 / 5,75 m | 184 / 6,9 m | 203 / 5,44 m |
+| Helsandwich plan 10 | 33 | 32 | 48 |
+| Gråväggar, antal / median | 304 / 5,5 m | 299 / 5,65 m | 307 / 5,75 m |
+| Plattbärlag | 563 | 617 | 632 |
+| HDF | 49 / 429 m² | 92 / 545 m² | 65 / 557 m² |
+| RD | – | 35 | 6 |
+
+Gråväggarna blir inte många färre. De flesta är redan raka väggpartier mellan väggmöten, så det är geometrin och inte maxlängden som styr antalet. Några helsandwich på plan 10 blir över 9 m eftersom små hörnstycken i podiets fasad slås ihop med elementet. Dessa ska kontrolleras.

@@ -203,6 +203,8 @@ def write_ifc(model, path):
                       'FLOOR' if e.kategori == 'HDF' else 'USERDEFINED')
             if e.kategori == 'Plattbärlag':
                 el.ObjectType = 'Plattbärlag'
+        elif e.kategori == 'RD':
+            el = slab('IfcSlab', e, g.simplify(0.02), e.hojd, e.z, 'FLOOR')
         elif e.kategori == 'Pågjutning':
             polys = [g] if g.geom_type == 'Polygon' else list(g.geoms)
             for pg in polys:

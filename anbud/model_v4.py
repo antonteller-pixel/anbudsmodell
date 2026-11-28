@@ -393,10 +393,37 @@ class ModelV4(ModelV3):
         fields, supc = self._fields(poly, sup)
         self._grid = grid_angles(poly)
         hiss, trappa = self._openings(storey_for_holes)
+        # trapphuszon: rutnätsorienterad ruta kring trappmarkeringar (A-45C) och hisstext
+        pts = [p for p in hiss] + [sg.centroid for sg in trappa]
+        centers = []
+        for p in pts:
+            for cl in centers:
+                if p.distance(cl[0]) < 4.0:
+                    cl.append(p)
+                    break
+            else:
+                centers.append([p])
+        a0 = self._grid[0] if self._grid else 0.0
+        R = A.get('rd_zon_sida', 4.5) / 2
+        zon = unary_union([_unrot(box(-R, -R, R, R), a0, Point(0, 0)).buffer(0) for _ in [0]][:0] +
+                          [affinity.translate(affinity.rotate(box(-R, -R, R, R), a0, origin=(0, 0), use_radians=True),
+                                              np.mean([q.x for q in cl]), np.mean([q.y for q in cl])) for cl in centers])
+        zon = zon.intersection(poly) if not zon.is_empty else zon
         out = []
+        rd_area = 0.0
         for f in fields:
-            if f.area < 20 and (any(f.contains(p) for p in hiss) or sum(s.intersection(f).length for s in trappa) > 2.0):
-                self.notes.append(f'{plan} {b}: öppning {f.area:.1f} m² (hiss/trappa) lämnas utan bjälklag.')
+            if f.area < A.get('hisschakt_max_area', 6.0) and any(f.contains(p) for p in hiss):
+                self.notes.append(f'{plan} {b}: öppning {f.area:.1f} m² (hiss) lämnas utan bjälklag.')
+                continue
+            if A.get('rd_i_trapphus', True) and not zon.is_empty and f.intersection(zon).area > 1.0:
+                fz = f.intersection(zon)
+                for q in as_polys(fz):
+                    if q.area > 0.8:
+                        rd_area += self._rd_field(plan, b, q, z, t)
+                f = f.difference(zon.buffer(0.01, join_style=2))
+                for q in as_polys(f):
+                    if q.area > 0.5:
+                        out += self._layout_field(plan, b, q, kind_fn, beams)
                 continue
             out += self._layout_field(plan, b, f, kind_fn, beams)
         zt = z - t
@@ -412,7 +439,7 @@ class ModelV4(ModelV3):
             el.antal_plattor = 1
             self.elements.append(el)
         # pågjutning (netto innanför ytterväggar, minus bärande väggar under)
-        area = poly.difference(supc).area
+        area = max(poly.difference(supc).area - rd_area, 0)
         has_hdf = any(k == 'HDF' for k, *_ in out)
         tp = t - 0.05
         el = Element(self.nid('BJ'), 'Pågjutning', f'Pågjutning {int(round(tp * 1000))}', plan, b, z - tp, 0, 0, tp,
@@ -420,6 +447,26 @@ class ModelV4(ModelV3):
         self.elements.append(el)
         cov = sum(g.area for k, g, *_ in out)
         self.slab_cover.append((plan, b, round(poly.area, 1), round(poly.difference(supc).area, 1), round(cov, 1)))
+
+    def _rd_field(self, plan, b, f, z, t):
+        """Trapphus/vilplan: massiva prefabplattor (RD) i stället för små plattbärlag."""
+        A = self.A
+        ang, span = best_direction(f, self._grid)
+        c = f.centroid
+        fr = _rot(f, ang, c)
+        x0, y0, x1, y1 = fr.bounds
+        bmax = A.get('rd_max_bredd', 3.6)
+        k = max(1, math.ceil((y1 - y0) / bmax))
+        tot = 0.0
+        for j in range(k):
+            g = _unrot(box(x0, y0 + (y1 - y0) * j / k, x1, y0 + (y1 - y0) * (j + 1) / k), ang, c)
+            w, L = (y1 - y0) / k, x1 - x0
+            el = Element(self.nid('RD'), 'RD', f'RD massiv {int(round(t * 1000))}', plan, b, z - t, L, w, t, g.area, g.area,
+                         g.area * t, f'trapphus/vilplan, {L:.1f} x {w:.1f} m', g)
+            el.antal_plattor = 1
+            self.elements.append(el)
+            tot += g.area
+        return tot
 
     def _layout_field(self, plan, b, f, kind_fn=None, beams=None, depth=0, kind=None):
         """Lägg ut plattor i ett fält; dela fältet med mellanbalk om spannet blir för långt."""
@@ -473,11 +520,12 @@ class ModelV4(ModelV3):
 
         def kind_fn(f, span):
             inside = f.intersection(houses).area > 0.5 * f.area
-            return 'PB' if inside or span <= pb_max_gard else 'HDF'
+            return 'PB' if inside else 'HDF'
 
         new_beams = []
         self._ext_beams = ext
-        self._slab_job(plan, z, 'Podium', self.pod_outline, sup, A['bjalklag_tjocklek_podium'], None, kind_fn, new_beams)
+        self._slab_job(plan, z, 'Podium', self.pod_outline, sup, A['bjalklag_tjocklek_podium'],
+                       self.storeys()[self.storeys().index(pod) + 1], kind_fn, new_beams)
         # mellanbalkar + pelare
         zt = z - A['bjalklag_tjocklek_podium']
         sup10 = unary_union([r for c, t, r in pd10.int_walls_raw] + [g for g in pd10.ext_solid if g.area > 0.05]

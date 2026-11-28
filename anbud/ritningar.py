@@ -10,7 +10,7 @@ from shapely.ops import unary_union
 
 COL = {'Halvsandwich': '#8c7b6b', 'Helsandwich': '#5b4a3a', 'Källar': '#444444', 'Gråvägg': '#b9b9b9',
        'Balk': '#d62728', 'FB': '#ff7f0e', 'RP': '#2ca02c', 'Trä': '#8c564b', 'Balkong': '#9467bd',
-       'PB': '#cfe2f3', 'PBpass': '#f6d6a8', 'HDF': '#b6d7a8'}
+       'PB': '#cfe2f3', 'PBpass': '#f6d6a8', 'HDF': '#b6d7a8', 'RD': '#c9a0dc'}
 A3 = (16.54, 11.69)
 
 
@@ -130,7 +130,7 @@ def stomplan(model, plan, pdf, nr, extra_title='', show_ids=True):
 
 
 def bjalklagsplan(model, plan, pdf, nr):
-    els = [e for e in model.elements if e.plan == plan and e.kategori in ('Plattbärlag', 'HDF')]
+    els = [e for e in model.elements if e.plan == plan and e.kategori in ('Plattbärlag', 'HDF', 'RD')]
     if not els:
         return
     fig, ax = plt.subplots(figsize=A3)
@@ -141,7 +141,7 @@ def bjalklagsplan(model, plan, pdf, nr):
         if e.kategori == 'Balk' and e.plan.endswith(f'under bjälklag {plan.split()[-1]})'):
             _poly(ax, e.geom.buffer(e.bredd / 2, cap_style=2), fc='none', ec='#d62728', lw=1.0, ls='--')
     for e in els:
-        key = 'HDF' if e.kategori == 'HDF' else ('PBpass' if 'passbit' in e.typ else 'PB')
+        key = e.kategori if e.kategori in ('HDF', 'RD') else ('PBpass' if 'passbit' in e.typ else 'PB')
         _poly(ax, e.geom, fc=COL[key], ec='#3d6b99', lw=0.4)
         c = e.geom.representative_point()
         ax.text(c.x, c.y, f'{e.id}\n{e.langd:.1f}', fontsize=3.2, ha='center', va='center')
@@ -152,6 +152,7 @@ def bjalklagsplan(model, plan, pdf, nr):
     ax.legend(handles=[Patch(fc=COL['PB'], ec='#3d6b99', label=f'Plattbärlag 2400 ({sum(1 for e in els if e.kategori == "Plattbärlag" and "passbit" not in e.typ)} st)'),
                        Patch(fc=COL['PBpass'], ec='#3d6b99', label=f'Plattbärlag passbit ({sum(1 for e in els if "passbit" in e.typ and e.kategori == "Plattbärlag")} st)'),
                        Patch(fc=COL['HDF'], ec='#3d6b99', label=f'HDF 320 ({nh} st)'),
+                       Patch(fc=COL['RD'], ec='#3d6b99', label=f'RD massiv, trapphus ({sum(1 for e in els if e.kategori == "RD")} st)'),
                        Patch(fc='#777777', alpha=0.35, label='Väggar på planet')], loc='upper left', fontsize=8)
     ax.set_title(f'BJÄLKLAGSPLAN {plan.upper()} – {npb} plattbärlag, {nh} HDF (text: id / spann m)', fontsize=14, loc='left')
     _titel(fig, model.cfg['projekt'], f'Bjälklagsplan {plan}', nr)
