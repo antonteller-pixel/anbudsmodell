@@ -13,11 +13,11 @@ import pandas as pd
 
 STANDARD = [
     # väggar
-    {"kategori": "Innervägg", "typ": "Gråvägg 150", "kg_m2": 3.5, "kg_lm_oppning": 1.5, "kg_st": 4,
-     "anm": "lätt belastad: kantarmering + centriskt nät, lyftöglor"},
-    {"kategori": "Innervägg", "typ": "Gråvägg", "kg_m2": 4.5, "kg_lm_oppning": 1.5, "kg_st": 4,
-     "anm": "bostadsvägg 200, låg normalkraft: kantarmering + nät K/K 200 ena sidan"},
-    {"kategori": "Yttervägg", "typ": "Halvsandwich", "kg_m2": 5.0, "kg_lm_oppning": 1.5, "kg_st": 5,
+    {"kategori": "Innervägg", "typ": "Gråvägg 150", "kg_m2": 5.0, "kg_lm_oppning": 2.0, "kg_st": 10,
+     "anm": "centriskt nät Ø6 s150 + kantarmering 2Ø10 + byglar; skarvjärn/lyft 10 kg/st"},
+    {"kategori": "Innervägg", "typ": "Gråvägg", "kg_m2": 5.5, "kg_lm_oppning": 2.0, "kg_st": 10,
+     "anm": "200: centriskt nät Ø6 s150 (3,0 kg/m²) + kantarmering 2Ø10 + U-byglar (~1,8 kg/m kant); skarvjärn mot bjälklag/lyft 10 kg/st"},
+    {"kategori": "Yttervägg", "typ": "Halvsandwich", "kg_m2": 5.5, "kg_lm_oppning": 2.0, "kg_st": 10,
      "anm": "bärande innerskiva + kantbalk över fönster"},
     {"kategori": "Yttervägg", "typ": "Helsandwich", "kg_m2": 10.0, "kg_lm_oppning": 4.0, "kg_st": 8,
      "anm": "inner + ytterskiva, väggbalk över öppningar på entréplan"},
