@@ -4,7 +4,7 @@ sys.path.insert(0,os.environ.get('ANBUD_ROOT', os.path.join(os.path.dirname(os.p
 from anbud.pdfplan import Sheet, paired_walls, merge_centerlines, closed_faces, rect_dims
 from shapely.geometry import Polygon, LineString, Point, box
 from shapely.ops import unary_union
-A="/tmp/claude-0/-home-user/5fb1308b-4f92-5326-b547-95bf58f27322/scratchpad/ex/FFU/SH Byggnet/Ritning/Arkitektur/SYSTEMHANDLING/"
+A=os.environ.get('GM_ARKITEKTUR', '/mnt/project-files/gammeludden/underlag/SH Byggnet/Ritning/Arkitektur/SYSTEMHANDLING/')
 SHEETS={'09':'A-40-1-0090','10':'A-40-1-0100','11':'A-40-1-0110','12':'A-40-1-0120','13':'A-40-1-0130'}
 
 def polys(g):
