@@ -100,6 +100,7 @@ def best_direction(field, grid=()):
 
 
 def strip_widths(H, W, min_rest=0.6):
+    """Hela plattor + högst en passbit per fält. Rest < min_rest (0,6 m): de två sista delas lika."""
     n = int(H // W)
     rest = H - n * W
     if rest < 0.05:
@@ -109,30 +110,100 @@ def strip_widths(H, W, min_rest=0.6):
     return [W] * n + [rest]
 
 
-def lay_strips(field, ang, W, min_area=0.15, Lmax=None):
-    """Raka band med bredd W vinkelrätt mot spannriktningen ang. -> [(poly, bredd, längd)]."""
+def _chords(f, y):
+    x0, _, x1, _ = f.bounds
+    h = f.intersection(LineString([(x0 - 1, y), (x1 + 1, y)]))
+    return [tuple(sorted((p.coords[0][0], p.coords[-1][0]))) for p in getattr(h, 'geoms', [h])
+            if not p.is_empty and p.geom_type == 'LineString' and p.length > 0.05]
+
+
+def _isect(A, B):
+    out = []
+    for a0, a1 in A:
+        for b0, b1 in B:
+            lo, hi = max(a0, b0), min(a1, b1)
+            if hi - lo > 0.05:
+                out.append((lo, hi))
+    return out
+
+
+def best_rect(f, y, w, step=0.1, min_w=0.6, min_l=0.8):
+    """Största raka rektangel (full bredd om möjligt) inom bandet [y, y+w] i fältet f."""
+    ys = list(np.arange(y + 0.02, y + w - 0.01, step)) + [y + w - 0.02]
+    ch = [_chords(f, yy) for yy in ys]
+    best = None
+    n = len(ys)
+    # full bredd först (hel platta / passbit med bandets bredd)
+    full = ch[0]
+    for k in range(1, n):
+        full = _isect(full, ch[k])
+    full = [iv for iv in full if iv[1] - iv[0] >= min_l]
+    if full:
+        lo, hi = max(full, key=lambda iv: iv[1] - iv[0])
+        return ((hi - lo) * w, lo, hi, y, y + w)
+    for i in range(n):
+        cur = ch[i]
+        for j in range(i, n):
+            if j > i:
+                cur = _isect(cur, ch[j])
+            if not cur:
+                break
+            ya = y if i == 0 else ys[i] - 0.02
+            yb = y + w if j == n - 1 else ys[j] + 0.02
+            if yb - ya < min(min_w, w - 0.01):
+                continue
+            for lo, hi in cur:
+                if hi - lo < min_l:
+                    continue
+                A_ = (hi - lo) * (yb - ya)
+                if best is None or A_ > best[0] + 1e-6:
+                    best = (A_, lo, hi, ya, yb)
+    return best
+
+
+UPPLAG = 0.1
+
+
+def median_rect(f, y, w, step=0.1, min_l=0.8):
+    """Rak platta i bandet: plattans ändar = median av kordornas ändar över bandets bredd.
+    Små ojämnheter i väggliven (ritning/tolkning) jämnas ut; plattan ligger upp på stödet."""
+    ys = list(np.arange(y + 0.05, y + w - 0.02, step))
+    rows = []
+    for yy in ys:
+        ch = _chords(f, yy)
+        if ch:
+            rows.append(max(ch, key=lambda iv: iv[1] - iv[0]))
+    if len(rows) < 0.5 * len(ys):
+        return None
+    # dominerande kordan: de som överlappar medianintervallet
+    lo = float(np.median([r[0] for r in rows]))
+    hi = float(np.median([r[1] for r in rows]))
+    if hi - lo < min_l:
+        return None
+    return lo, hi
+
+
+def lay_strips(field, ang, W, min_area=0.3, Lmax=None):
+    """Raka rektangulära plattor i band med bredd W vinkelrätt mot spannet ang.
+    Delar av fältet som inte rymmer en hel rektangel (snedskurna kanter) gjuts på plats."""
     c = field.centroid
     f = _rot(field, ang, c)
     x0, y0, x1, y1 = f.bounds
+    # plattan läggs upp ~0,1 m på stöden -> mät kordor i fältet utvidgat med upplaget
+    fu = f.buffer(UPPLAG, join_style=2)
     out = []
     y = y0
     for w in strip_widths(y1 - y0, W):
-        piece = f.intersection(box(x0 - 1, y, x1 + 1, y + w))
-        parts = []
-        for p in as_polys(piece):
-            bx0, by0, bx1, by1 = p.bounds
-            if Lmax and bx1 - bx0 > Lmax:
-                # för lång platta (fält med flera ben): dela i lika delar, skarv över stöd/lätt vägg
-                k = math.ceil((bx1 - bx0) / Lmax)
-                for j in range(k):
-                    parts += as_polys(p.intersection(box(bx0 + (bx1 - bx0) * j / k, by0 - 1, bx0 + (bx1 - bx0) * (j + 1) / k, by1 + 1)))
-            else:
-                parts.append(p)
-        for p in parts:
-            if p.area < min_area:
-                continue
-            bx0, by0, bx1, by1 = p.bounds
-            out.append((_unrot(p, ang, c), min(w, by1 - by0), bx1 - bx0))
+        r = median_rect(fu, y, w)
+        if r:
+            lo, hi = r
+            ya, yb = y, y + w
+            L = hi - lo
+            k = math.ceil(L / Lmax) if Lmax and L > Lmax else 1
+            for j in range(k):
+                g = box(lo + L * j / k, ya, lo + L * (j + 1) / k, yb)
+                if g.area >= min_area:
+                    out.append((_unrot(g, ang, c), yb - ya, L / k))
         y += w
     return out
 
@@ -334,7 +405,7 @@ class ModelV4(ModelV3):
                 W, name, cat, th, pre = A['plattbarlag_bredd'], 'Plattbärlag 50', 'Plattbärlag', 0.05, 'PB'
             else:
                 W, name, cat, th, pre = 1.2, f'HDF {int(A.get("hdf_tjocklek", 0.32) * 1000)}', 'HDF', A.get('hdf_tjocklek', 0.32), 'HD'
-            std = abs(w - W) < 0.05 and g.area > 0.9 * w * L
+            std = abs(w - W) < 0.05
             typ = f'{name} b={int(W * 1000)}' if std else f'{name} passbit'
             el = Element(self.nid(pre), cat, typ, plan, b, zt, L, w, th, g.area, g.area, g.area * th,
                          f'{"standard" if std else "passbit"} b={w:.2f}; spann {span:.1f} m', g)

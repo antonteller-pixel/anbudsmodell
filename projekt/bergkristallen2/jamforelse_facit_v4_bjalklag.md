@@ -37,3 +37,17 @@ v4 (`config_v4.json`, `anbud/model_v4.py`) är byggd blint från samma A-ritning
 - **Felaktigt sammanslagna fält:** i två lägenheter i västra raden i Hus 7 och i sydvästra hörnet i Hus 8 saknas en skiljevägg. Där slås två rum ihop och plattorna går åt fel håll.
 - **HDF något kortare än i facit:** fler mellanbalkar läggs än konstruktören behöver (7,2 m mot 8,9 m). Därför blir det 51 balkar mot 36.
 - **Gården mot söder:** podiets kontur tar med en liten kil utanför södra fasaden (trappa eller ramp på marken). Den ska bort.
+
+## Uppdatering: raka plattor (v4.1)
+Anton påpekade att facit inte har snedskurna plattor. Två regler är ändrade:
+- **Varje platta är en rak rektangel.** Plattans ändar sätts till medianen av fältets kordor över plattans bredd, och plattan ligger upp cirka 0,1 m på stödet. Ojämnheter i väggliven jämnas därmed ut. Sneda kanter, till exempel diagonala fasader och schakt, gjuts på plats.
+- **Högst en passbit per fält.** Är resten mindre än 0,6 m delas de två sista plattorna lika.
+
+| | v4 (snedskurna) | v4.1 (raka) | Facit |
+|---|---|---|---|
+| Plattbärlag, antal | 677 | 638 | 632 |
+| Plattbärlag, area | 6 571 m² | 6 921 m² | 6 933 m² |
+| Per typplan | 105 | 99 | 98 |
+| Area per typplan | 1 007 m² | 1 056 m² | 1 067 m² |
+| Passbitar (bredd ≠ 2,4 m) | 25 % plus 132 snedskurna | 21 % | 27 % |
+| HDF, antal / area | 82 / 474 m² | 80 / 494 m² | 65 / 557 m² |

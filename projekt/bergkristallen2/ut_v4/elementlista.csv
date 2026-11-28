@@ -750,691 +750,657 @@ SP013;Pelare (trä/stål);Stålpelare VKR150 (hörnloggia);Plan 14;Hus 7;34,89;0
 SP014;Pelare (trä/stål);Stålpelare VKR150 (hörnloggia);Plan 15;Hus 8;37,92;0,0;0,15;2,76;0,0;0,0;0,0;hörn utan vägg vid loggia;1;0
 SP015;Pelare (trä/stål);Stålpelare VKR150 (hörnloggia);Plan 15;Hus 7;37,92;0,0;0,15;2,76;0,0;0,0;0,0;hörn utan vägg vid loggia;1;0
 SP016;Pelare (trä/stål);Stålpelare VKR150 (hörnloggia);Plan 15;Hus 7;37,92;0,0;0,15;2,76;0,0;0,0;0,0;hörn utan vägg vid loggia;1;0
-PB001;Plattbärlag;Plattbärlag 50 b=2400;Plan 10;Podium;21,05;5,506;2,4;0,05;13,198;13,198;0,66;"standard b=2.40; spann 5.5 m";1;1
-PB002;Plattbärlag;Plattbärlag 50 b=2400;Plan 10;Podium;21,05;5,506;2,4;0,05;13,21;13,21;0,66;"standard b=2.40; spann 5.5 m";1;1
-PB003;Plattbärlag;Plattbärlag 50 passbit;Plan 10;Podium;21,05;5,506;2,4;0,05;11,658;11,658;0,583;"passbit b=2.40; spann 5.5 m";1;1
-PB004;Plattbärlag;Plattbärlag 50 b=2400;Plan 10;Podium;21,05;5,506;2,4;0,05;13,21;13,21;0,66;"standard b=2.40; spann 5.5 m";1;1
-PB005;Plattbärlag;Plattbärlag 50 b=2400;Plan 10;Podium;21,05;5,506;2,4;0,05;13,21;13,21;0,66;"standard b=2.40; spann 5.5 m";1;1
-PB006;Plattbärlag;Plattbärlag 50 b=2400;Plan 10;Podium;21,05;6,005;2,4;0,05;13,447;13,447;0,672;"standard b=2.40; spann 5.5 m";1;1
-PB007;Plattbärlag;Plattbärlag 50 passbit;Plan 10;Podium;21,05;5,346;2,4;0,05;9,954;9,954;0,498;"passbit b=2.40; spann 5.5 m";1;1
-PB008;Plattbärlag;Plattbärlag 50 passbit;Plan 10;Podium;21,05;2,948;1,475;0,05;3,262;3,262;0,163;"passbit b=1.48; spann 5.5 m";1;1
-PB009;Plattbärlag;Plattbärlag 50 passbit;Plan 10;Podium;21,05;1,474;1,475;0,05;1,087;1,087;0,054;"passbit b=1.48; spann 5.5 m";1;1
+PB001;Plattbärlag;Plattbärlag 50 b=2400;Plan 10;Podium;21,05;5,704;2,4;0,05;13,69;13,69;0,684;"standard b=2.40; spann 5.5 m";1;1
+PB002;Plattbärlag;Plattbärlag 50 b=2400;Plan 10;Podium;21,05;5,704;2,4;0,05;13,69;13,69;0,684;"standard b=2.40; spann 5.5 m";1;1
+PB003;Plattbärlag;Plattbärlag 50 b=2400;Plan 10;Podium;21,05;4,847;2,4;0,05;11,632;11,632;0,582;"standard b=2.40; spann 5.5 m";1;1
+PB004;Plattbärlag;Plattbärlag 50 b=2400;Plan 10;Podium;21,05;5,704;2,4;0,05;13,69;13,69;0,684;"standard b=2.40; spann 5.5 m";1;1
+PB005;Plattbärlag;Plattbärlag 50 b=2400;Plan 10;Podium;21,05;5,704;2,4;0,05;13,69;13,69;0,684;"standard b=2.40; spann 5.5 m";1;1
+PB006;Plattbärlag;Plattbärlag 50 b=2400;Plan 10;Podium;21,05;5,704;2,4;0,05;13,689;13,689;0,684;"standard b=2.40; spann 5.5 m";1;1
+PB007;Plattbärlag;Plattbärlag 50 b=2400;Plan 10;Podium;21,05;4,389;2,4;0,05;10,533;10,533;0,527;"standard b=2.40; spann 5.5 m";1;1
+PB008;Plattbärlag;Plattbärlag 50 passbit;Plan 10;Podium;21,05;2,44;1,475;0,05;3,6;3,6;0,18;"passbit b=1.48; spann 5.5 m";1;1
+PB009;Plattbärlag;Plattbärlag 50 passbit;Plan 10;Podium;21,05;0,966;1,475;0,05;1,425;1,425;0,071;"passbit b=1.48; spann 5.5 m";1;1
 BJ001;Pågjutning;Pågjutning 350;Plan 10;Podium;21,1;0,0;0,0;0,35;88,432;88,432;30,951;nettoarea mellan bärande väggar;1;0
-PB010;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;0,093;2,4;0,05;0,195;0,195;0,01;"passbit b=2.40; spann 1000000000.0 m";1;1
-PB011;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;4,385;2,4;0,05;6,505;6,505;0,325;"passbit b=2.40; spann 7.6 m";1;1
-PB012;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,305;2,4;0,05;11,689;11,689;0,584;"standard b=2.40; spann 7.6 m";1;1
-PB013;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;7,582;2,4;0,05;17,136;17,136;0,857;"standard b=2.40; spann 7.6 m";1;1
-PB014;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;7,582;2,4;0,05;17,63;17,63;0,881;"standard b=2.40; spann 7.6 m";1;1
-PB015;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;7,582;2,4;0,05;17,518;17,518;0,876;"standard b=2.40; spann 7.6 m";1;1
-PB016;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;7,581;2,4;0,05;14,793;14,793;0,74;"passbit b=2.40; spann 7.6 m";1;1
-PB017;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;4,72;0,742;0,05;3,433;3,433;0,172;"passbit b=0.74; spann 7.6 m";1;1
-PB018;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,984;2,4;0,05;14,334;14,334;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB019;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,983;2,4;0,05;14,255;14,255;0,713;"standard b=2.40; spann 6.0 m";1;1
-PB020;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,979;2,4;0,05;14,156;14,156;0,708;"standard b=2.40; spann 6.0 m";1;1
-PB021;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,983;2,4;0,05;13,65;13,65;0,683;"standard b=2.40; spann 6.0 m";1;1
-PB022;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;4,55;1,765;0,05;7,533;7,533;0,377;"passbit b=1.77; spann 6.0 m";1;1
-PB023;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;1,403;2,4;0,05;3,332;3,332;0,167;"standard b=2.40; spann 1.4 m";1;1
-PB024;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;1,404;2,4;0,05;3,363;3,363;0,168;"standard b=2.40; spann 1.4 m";1;1
-PB025;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;1,404;2,4;0,05;3,362;3,362;0,168;"standard b=2.40; spann 1.4 m";1;1
-PB026;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;1,402;1,082;0,05;1,514;1,514;0,076;"passbit b=1.08; spann 1.4 m";1;1
-PB027;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,974;2,4;0,05;14,221;14,221;0,711;"standard b=2.40; spann 6.0 m";1;1
-PB028;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,954;2,4;0,05;13,709;13,709;0,685;"standard b=2.40; spann 6.0 m";1;1
-PB029;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;5,888;1,187;0,05;6,963;6,963;0,348;"passbit b=1.19; spann 6.0 m";1;1
-PB030;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;1,573;2,4;0,05;3,661;3,661;0,183;"standard b=2.40; spann 1.6 m";1;1
-PB031;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;1,629;2,4;0,05;3,792;3,792;0,19;"standard b=2.40; spann 1.6 m";1;1
-PB032;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;1,572;2,4;0,05;3,767;3,767;0,188;"standard b=2.40; spann 1.6 m";1;1
-PB033;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;1,571;1,454;0,05;2,28;2,28;0,114;"passbit b=1.45; spann 1.6 m";1;1
-PB034;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;4,306;2,4;0,05;10,061;10,061;0,503;"standard b=2.40; spann 4.3 m";1;1
-PB035;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;4,327;2,4;0,05;10,179;10,179;0,509;"standard b=2.40; spann 4.3 m";1;1
-PB036;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;4,306;2,4;0,05;10,262;10,262;0,513;"standard b=2.40; spann 4.3 m";1;1
-PB037;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;4,35;1,975;0,05;8,53;8,53;0,427;"passbit b=1.98; spann 4.3 m";1;1
-PB038;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,982;2,4;0,05;14,329;14,329;0,716;"standard b=2.40; spann 6.0 m";1;1
-PB039;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,984;2,4;0,05;14,241;14,241;0,712;"standard b=2.40; spann 6.0 m";1;1
-PB040;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,984;2,4;0,05;14,186;14,186;0,709;"standard b=2.40; spann 6.0 m";1;1
-PB041;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;4,501;1,567;0,05;5,736;5,736;0,287;"passbit b=1.57; spann 6.0 m";1;1
-PB042;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;2,472;2,4;0,05;3,273;3,273;0,164;"passbit b=2.40; spann 6.1 m";1;1
-PB043;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;2,798;2,4;0,05;3,776;3,776;0,189;"passbit b=2.40; spann 6.1 m";1;1
-PB044;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;6,179;2,4;0,05;9,312;9,312;0,466;"passbit b=2.40; spann 6.1 m";1;1
-PB045;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;5,508;2,4;0,05;9,729;9,729;0,486;"passbit b=2.40; spann 6.1 m";1;1
-PB046;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,724;2,4;0,05;13,265;13,265;0,663;"standard b=2.40; spann 6.1 m";1;1
-PB047;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;5,724;2,391;0,05;8,325;8,325;0,416;"passbit b=2.39; spann 6.1 m";1;1
-PB048;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;5,724;1,418;0,05;7,191;7,191;0,36;"passbit b=1.42; spann 6.1 m";1;1
-PB049;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;6,063;2,4;0,05;14,546;14,546;0,727;"standard b=2.40; spann 6.1 m";1;1
-PB050;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;6,062;1,494;0,05;9,058;9,058;0,453;"passbit b=1.49; spann 6.1 m";1;1
-PB051;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;6,062;1,494;0,05;9,042;9,042;0,452;"passbit b=1.49; spann 6.1 m";1;1
-PB052;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,981;2,4;0,05;14,322;14,322;0,716;"standard b=2.40; spann 6.0 m";1;1
-PB053;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,982;2,4;0,05;14,347;14,347;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB054;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,982;2,4;0,05;14,349;14,349;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB055;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;5,98;1,91;0,05;10,372;10,372;0,519;"passbit b=1.91; spann 6.0 m";1;1
-PB056;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;4,662;1,743;0,05;7,75;7,75;0,387;"passbit b=1.74; spann 6.0 m";1;1
-PB057;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;1,213;2,4;0,05;1,454;1,454;0,073;"passbit b=2.40; spann 6.0 m";1;1
-PB058;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,981;2,4;0,05;14,304;14,304;0,715;"standard b=2.40; spann 6.0 m";1;1
-PB059;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,982;2,4;0,05;14,35;14,35;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB060;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,983;2,4;0,05;13,875;13,875;0,694;"standard b=2.40; spann 6.0 m";1;1
-PB061;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;5,982;1,48;0,05;8,851;8,851;0,443;"passbit b=1.48; spann 6.0 m";1;1
-PB062;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;5,982;1,48;0,05;8,837;8,837;0,442;"passbit b=1.48; spann 6.0 m";1;1
+PB010;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;3,296;2,4;0,05;7,909;7,909;0,395;"standard b=2.40; spann 7.6 m";1;1
+PB011;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,091;2,4;0,05;12,218;12,218;0,611;"standard b=2.40; spann 7.6 m";1;1
+PB012;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;7,78;2,4;0,05;18,673;18,673;0,934;"standard b=2.40; spann 7.6 m";1;1
+PB013;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;7,781;2,4;0,05;18,673;18,673;0,934;"standard b=2.40; spann 7.6 m";1;1
+PB014;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;7,78;2,4;0,05;18,671;18,671;0,934;"standard b=2.40; spann 7.6 m";1;1
+PB015;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;6,319;2,4;0,05;15,165;15,165;0,758;"standard b=2.40; spann 7.6 m";1;1
+PB016;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;4,838;0,742;0,05;3,592;3,592;0,18;"passbit b=0.74; spann 7.6 m";1;1
+PB017;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;6,181;2,4;0,05;14,833;14,833;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB018;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;6,18;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB019;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;6,12;2,4;0,05;14,689;14,689;0,734;"standard b=2.40; spann 6.0 m";1;1
+PB020;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;6,18;2,4;0,05;14,832;14,832;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB021;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;4,516;1,765;0,05;7,971;7,971;0,399;"passbit b=1.77; spann 6.0 m";1;1
+PB022;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;1,6;2,4;0,05;3,841;3,841;0,192;"standard b=2.40; spann 1.4 m";1;1
+PB023;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;1,601;2,4;0,05;3,843;3,843;0,192;"standard b=2.40; spann 1.4 m";1;1
+PB024;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;1,601;2,4;0,05;3,842;3,842;0,192;"standard b=2.40; spann 1.4 m";1;1
+PB025;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;1,6;1,082;0,05;1,732;1,732;0,087;"passbit b=1.08; spann 1.4 m";1;1
+PB026;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;6,172;2,4;0,05;14,812;14,812;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB027;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;6,091;2,4;0,05;14,62;14,62;0,731;"standard b=2.40; spann 6.0 m";1;1
+PB028;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;6,084;1,187;0,05;7,223;7,223;0,361;"passbit b=1.19; spann 6.0 m";1;1
+PB029;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;1,77;2,4;0,05;4,249;4,249;0,212;"standard b=2.40; spann 1.6 m";1;1
+PB030;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;1,771;2,4;0,05;4,249;4,249;0,212;"standard b=2.40; spann 1.6 m";1;1
+PB031;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;1,77;2,4;0,05;4,247;4,247;0,212;"standard b=2.40; spann 1.6 m";1;1
+PB032;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;1,769;1,454;0,05;2,573;2,573;0,129;"passbit b=1.45; spann 1.6 m";1;1
+PB033;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;4,397;2,4;0,05;10,552;10,552;0,528;"standard b=2.40; spann 4.3 m";1;1
+PB034;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;4,441;2,4;0,05;10,658;10,658;0,533;"standard b=2.40; spann 4.3 m";1;1
+PB035;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;4,476;2,4;0,05;10,742;10,742;0,537;"standard b=2.40; spann 4.3 m";1;1
+PB036;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;4,525;1,975;0,05;8,94;8,94;0,447;"passbit b=1.98; spann 4.3 m";1;1
+PB037;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;6,18;2,4;0,05;14,832;14,832;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB038;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;6,102;2,4;0,05;14,644;14,644;0,732;"standard b=2.40; spann 6.0 m";1;1
+PB039;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;6,181;2,4;0,05;14,834;14,834;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB040;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;4,7;1,567;0,05;7,366;7,366;0,368;"passbit b=1.57; spann 6.0 m";1;1
+PB041;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;1,624;2,4;0,05;3,898;3,898;0,195;"standard b=2.40; spann 6.1 m";1;1
+PB042;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;1,798;2,4;0,05;4,315;4,315;0,216;"standard b=2.40; spann 6.1 m";1;1
+PB043;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,029;2,4;0,05;12,07;12,07;0,603;"standard b=2.40; spann 6.1 m";1;1
+PB044;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;4,702;2,4;0,05;11,285;11,285;0,564;"standard b=2.40; spann 6.1 m";1;1
+PB045;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;8,295;2,4;0,05;19,907;19,907;0,995;"standard b=2.40; spann 6.1 m";1;1
+PB046;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;8,295;2,4;0,05;19,907;19,907;0,995;"standard b=2.40; spann 6.1 m";1;1
+PB047;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;6,261;2,4;0,05;15,026;15,026;0,751;"standard b=2.40; spann 6.1 m";1;1
+PB048;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;6,261;1,494;0,05;9,356;9,356;0,468;"passbit b=1.49; spann 6.1 m";1;1
+PB049;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;6,261;1,494;0,05;9,356;9,356;0,468;"passbit b=1.49; spann 6.1 m";1;1
+PB050;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;6,179;2,4;0,05;14,829;14,829;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB051;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;6,179;2,4;0,05;14,83;14,83;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB052;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;6,179;2,4;0,05;14,829;14,829;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB053;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;6,178;1,91;0,05;11,799;11,799;0,59;"passbit b=1.91; spann 6.0 m";1;1
+PB054;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;4,583;2,4;0,05;10,999;10,999;0,55;"standard b=2.40; spann 6.0 m";1;1
+PB055;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB056;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB057;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;6,179;2,4;0,05;14,83;14,83;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB058;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;6,181;1,48;0,05;9,147;9,147;0,457;"passbit b=1.48; spann 6.0 m";1;1
+PB059;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;6,18;1,48;0,05;9,147;9,147;0,457;"passbit b=1.48; spann 6.0 m";1;1
 BJ002;Pågjutning;Pågjutning 220;Plan 12;Hus 8;28,61;0,0;0,0;0,22;498,682;498,682;109,71;nettoarea mellan bärande väggar;1;0
-PB063;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;1,975;2,4;0,05;2,788;2,788;0,139;"passbit b=2.40; spann 2.0 m";1;1
-PB064;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;1,976;2,4;0,05;4,25;4,25;0,212;"passbit b=2.40; spann 2.0 m";1;1
-PB065;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;0,986;0,984;0,05;0,485;0,485;0,024;"passbit b=0.98; spann 2.0 m";1;1
-PB066;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;5,458;2,4;0,05;3,805;3,805;0,19;"passbit b=2.40; spann 6.0 m";1;1
-PB067;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,982;2,4;0,05;14,216;14,216;0,711;"standard b=2.40; spann 6.0 m";1;1
-PB068;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,981;2,4;0,05;13,887;13,887;0,694;"standard b=2.40; spann 6.0 m";1;1
-PB069;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,982;2,4;0,05;14,253;14,253;0,713;"standard b=2.40; spann 6.0 m";1;1
-PB070;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;5,981;0,827;0,05;4,934;4,934;0,247;"passbit b=0.83; spann 6.0 m";1;1
-PB071;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;1,753;2,4;0,05;2,523;2,523;0,126;"passbit b=2.40; spann 6.0 m";1;1
-PB072;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;0,634;0,682;0,05;0,216;0,216;0,011;"passbit b=0.68; spann 6.0 m";1;1
-PB073;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;2,762;1,332;0,05;3,639;3,639;0,182;"passbit b=1.33; spann 6.0 m";1;1
-PB074;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,981;2,4;0,05;13,771;13,771;0,689;"standard b=2.40; spann 6.0 m";1;1
-PB075;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,982;2,4;0,05;13,891;13,891;0,695;"standard b=2.40; spann 6.0 m";1;1
-PB076;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;5,981;1,393;0,05;8,332;8,332;0,417;"passbit b=1.39; spann 6.0 m";1;1
-PB077;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;5,98;1,393;0,05;6,2;6,2;0,31;"passbit b=1.39; spann 6.0 m";1;1
-PB078;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,982;2,4;0,05;14,265;14,265;0,713;"standard b=2.40; spann 6.0 m";1;1
-PB079;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,981;2,4;0,05;13,888;13,888;0,694;"standard b=2.40; spann 6.0 m";1;1
-PB080;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;5,982;2,4;0,05;12,871;12,871;0,644;"passbit b=2.40; spann 6.0 m";1;1
-PB081;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;3,531;1,75;0,05;5,666;5,666;0,283;"passbit b=1.75; spann 6.0 m";1;1
-PB082;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;5,978;2,4;0,05;5,832;5,832;0,292;"passbit b=2.40; spann 6.0 m";1;1
-PB083;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,981;2,4;0,05;13,969;13,969;0,698;"standard b=2.40; spann 6.0 m";1;1
-PB084;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,982;2,394;0,05;14,303;14,303;0,715;"standard b=2.39; spann 6.0 m";1;1
-PB085;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;3,007;2,4;0,05;6,886;6,886;0,344;"standard b=2.40; spann 3.0 m";1;1
-PB086;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;0,904;0,943;0,05;0,426;0,426;0,021;"passbit b=0.94; spann 3.0 m";1;1
-PB087;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;5,346;1,721;0,05;7,815;7,815;0,391;"passbit b=1.72; spann 3.0 m";1;1
-PB088;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.4 m";1;1
-PB089;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.4 m";1;1
-PB090;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.4 m";1;1
-PB091;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.4 m";1;1
-PB092;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;4,552;2,4;0,05;6,496;6,496;0,325;"passbit b=2.40; spann 7.4 m";1;1
-PB093;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,051;2,4;0,05;11,098;11,098;0,555;"standard b=2.40; spann 7.4 m";1;1
-PB094;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;4,919;2,4;0,05;4,345;4,345;0,217;"passbit b=2.40; spann 7.4 m";1;1
-PB095;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.4 m";1;1
-PB096;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;7,781;2,4;0,05;13,34;13,34;0,667;"passbit b=2.40; spann 7.4 m";1;1
-PB097;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;7,782;2,4;0,05;16,275;16,275;0,814;"passbit b=2.40; spann 7.4 m";1;1
-PB098;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;7,782;2,4;0,05;18,018;18,018;0,901;"standard b=2.40; spann 7.4 m";1;1
-PB099;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;7,782;2,4;0,05;16,8;16,8;0,84;"passbit b=2.40; spann 7.4 m";1;1
-PB100;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;7,781;2,4;0,05;18,611;18,611;0,931;"standard b=2.40; spann 7.4 m";1;1
-PB101;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;7,781;1,799;0,05;13,975;13,975;0,699;"passbit b=1.80; spann 7.4 m";1;1
-PB102;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;6,903;2,4;0,05;13,924;13,924;0,696;"passbit b=2.40; spann 5.8 m";1;1
-PB103;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,82;2,4;0,05;13,441;13,441;0,672;"standard b=2.40; spann 5.8 m";1;1
-PB104;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,82;2,4;0,05;13,743;13,743;0,687;"standard b=2.40; spann 5.8 m";1;1
-PB105;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;5,82;0,77;0,05;4,405;4,405;0,22;"passbit b=0.77; spann 5.8 m";1;1
-PB106;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;5,695;2,4;0,05;12,236;12,236;0,612;"passbit b=2.40; spann 5.3 m";1;1
-PB107;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,348;2,4;0,05;12,83;12,83;0,641;"standard b=2.40; spann 5.3 m";1;1
-PB108;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;5,347;1,183;0,05;6,24;6,24;0,312;"passbit b=1.18; spann 5.3 m";1;1
-PB109;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;4,882;2,4;0,05;11,513;11,513;0,576;"standard b=2.40; spann 4.9 m";1;1
-PB110;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;4,882;2,4;0,05;11,685;11,685;0,584;"standard b=2.40; spann 4.9 m";1;1
-PB111;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;4,882;1,179;0,05;5,674;5,674;0,284;"passbit b=1.18; spann 4.9 m";1;1
-PB112;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,98;2,4;0,05;14,181;14,181;0,709;"standard b=2.40; spann 6.0 m";1;1
-PB113;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,981;2,4;0,05;13,804;13,804;0,69;"standard b=2.40; spann 6.0 m";1;1
-PB114;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,981;2,4;0,05;14,174;14,174;0,709;"standard b=2.40; spann 6.0 m";1;1
-PB115;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;5,979;0,864;0,05;5,151;5,151;0,258;"passbit b=0.86; spann 6.0 m";1;1
+PB060;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;1,44;2,4;0,05;3,457;3,457;0,173;"standard b=2.40; spann 2.0 m";1;1
+PB061;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;2,175;2,4;0,05;5,219;5,219;0,261;"standard b=2.40; spann 2.0 m";1;1
+PB062;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;1,443;2,4;0,05;3,463;3,463;0,173;"standard b=2.40; spann 6.0 m";1;1
+PB063;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;6,18;2,4;0,05;14,832;14,832;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB064;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;6,179;2,4;0,05;14,828;14,828;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB065;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;6,18;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB066;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;6,18;0,827;0,05;5,114;5,114;0,256;"passbit b=0.83; spann 6.0 m";1;1
+PB067;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;2,956;2,4;0,05;7,094;7,094;0,355;"standard b=2.40; spann 6.0 m";1;1
+PB068;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;6,179;2,4;0,05;14,829;14,829;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB069;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;6,179;2,4;0,05;14,83;14,83;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB070;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;6,18;1,393;0,05;8,611;8,611;0,431;"passbit b=1.39; spann 6.0 m";1;1
+PB071;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;5,696;1,393;0,05;7,936;7,936;0,397;"passbit b=1.39; spann 6.0 m";1;1
+PB072;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;6,18;2,4;0,05;14,832;14,832;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB073;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;6,179;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB074;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;6,179;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB075;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;3,502;1,75;0,05;6,13;6,13;0,306;"passbit b=1.75; spann 6.0 m";1;1
+PB076;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;3,099;2,4;0,05;7,437;7,437;0,372;"standard b=2.40; spann 6.0 m";1;1
+PB077;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;6,179;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB078;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;6,18;2,394;0,05;14,797;14,797;0,74;"standard b=2.39; spann 6.0 m";1;1
+PB079;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;3,162;2,4;0,05;7,59;7,59;0,379;"standard b=2.40; spann 3.0 m";1;1
+PB080;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;4,545;1,721;0,05;7,825;7,825;0,391;"passbit b=1.72; spann 3.0 m";1;1
+PB081;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.4 m";1;1
+PB082;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.4 m";1;1
+PB083;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.4 m";1;1
+PB084;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.4 m";1;1
+PB085;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;1,65;2,4;0,05;3,96;3,96;0,198;"standard b=2.40; spann 7.4 m";1;1
+PB086;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;4,741;2,4;0,05;11,378;11,378;0,569;"standard b=2.40; spann 7.4 m";1;1
+PB087;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;1,601;2,4;0,05;3,842;3,842;0,192;"standard b=2.40; spann 7.4 m";1;1
+PB088;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.4 m";1;1
+PB089;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;7,979;2,4;0,05;19,15;19,15;0,958;"standard b=2.40; spann 7.4 m";1;1
+PB090;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;4,437;2,4;0,05;10,649;10,649;0,532;"standard b=2.40; spann 7.4 m";1;1
+PB091;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;7,979;2,4;0,05;19,15;19,15;0,957;"standard b=2.40; spann 7.4 m";1;1
+PB092;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;3,694;2,4;0,05;8,865;8,865;0,443;"standard b=2.40; spann 7.4 m";1;1
+PB093;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;7,979;2,4;0,05;19,15;19,15;0,958;"standard b=2.40; spann 7.4 m";1;1
+PB094;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;7,98;1,799;0,05;14,359;14,359;0,718;"passbit b=1.80; spann 7.4 m";1;1
+PB095;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;6,058;2,4;0,05;14,54;14,54;0,727;"standard b=2.40; spann 5.8 m";1;1
+PB096;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;6,02;2,4;0,05;14,447;14,447;0,722;"standard b=2.40; spann 5.8 m";1;1
+PB097;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;6,02;2,4;0,05;14,447;14,447;0,722;"standard b=2.40; spann 5.8 m";1;1
+PB098;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;6,02;0,77;0,05;4,632;4,632;0,232;"passbit b=0.77; spann 5.8 m";1;1
+PB099;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,519;2,4;0,05;13,246;13,246;0,662;"standard b=2.40; spann 5.3 m";1;1
+PB100;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,546;2,4;0,05;13,31;13,31;0,665;"standard b=2.40; spann 5.3 m";1;1
+PB101;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;5,546;1,183;0,05;6,561;6,561;0,328;"passbit b=1.18; spann 5.3 m";1;1
+PB102;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,07;2,4;0,05;12,168;12,168;0,608;"standard b=2.40; spann 4.9 m";1;1
+PB103;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,082;2,4;0,05;12,197;12,197;0,61;"standard b=2.40; spann 4.9 m";1;1
+PB104;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;5,082;1,179;0,05;5,99;5,99;0,299;"passbit b=1.18; spann 4.9 m";1;1
+PB105;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;6,179;2,4;0,05;14,829;14,829;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB106;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;6,178;2,4;0,05;14,826;14,826;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB107;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;6,178;2,4;0,05;14,828;14,828;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB108;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;6,179;0,864;0,05;5,338;5,338;0,267;"passbit b=0.86; spann 6.0 m";1;1
 BJ003;Pågjutning;Pågjutning 220;Plan 12;Hus 7;28,61;0,0;0,0;0,22;481,56;481,56;105,943;nettoarea mellan bärande väggar;1;0
-PB116;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,984;2,4;0,05;14,332;14,332;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB117;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,984;2,4;0,05;13,779;13,779;0,689;"standard b=2.40; spann 6.0 m";1;1
-PB118;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,982;2,4;0,05;14,349;14,349;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB119;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,981;2,4;0,05;13,647;13,647;0,682;"standard b=2.40; spann 6.0 m";1;1
-PB120;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;4,549;1,765;0,05;7,531;7,531;0,377;"passbit b=1.77; spann 6.0 m";1;1
-PB121;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;3,299;2,4;0,05;7,904;7,904;0,395;"standard b=2.40; spann 3.8 m";1;1
-PB122;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;3,299;2,4;0,05;4,997;4,997;0,25;"passbit b=2.40; spann 3.8 m";1;1
-PB123;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;1,617;2,4;0,05;3,498;3,498;0,175;"standard b=2.40; spann 3.8 m";1;1
-PB124;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;1,403;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 3.8 m";1;1
-PB125;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;1,403;2,4;0,05;3,359;3,359;0,168;"standard b=2.40; spann 3.8 m";1;1
-PB126;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;1,403;2,4;0,05;3,359;3,359;0,168;"standard b=2.40; spann 3.8 m";1;1
-PB127;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;1,403;2,4;0,05;3,361;3,361;0,168;"standard b=2.40; spann 3.8 m";1;1
-PB128;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;1,403;2,4;0,05;3,362;3,362;0,168;"standard b=2.40; spann 3.8 m";1;1
-PB129;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;3,704;2,4;0,05;5,834;5,834;0,292;"passbit b=2.40; spann 3.8 m";1;1
-PB130;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;4,413;2,4;0,05;9,733;9,733;0,487;"standard b=2.40; spann 3.8 m";1;1
-PB131;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;6,634;2,4;0,05;7,305;7,305;0,365;"passbit b=2.40; spann 3.8 m";1;1
-PB132;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;7,816;2,4;0,05;7,313;7,313;0,366;"passbit b=2.40; spann 3.8 m";1;1
-PB133;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;7,462;2,4;0,05;10,091;10,091;0,505;"passbit b=2.40; spann 3.8 m";1;1
-PB134;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;8,017;2,4;0,05;16,315;16,315;0,816;"passbit b=2.40; spann 3.8 m";1;1
-PB135;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;7,668;2,4;0,05;15,73;15,73;0,786;"passbit b=2.40; spann 3.8 m";1;1
-PB136;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;5,095;2,057;0,05;5,241;5,241;0,262;"passbit b=2.06; spann 3.8 m";1;1
-PB137;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;4,413;2,4;0,05;10,475;10,475;0,524;"standard b=2.40; spann 5.2 m";1;1
-PB138;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;6,025;2,4;0,05;12,491;12,491;0,625;"passbit b=2.40; spann 5.2 m";1;1
-PB139;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;6,095;1,18;0,05;6,473;6,473;0,324;"passbit b=1.18; spann 5.2 m";1;1
-PB140;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;1,573;2,4;0,05;3,661;3,661;0,183;"standard b=2.40; spann 1.6 m";1;1
-PB141;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;1,663;2,4;0,05;3,806;3,806;0,19;"standard b=2.40; spann 1.6 m";1;1
-PB142;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;1,572;2,4;0,05;3,767;3,767;0,188;"standard b=2.40; spann 1.6 m";1;1
-PB143;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;1,571;1,454;0,05;2,28;2,28;0,114;"passbit b=1.45; spann 1.6 m";1;1
-PB144;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;4,306;2,4;0,05;10,061;10,061;0,503;"standard b=2.40; spann 4.3 m";1;1
-PB145;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;4,327;2,4;0,05;10,179;10,179;0,509;"standard b=2.40; spann 4.3 m";1;1
-PB146;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;4,306;2,4;0,05;10,262;10,262;0,513;"standard b=2.40; spann 4.3 m";1;1
-PB147;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;4,35;1,975;0,05;8,53;8,53;0,427;"passbit b=1.98; spann 4.3 m";1;1
-PB148;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,982;2,4;0,05;14,328;14,328;0,716;"standard b=2.40; spann 6.0 m";1;1
-PB149;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,984;2,4;0,05;13,742;13,742;0,687;"standard b=2.40; spann 6.0 m";1;1
-PB150;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,984;2,4;0,05;14,185;14,185;0,709;"standard b=2.40; spann 6.0 m";1;1
-PB151;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;4,501;1,567;0,05;5,736;5,736;0,287;"passbit b=1.57; spann 6.0 m";1;1
-PB152;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,981;2,4;0,05;14,321;14,321;0,716;"standard b=2.40; spann 6.0 m";1;1
-PB153;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,982;2,4;0,05;14,347;14,347;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB154;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,982;2,4;0,05;14,349;14,349;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB155;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;5,98;1,91;0,05;10,372;10,372;0,519;"passbit b=1.91; spann 6.0 m";1;1
-PB156;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;4,663;2,014;0,05;8,999;8,999;0,45;"passbit b=2.01; spann 6.0 m";1;1
-PB157;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;1,213;2,4;0,05;1,454;1,454;0,073;"passbit b=2.40; spann 6.0 m";1;1
-PB158;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,983;2,4;0,05;14,307;14,307;0,715;"standard b=2.40; spann 6.0 m";1;1
-PB159;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,983;2,4;0,05;14,354;14,354;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB160;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,983;2,4;0,05;13,745;13,745;0,687;"standard b=2.40; spann 6.0 m";1;1
-PB161;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;5,982;1,344;0,05;8,041;8,041;0,402;"passbit b=1.34; spann 6.0 m";1;1
-PB162;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;5,981;1,344;0,05;8,026;8,026;0,401;"passbit b=1.34; spann 6.0 m";1;1
-PB163;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;4,385;2,4;0,05;6,505;6,505;0,325;"passbit b=2.40; spann 6.0 m";1;1
-PB164;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,305;2,4;0,05;11,689;11,689;0,584;"standard b=2.40; spann 6.0 m";1;1
-PB165;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,983;2,4;0,05;14,106;14,106;0,705;"standard b=2.40; spann 6.0 m";1;1
-PB166;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,983;2,4;0,05;14,35;14,35;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB167;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,981;2,4;0,05;14,35;14,35;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB168;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,981;2,4;0,05;13,943;13,943;0,697;"standard b=2.40; spann 6.0 m";1;1
-PB169;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;4,959;0,742;0,05;3,629;3,629;0,181;"passbit b=0.74; spann 6.0 m";1;1
+PB109;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;6,181;2,4;0,05;14,833;14,833;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB110;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;6,18;2,4;0,05;14,832;14,832;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB111;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;6,179;2,4;0,05;14,83;14,83;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB112;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;6,178;2,4;0,05;14,828;14,828;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB113;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;4,515;1,765;0,05;7,969;7,969;0,398;"passbit b=1.77; spann 6.0 m";1;1
+PB114;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;3,496;2,4;0,05;8,39;8,39;0,42;"standard b=2.40; spann 3.8 m";1;1
+PB115;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;2,191;2,4;0,05;5,258;5,258;0,263;"standard b=2.40; spann 3.8 m";1;1
+PB116;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB117;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB118;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;1,6;2,4;0,05;3,839;3,839;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB119;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;1,6;2,4;0,05;3,839;3,839;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB120;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;1,6;2,4;0,05;3,841;3,841;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB121;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;1,601;2,4;0,05;3,842;3,842;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB122;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;2,801;2,4;0,05;6,721;6,721;0,336;"standard b=2.40; spann 3.8 m";1;1
+PB123;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;4,592;2,4;0,05;11,021;11,021;0,551;"standard b=2.40; spann 3.8 m";1;1
+PB124;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;4,286;2,4;0,05;10,287;10,287;0,514;"standard b=2.40; spann 3.8 m";1;1
+PB125;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;3,533;2,4;0,05;8,48;8,48;0,424;"standard b=2.40; spann 3.8 m";1;1
+PB126;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;3,623;2,4;0,05;8,696;8,696;0,435;"standard b=2.40; spann 3.8 m";1;1
+PB127;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;7,022;2,4;0,05;16,853;16,853;0,843;"standard b=2.40; spann 3.8 m";1;1
+PB128;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;6,819;2,4;0,05;16,366;16,366;0,818;"standard b=2.40; spann 3.8 m";1;1
+PB129;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;2,952;2,057;0,05;6,072;6,072;0,304;"passbit b=2.06; spann 3.8 m";1;1
+PB130;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;4,571;2,4;0,05;10,97;10,97;0,548;"standard b=2.40; spann 5.2 m";1;1
+PB131;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,464;2,4;0,05;13,113;13,113;0,656;"standard b=2.40; spann 5.2 m";1;1
+PB132;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;3,295;1,18;0,05;3,888;3,888;0,194;"passbit b=1.18; spann 5.2 m";1;1
+PB133;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;1,77;2,4;0,05;4,249;4,249;0,212;"standard b=2.40; spann 1.6 m";1;1
+PB134;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;1,771;2,4;0,05;4,249;4,249;0,212;"standard b=2.40; spann 1.6 m";1;1
+PB135;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;1,77;2,4;0,05;4,247;4,247;0,212;"standard b=2.40; spann 1.6 m";1;1
+PB136;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;1,769;1,454;0,05;2,573;2,573;0,129;"passbit b=1.45; spann 1.6 m";1;1
+PB137;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;4,397;2,4;0,05;10,552;10,552;0,528;"standard b=2.40; spann 4.3 m";1;1
+PB138;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;4,441;2,4;0,05;10,658;10,658;0,533;"standard b=2.40; spann 4.3 m";1;1
+PB139;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;4,476;2,4;0,05;10,742;10,742;0,537;"standard b=2.40; spann 4.3 m";1;1
+PB140;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;4,525;1,975;0,05;8,94;8,94;0,447;"passbit b=1.98; spann 4.3 m";1;1
+PB141;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;6,179;2,4;0,05;14,83;14,83;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB142;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB143;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;6,181;2,4;0,05;14,833;14,833;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB144;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;4,7;1,567;0,05;7,366;7,366;0,368;"passbit b=1.57; spann 6.0 m";1;1
+PB145;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;6,178;2,4;0,05;14,828;14,828;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB146;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;6,179;2,4;0,05;14,83;14,83;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB147;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;6,179;2,4;0,05;14,829;14,829;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB148;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;6,178;1,91;0,05;11,798;11,798;0,59;"passbit b=1.91; spann 6.0 m";1;1
+PB149;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;4,712;2,4;0,05;11,308;11,308;0,565;"standard b=2.40; spann 6.0 m";1;1
+PB150;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;6,181;2,4;0,05;14,834;14,834;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB151;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;6,181;2,4;0,05;14,834;14,834;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB152;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;6,18;2,4;0,05;14,832;14,832;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB153;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;6,181;1,344;0,05;8,31;8,31;0,415;"passbit b=1.34; spann 6.0 m";1;1
+PB154;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;6,18;1,344;0,05;8,31;8,31;0,415;"passbit b=1.34; spann 6.0 m";1;1
+PB155;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;3,296;2,4;0,05;7,909;7,909;0,395;"standard b=2.40; spann 6.0 m";1;1
+PB156;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,091;2,4;0,05;12,218;12,218;0,611;"standard b=2.40; spann 6.0 m";1;1
+PB157;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;6,181;2,4;0,05;14,834;14,834;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB158;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB159;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB160;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB161;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;5,099;0,742;0,05;3,785;3,785;0,189;"passbit b=0.74; spann 6.0 m";1;1
 BJ004;Pågjutning;Pågjutning 220;Plan 13;Hus 8;31,64;0,0;0,0;0,22;492,665;492,665;108,386;nettoarea mellan bärande väggar;1;0
-PB170;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,982;2,4;0,05;14,338;14,338;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB171;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,981;2,4;0,05;13,888;13,888;0,694;"standard b=2.40; spann 6.0 m";1;1
-PB172;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,982;2,4;0,05;12,828;12,828;0,641;"passbit b=2.40; spann 6.0 m";1;1
-PB173;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;3,489;1,75;0,05;5,631;5,631;0,282;"passbit b=1.75; spann 6.0 m";1;1
-PB174;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,98;2,4;0,05;3,896;3,896;0,195;"passbit b=2.40; spann 6.0 m";1;1
-PB175;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,981;2,4;0,05;14,351;14,351;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB176;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,981;2,4;0,05;14,35;14,35;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB177;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,982;2,4;0,05;13,667;13,667;0,683;"standard b=2.40; spann 6.0 m";1;1
-PB178;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;2,794;1,035;0,05;2,886;2,886;0,144;"passbit b=1.03; spann 6.0 m";1;1
-PB179;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;1,585;1,037;0,05;1,627;1,627;0,081;"passbit b=1.04; spann 6.0 m";1;1
-PB180;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;1,753;2,4;0,05;2,52;2,52;0,126;"passbit b=2.40; spann 6.0 m";1;1
-PB181;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;0,634;0,682;0,05;0,216;0,216;0,011;"passbit b=0.68; spann 6.0 m";1;1
-PB182;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;2,762;1,33;0,05;3,633;3,633;0,182;"passbit b=1.33; spann 6.0 m";1;1
-PB183;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,981;2,4;0,05;13,771;13,771;0,689;"standard b=2.40; spann 6.0 m";1;1
-PB184;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,981;2,4;0,05;13,891;13,891;0,695;"standard b=2.40; spann 6.0 m";1;1
-PB185;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,982;2,4;0,05;14,351;14,351;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB186;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,982;2,163;0,05;3,553;3,553;0,178;"passbit b=2.16; spann 6.0 m";1;1
-PB187;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,978;2,4;0,05;5,555;5,555;0,278;"passbit b=2.40; spann 6.0 m";1;1
-PB188;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,981;2,4;0,05;13,969;13,969;0,698;"standard b=2.40; spann 6.0 m";1;1
-PB189;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,981;1,23;0,05;7,354;7,354;0,368;"passbit b=1.23; spann 6.0 m";1;1
-PB190;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,981;1,23;0,05;7,34;7,34;0,367;"passbit b=1.23; spann 6.0 m";1;1
-PB191;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;3,007;2,4;0,05;6,886;6,886;0,344;"standard b=2.40; spann 3.0 m";1;1
-PB192;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;0,745;0,596;0,05;0,222;0,222;0,011;"passbit b=0.60; spann 3.0 m";1;1
-PB193;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,332;1,721;0,05;7,732;7,732;0,387;"passbit b=1.72; spann 3.0 m";1;1
-PB194;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.8 m";1;1
-PB195;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.8 m";1;1
-PB196;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.8 m";1;1
-PB197;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.8 m";1;1
-PB198;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;3,879;2,4;0,05;5,779;5,779;0,289;"passbit b=2.40; spann 7.8 m";1;1
-PB199;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,395;2,4;0,05;11,266;11,266;0,563;"passbit b=2.40; spann 7.8 m";1;1
-PB200;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,395;1,279;0,05;6,889;6,889;0,344;"passbit b=1.28; spann 7.8 m";1;1
-PB201;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,395;2,4;0,05;6,683;6,683;0,334;"passbit b=2.40; spann 7.8 m";1;1
-PB202;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,395;2,4;0,05;12,946;12,946;0,647;"standard b=2.40; spann 7.8 m";1;1
-PB203;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;7,782;2,4;0,05;18,672;18,672;0,934;"standard b=2.40; spann 7.8 m";1;1
-PB204;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;7,782;2,4;0,05;18,672;18,672;0,934;"standard b=2.40; spann 7.8 m";1;1
-PB205;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;7,782;2,4;0,05;17,581;17,581;0,879;"standard b=2.40; spann 7.8 m";1;1
-PB206;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;7,782;2,4;0,05;18,013;18,013;0,901;"standard b=2.40; spann 7.8 m";1;1
-PB207;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;7,782;2,4;0,05;16,819;16,819;0,841;"standard b=2.40; spann 7.8 m";1;1
-PB208;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;7,782;2,4;0,05;18,672;18,672;0,934;"standard b=2.40; spann 7.8 m";1;1
-PB209;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;7,781;1,799;0,05;13,975;13,975;0,699;"passbit b=1.80; spann 7.8 m";1;1
-PB210;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;6,903;2,4;0,05;13,924;13,924;0,696;"passbit b=2.40; spann 5.8 m";1;1
-PB211;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,82;2,4;0,05;13,441;13,441;0,672;"standard b=2.40; spann 5.8 m";1;1
-PB212;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,82;2,4;0,05;13,743;13,743;0,687;"standard b=2.40; spann 5.8 m";1;1
-PB213;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,82;0,77;0,05;4,478;4,478;0,224;"passbit b=0.77; spann 5.8 m";1;1
-PB214;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,695;2,4;0,05;12,236;12,236;0,612;"passbit b=2.40; spann 5.3 m";1;1
-PB215;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,348;2,4;0,05;12,769;12,769;0,638;"standard b=2.40; spann 5.3 m";1;1
-PB216;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,283;1,183;0,05;6,214;6,214;0,311;"passbit b=1.18; spann 5.3 m";1;1
-PB217;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,981;2,4;0,05;14,334;14,334;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB218;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,981;2,4;0,05;13,891;13,891;0,695;"standard b=2.40; spann 6.0 m";1;1
-PB219;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,981;2,4;0,05;14,174;14,174;0,709;"standard b=2.40; spann 6.0 m";1;1
-PB220;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,979;0,864;0,05;5,151;5,151;0,258;"passbit b=0.86; spann 6.0 m";1;1
+PB162;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;6,18;2,4;0,05;14,832;14,832;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB163;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;6,179;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB164;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;6,179;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB165;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;3,487;1,75;0,05;6,104;6,104;0,305;"passbit b=1.75; spann 6.0 m";1;1
+PB166;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;1,644;2,4;0,05;3,947;3,947;0,197;"standard b=2.40; spann 6.0 m";1;1
+PB167;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;6,18;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB168;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB169;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;6,179;2,4;0,05;14,829;14,829;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB170;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;2,993;1,037;0,05;3,104;3,104;0,155;"passbit b=1.04; spann 6.0 m";1;1
+PB171;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;2,956;2,4;0,05;7,094;7,094;0,355;"standard b=2.40; spann 6.0 m";1;1
+PB172;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;6,179;2,4;0,05;14,829;14,829;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB173;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;6,179;2,4;0,05;14,829;14,829;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB174;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;6,18;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB175;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;1,644;2,163;0,05;3,557;3,557;0,178;"passbit b=2.16; spann 6.0 m";1;1
+PB176;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;3,099;2,4;0,05;7,436;7,436;0,372;"standard b=2.40; spann 6.0 m";1;1
+PB177;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;6,179;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB178;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;6,18;1,23;0,05;7,6;7,6;0,38;"passbit b=1.23; spann 6.0 m";1;1
+PB179;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;6,18;1,23;0,05;7,6;7,6;0,38;"passbit b=1.23; spann 6.0 m";1;1
+PB180;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;3,162;2,4;0,05;7,59;7,59;0,379;"standard b=2.40; spann 3.0 m";1;1
+PB181;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;4,505;1,721;0,05;7,755;7,755;0,388;"passbit b=1.72; spann 3.0 m";1;1
+PB182;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.8 m";1;1
+PB183;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.8 m";1;1
+PB184;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.8 m";1;1
+PB185;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.8 m";1;1
+PB186;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;1,65;2,4;0,05;3,96;3,96;0,198;"standard b=2.40; spann 7.8 m";1;1
+PB187;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,494;2,4;0,05;13,187;13,187;0,659;"standard b=2.40; spann 7.8 m";1;1
+PB188;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,494;2,4;0,05;13,187;13,187;0,659;"standard b=2.40; spann 7.8 m";1;1
+PB189;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;7,98;2,4;0,05;19,153;19,153;0,958;"standard b=2.40; spann 7.8 m";1;1
+PB190;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;7,98;2,4;0,05;19,152;19,152;0,958;"standard b=2.40; spann 7.8 m";1;1
+PB191;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;7,98;2,4;0,05;19,152;19,152;0,958;"standard b=2.40; spann 7.8 m";1;1
+PB192;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,945;2,4;0,05;14,267;14,267;0,713;"standard b=2.40; spann 7.8 m";1;1
+PB193;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;7,979;2,4;0,05;19,15;19,15;0,957;"standard b=2.40; spann 7.8 m";1;1
+PB194;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;3,694;2,4;0,05;8,865;8,865;0,443;"standard b=2.40; spann 7.8 m";1;1
+PB195;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;7,98;2,4;0,05;19,152;19,152;0,958;"standard b=2.40; spann 7.8 m";1;1
+PB196;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;7,98;1,799;0,05;14,359;14,359;0,718;"passbit b=1.80; spann 7.8 m";1;1
+PB197;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;6,058;2,4;0,05;14,54;14,54;0,727;"standard b=2.40; spann 5.8 m";1;1
+PB198;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;6,02;2,4;0,05;14,447;14,447;0,722;"standard b=2.40; spann 5.8 m";1;1
+PB199;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;6,02;2,4;0,05;14,447;14,447;0,722;"standard b=2.40; spann 5.8 m";1;1
+PB200;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;6,02;0,77;0,05;4,632;4,632;0,232;"passbit b=0.77; spann 5.8 m";1;1
+PB201;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,519;2,4;0,05;13,246;13,246;0,662;"standard b=2.40; spann 5.3 m";1;1
+PB202;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,522;2,4;0,05;13,254;13,254;0,663;"standard b=2.40; spann 5.3 m";1;1
+PB203;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,461;1,183;0,05;6,461;6,461;0,323;"passbit b=1.18; spann 5.3 m";1;1
+PB204;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;6,179;2,4;0,05;14,829;14,829;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB205;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;6,178;2,4;0,05;14,827;14,827;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB206;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;6,178;2,4;0,05;14,828;14,828;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB207;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;6,179;0,864;0,05;5,338;5,338;0,267;"passbit b=0.86; spann 6.0 m";1;1
 BJ005;Pågjutning;Pågjutning 220;Plan 13;Hus 7;31,64;0,0;0,0;0,22;486,356;486,356;106,998;nettoarea mellan bärande väggar;1;0
-PB221;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,984;2,4;0,05;14,332;14,332;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB222;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,984;2,4;0,05;13,779;13,779;0,689;"standard b=2.40; spann 6.0 m";1;1
-PB223;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,982;2,4;0,05;14,349;14,349;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB224;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,981;2,4;0,05;13,647;13,647;0,682;"standard b=2.40; spann 6.0 m";1;1
-PB225;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;4,549;1,765;0,05;7,531;7,531;0,377;"passbit b=1.77; spann 6.0 m";1;1
-PB226;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;3,299;2,4;0,05;7,904;7,904;0,395;"standard b=2.40; spann 3.8 m";1;1
-PB227;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;3,299;2,4;0,05;4,997;4,997;0,25;"passbit b=2.40; spann 3.8 m";1;1
-PB228;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;1,617;2,4;0,05;3,498;3,498;0,175;"standard b=2.40; spann 3.8 m";1;1
-PB229;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;1,403;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 3.8 m";1;1
-PB230;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;1,403;2,4;0,05;3,359;3,359;0,168;"standard b=2.40; spann 3.8 m";1;1
-PB231;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;1,403;2,4;0,05;3,359;3,359;0,168;"standard b=2.40; spann 3.8 m";1;1
-PB232;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;1,403;2,4;0,05;3,361;3,361;0,168;"standard b=2.40; spann 3.8 m";1;1
-PB233;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;1,403;2,4;0,05;3,362;3,362;0,168;"standard b=2.40; spann 3.8 m";1;1
-PB234;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;3,704;2,4;0,05;5,834;5,834;0,292;"passbit b=2.40; spann 3.8 m";1;1
-PB235;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;4,413;2,4;0,05;9,733;9,733;0,487;"standard b=2.40; spann 3.8 m";1;1
-PB236;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;6,634;2,4;0,05;7,305;7,305;0,365;"passbit b=2.40; spann 3.8 m";1;1
-PB237;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;7,816;2,4;0,05;7,313;7,313;0,366;"passbit b=2.40; spann 3.8 m";1;1
-PB238;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;7,462;2,4;0,05;10,091;10,091;0,505;"passbit b=2.40; spann 3.8 m";1;1
-PB239;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;8,017;2,4;0,05;16,315;16,315;0,816;"passbit b=2.40; spann 3.8 m";1;1
-PB240;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;7,668;2,4;0,05;15,73;15,73;0,786;"passbit b=2.40; spann 3.8 m";1;1
-PB241;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;5,095;2,057;0,05;5,241;5,241;0,262;"passbit b=2.06; spann 3.8 m";1;1
-PB242;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;4,413;2,4;0,05;10,475;10,475;0,524;"standard b=2.40; spann 5.2 m";1;1
-PB243;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;6,025;2,4;0,05;12,491;12,491;0,625;"passbit b=2.40; spann 5.2 m";1;1
-PB244;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;6,095;1,18;0,05;6,473;6,473;0,324;"passbit b=1.18; spann 5.2 m";1;1
-PB245;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;1,573;2,4;0,05;3,661;3,661;0,183;"standard b=2.40; spann 1.6 m";1;1
-PB246;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;1,663;2,4;0,05;3,806;3,806;0,19;"standard b=2.40; spann 1.6 m";1;1
-PB247;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;1,572;2,4;0,05;3,767;3,767;0,188;"standard b=2.40; spann 1.6 m";1;1
-PB248;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;1,571;1,454;0,05;2,28;2,28;0,114;"passbit b=1.45; spann 1.6 m";1;1
-PB249;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;4,306;2,4;0,05;10,061;10,061;0,503;"standard b=2.40; spann 4.3 m";1;1
-PB250;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;4,327;2,4;0,05;10,179;10,179;0,509;"standard b=2.40; spann 4.3 m";1;1
-PB251;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;4,306;2,4;0,05;10,262;10,262;0,513;"standard b=2.40; spann 4.3 m";1;1
-PB252;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;4,35;1,975;0,05;8,53;8,53;0,427;"passbit b=1.98; spann 4.3 m";1;1
-PB253;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,982;2,4;0,05;14,328;14,328;0,716;"standard b=2.40; spann 6.0 m";1;1
-PB254;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,984;2,4;0,05;13,742;13,742;0,687;"standard b=2.40; spann 6.0 m";1;1
-PB255;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,984;2,4;0,05;14,185;14,185;0,709;"standard b=2.40; spann 6.0 m";1;1
-PB256;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;4,501;1,567;0,05;5,736;5,736;0,287;"passbit b=1.57; spann 6.0 m";1;1
-PB257;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,981;2,4;0,05;14,321;14,321;0,716;"standard b=2.40; spann 6.0 m";1;1
-PB258;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,982;2,4;0,05;14,347;14,347;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB259;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,982;2,4;0,05;14,349;14,349;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB260;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;5,98;1,91;0,05;10,372;10,372;0,519;"passbit b=1.91; spann 6.0 m";1;1
-PB261;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;4,663;2,014;0,05;8,999;8,999;0,45;"passbit b=2.01; spann 6.0 m";1;1
-PB262;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;1,213;2,4;0,05;1,454;1,454;0,073;"passbit b=2.40; spann 6.0 m";1;1
-PB263;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,983;2,4;0,05;14,307;14,307;0,715;"standard b=2.40; spann 6.0 m";1;1
-PB264;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,983;2,4;0,05;14,354;14,354;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB265;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,983;2,4;0,05;13,745;13,745;0,687;"standard b=2.40; spann 6.0 m";1;1
-PB266;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;5,982;1,344;0,05;8,041;8,041;0,402;"passbit b=1.34; spann 6.0 m";1;1
-PB267;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;5,981;1,344;0,05;8,026;8,026;0,401;"passbit b=1.34; spann 6.0 m";1;1
-PB268;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;4,385;2,4;0,05;6,505;6,505;0,325;"passbit b=2.40; spann 6.0 m";1;1
-PB269;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,305;2,4;0,05;11,689;11,689;0,584;"standard b=2.40; spann 6.0 m";1;1
-PB270;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,983;2,4;0,05;14,106;14,106;0,705;"standard b=2.40; spann 6.0 m";1;1
-PB271;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,983;2,4;0,05;14,35;14,35;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB272;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,981;2,4;0,05;14,35;14,35;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB273;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,981;2,4;0,05;13,943;13,943;0,697;"standard b=2.40; spann 6.0 m";1;1
-PB274;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;4,959;0,742;0,05;3,629;3,629;0,181;"passbit b=0.74; spann 6.0 m";1;1
+PB208;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;6,181;2,4;0,05;14,833;14,833;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB209;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;6,18;2,4;0,05;14,832;14,832;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB210;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;6,179;2,4;0,05;14,83;14,83;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB211;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;6,178;2,4;0,05;14,828;14,828;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB212;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;4,515;1,765;0,05;7,969;7,969;0,398;"passbit b=1.77; spann 6.0 m";1;1
+PB213;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;3,496;2,4;0,05;8,39;8,39;0,42;"standard b=2.40; spann 3.8 m";1;1
+PB214;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;2,191;2,4;0,05;5,258;5,258;0,263;"standard b=2.40; spann 3.8 m";1;1
+PB215;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB216;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB217;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;1,6;2,4;0,05;3,839;3,839;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB218;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;1,6;2,4;0,05;3,839;3,839;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB219;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;1,6;2,4;0,05;3,841;3,841;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB220;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;1,601;2,4;0,05;3,842;3,842;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB221;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;2,801;2,4;0,05;6,721;6,721;0,336;"standard b=2.40; spann 3.8 m";1;1
+PB222;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;4,592;2,4;0,05;11,021;11,021;0,551;"standard b=2.40; spann 3.8 m";1;1
+PB223;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;4,286;2,4;0,05;10,287;10,287;0,514;"standard b=2.40; spann 3.8 m";1;1
+PB224;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;3,533;2,4;0,05;8,48;8,48;0,424;"standard b=2.40; spann 3.8 m";1;1
+PB225;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;3,623;2,4;0,05;8,696;8,696;0,435;"standard b=2.40; spann 3.8 m";1;1
+PB226;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;7,022;2,4;0,05;16,853;16,853;0,843;"standard b=2.40; spann 3.8 m";1;1
+PB227;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;6,819;2,4;0,05;16,366;16,366;0,818;"standard b=2.40; spann 3.8 m";1;1
+PB228;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;2,952;2,057;0,05;6,072;6,072;0,304;"passbit b=2.06; spann 3.8 m";1;1
+PB229;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;4,571;2,4;0,05;10,97;10,97;0,548;"standard b=2.40; spann 5.2 m";1;1
+PB230;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,464;2,4;0,05;13,113;13,113;0,656;"standard b=2.40; spann 5.2 m";1;1
+PB231;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;3,295;1,18;0,05;3,888;3,888;0,194;"passbit b=1.18; spann 5.2 m";1;1
+PB232;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;1,77;2,4;0,05;4,249;4,249;0,212;"standard b=2.40; spann 1.6 m";1;1
+PB233;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;1,771;2,4;0,05;4,249;4,249;0,212;"standard b=2.40; spann 1.6 m";1;1
+PB234;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;1,77;2,4;0,05;4,247;4,247;0,212;"standard b=2.40; spann 1.6 m";1;1
+PB235;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;1,769;1,454;0,05;2,573;2,573;0,129;"passbit b=1.45; spann 1.6 m";1;1
+PB236;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;4,397;2,4;0,05;10,552;10,552;0,528;"standard b=2.40; spann 4.3 m";1;1
+PB237;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;4,441;2,4;0,05;10,658;10,658;0,533;"standard b=2.40; spann 4.3 m";1;1
+PB238;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;4,476;2,4;0,05;10,742;10,742;0,537;"standard b=2.40; spann 4.3 m";1;1
+PB239;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;4,525;1,975;0,05;8,94;8,94;0,447;"passbit b=1.98; spann 4.3 m";1;1
+PB240;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;6,179;2,4;0,05;14,83;14,83;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB241;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB242;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;6,181;2,4;0,05;14,833;14,833;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB243;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;4,7;1,567;0,05;7,366;7,366;0,368;"passbit b=1.57; spann 6.0 m";1;1
+PB244;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;6,178;2,4;0,05;14,828;14,828;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB245;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;6,179;2,4;0,05;14,83;14,83;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB246;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;6,179;2,4;0,05;14,829;14,829;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB247;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;6,178;1,91;0,05;11,798;11,798;0,59;"passbit b=1.91; spann 6.0 m";1;1
+PB248;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;4,712;2,4;0,05;11,308;11,308;0,565;"standard b=2.40; spann 6.0 m";1;1
+PB249;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;6,181;2,4;0,05;14,834;14,834;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB250;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;6,181;2,4;0,05;14,834;14,834;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB251;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;6,18;2,4;0,05;14,832;14,832;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB252;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;6,181;1,344;0,05;8,31;8,31;0,415;"passbit b=1.34; spann 6.0 m";1;1
+PB253;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;6,18;1,344;0,05;8,31;8,31;0,415;"passbit b=1.34; spann 6.0 m";1;1
+PB254;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;3,296;2,4;0,05;7,909;7,909;0,395;"standard b=2.40; spann 6.0 m";1;1
+PB255;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,091;2,4;0,05;12,218;12,218;0,611;"standard b=2.40; spann 6.0 m";1;1
+PB256;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;6,181;2,4;0,05;14,834;14,834;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB257;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB258;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB259;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB260;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;5,099;0,742;0,05;3,785;3,785;0,189;"passbit b=0.74; spann 6.0 m";1;1
 BJ006;Pågjutning;Pågjutning 220;Plan 14;Hus 8;34,67;0,0;0,0;0,22;492,665;492,665;108,386;nettoarea mellan bärande väggar;1;0
-PB275;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,982;2,4;0,05;14,338;14,338;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB276;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,981;2,4;0,05;13,888;13,888;0,694;"standard b=2.40; spann 6.0 m";1;1
-PB277;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,982;2,4;0,05;12,828;12,828;0,641;"passbit b=2.40; spann 6.0 m";1;1
-PB278;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;3,489;1,75;0,05;5,631;5,631;0,282;"passbit b=1.75; spann 6.0 m";1;1
-PB279;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,98;2,4;0,05;3,896;3,896;0,195;"passbit b=2.40; spann 6.0 m";1;1
-PB280;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,981;2,4;0,05;14,351;14,351;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB281;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,981;2,4;0,05;14,35;14,35;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB282;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,982;2,4;0,05;13,667;13,667;0,683;"standard b=2.40; spann 6.0 m";1;1
-PB283;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;2,794;1,035;0,05;2,886;2,886;0,144;"passbit b=1.03; spann 6.0 m";1;1
-PB284;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;1,585;1,037;0,05;1,627;1,627;0,081;"passbit b=1.04; spann 6.0 m";1;1
-PB285;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;1,753;2,4;0,05;2,52;2,52;0,126;"passbit b=2.40; spann 6.0 m";1;1
-PB286;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;0,634;0,682;0,05;0,216;0,216;0,011;"passbit b=0.68; spann 6.0 m";1;1
-PB287;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;2,762;1,33;0,05;3,633;3,633;0,182;"passbit b=1.33; spann 6.0 m";1;1
-PB288;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,981;2,4;0,05;13,771;13,771;0,689;"standard b=2.40; spann 6.0 m";1;1
-PB289;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,981;2,4;0,05;13,891;13,891;0,695;"standard b=2.40; spann 6.0 m";1;1
-PB290;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,982;2,4;0,05;14,351;14,351;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB291;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,982;2,163;0,05;3,553;3,553;0,178;"passbit b=2.16; spann 6.0 m";1;1
-PB292;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,978;2,4;0,05;5,555;5,555;0,278;"passbit b=2.40; spann 6.0 m";1;1
-PB293;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,981;2,4;0,05;13,969;13,969;0,698;"standard b=2.40; spann 6.0 m";1;1
-PB294;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,981;1,23;0,05;7,354;7,354;0,368;"passbit b=1.23; spann 6.0 m";1;1
-PB295;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,981;1,23;0,05;7,34;7,34;0,367;"passbit b=1.23; spann 6.0 m";1;1
-PB296;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;3,007;2,4;0,05;6,886;6,886;0,344;"standard b=2.40; spann 3.0 m";1;1
-PB297;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;0,745;0,596;0,05;0,222;0,222;0,011;"passbit b=0.60; spann 3.0 m";1;1
-PB298;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,332;1,721;0,05;7,732;7,732;0,387;"passbit b=1.72; spann 3.0 m";1;1
-PB299;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.8 m";1;1
-PB300;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.8 m";1;1
-PB301;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.8 m";1;1
-PB302;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.8 m";1;1
-PB303;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;3,879;2,4;0,05;5,779;5,779;0,289;"passbit b=2.40; spann 7.8 m";1;1
-PB304;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,395;2,4;0,05;11,266;11,266;0,563;"passbit b=2.40; spann 7.8 m";1;1
-PB305;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,395;1,279;0,05;6,889;6,889;0,344;"passbit b=1.28; spann 7.8 m";1;1
-PB306;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,395;2,4;0,05;6,683;6,683;0,334;"passbit b=2.40; spann 7.8 m";1;1
-PB307;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,395;2,4;0,05;12,946;12,946;0,647;"standard b=2.40; spann 7.8 m";1;1
-PB308;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;7,782;2,4;0,05;18,672;18,672;0,934;"standard b=2.40; spann 7.8 m";1;1
-PB309;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;7,782;2,4;0,05;18,672;18,672;0,934;"standard b=2.40; spann 7.8 m";1;1
-PB310;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;7,782;2,4;0,05;17,581;17,581;0,879;"standard b=2.40; spann 7.8 m";1;1
-PB311;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;7,782;2,4;0,05;18,013;18,013;0,901;"standard b=2.40; spann 7.8 m";1;1
-PB312;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;7,782;2,4;0,05;16,819;16,819;0,841;"standard b=2.40; spann 7.8 m";1;1
-PB313;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;7,782;2,4;0,05;18,672;18,672;0,934;"standard b=2.40; spann 7.8 m";1;1
-PB314;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;7,781;1,799;0,05;13,975;13,975;0,699;"passbit b=1.80; spann 7.8 m";1;1
-PB315;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;6,903;2,4;0,05;13,924;13,924;0,696;"passbit b=2.40; spann 5.8 m";1;1
-PB316;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,82;2,4;0,05;13,441;13,441;0,672;"standard b=2.40; spann 5.8 m";1;1
-PB317;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,82;2,4;0,05;13,743;13,743;0,687;"standard b=2.40; spann 5.8 m";1;1
-PB318;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,82;0,77;0,05;4,478;4,478;0,224;"passbit b=0.77; spann 5.8 m";1;1
-PB319;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,695;2,4;0,05;12,236;12,236;0,612;"passbit b=2.40; spann 5.3 m";1;1
-PB320;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,348;2,4;0,05;12,769;12,769;0,638;"standard b=2.40; spann 5.3 m";1;1
-PB321;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,283;1,183;0,05;6,214;6,214;0,311;"passbit b=1.18; spann 5.3 m";1;1
-PB322;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,981;2,4;0,05;14,334;14,334;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB323;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,981;2,4;0,05;13,891;13,891;0,695;"standard b=2.40; spann 6.0 m";1;1
-PB324;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,981;2,4;0,05;14,174;14,174;0,709;"standard b=2.40; spann 6.0 m";1;1
-PB325;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,979;0,864;0,05;5,151;5,151;0,258;"passbit b=0.86; spann 6.0 m";1;1
+PB261;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;6,18;2,4;0,05;14,832;14,832;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB262;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;6,179;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB263;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;6,179;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB264;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;3,487;1,75;0,05;6,104;6,104;0,305;"passbit b=1.75; spann 6.0 m";1;1
+PB265;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;1,644;2,4;0,05;3,947;3,947;0,197;"standard b=2.40; spann 6.0 m";1;1
+PB266;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;6,18;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB267;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB268;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;6,179;2,4;0,05;14,829;14,829;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB269;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;2,993;1,037;0,05;3,104;3,104;0,155;"passbit b=1.04; spann 6.0 m";1;1
+PB270;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;2,956;2,4;0,05;7,094;7,094;0,355;"standard b=2.40; spann 6.0 m";1;1
+PB271;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;6,179;2,4;0,05;14,829;14,829;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB272;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;6,179;2,4;0,05;14,829;14,829;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB273;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;6,18;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB274;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;1,644;2,163;0,05;3,557;3,557;0,178;"passbit b=2.16; spann 6.0 m";1;1
+PB275;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;3,099;2,4;0,05;7,436;7,436;0,372;"standard b=2.40; spann 6.0 m";1;1
+PB276;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;6,179;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB277;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;6,18;1,23;0,05;7,6;7,6;0,38;"passbit b=1.23; spann 6.0 m";1;1
+PB278;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;6,18;1,23;0,05;7,6;7,6;0,38;"passbit b=1.23; spann 6.0 m";1;1
+PB279;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;3,162;2,4;0,05;7,59;7,59;0,379;"standard b=2.40; spann 3.0 m";1;1
+PB280;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;4,505;1,721;0,05;7,755;7,755;0,388;"passbit b=1.72; spann 3.0 m";1;1
+PB281;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.8 m";1;1
+PB282;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.8 m";1;1
+PB283;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.8 m";1;1
+PB284;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.8 m";1;1
+PB285;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;1,65;2,4;0,05;3,96;3,96;0,198;"standard b=2.40; spann 7.8 m";1;1
+PB286;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,494;2,4;0,05;13,187;13,187;0,659;"standard b=2.40; spann 7.8 m";1;1
+PB287;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,494;2,4;0,05;13,187;13,187;0,659;"standard b=2.40; spann 7.8 m";1;1
+PB288;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;7,98;2,4;0,05;19,153;19,153;0,958;"standard b=2.40; spann 7.8 m";1;1
+PB289;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;7,98;2,4;0,05;19,152;19,152;0,958;"standard b=2.40; spann 7.8 m";1;1
+PB290;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;7,98;2,4;0,05;19,152;19,152;0,958;"standard b=2.40; spann 7.8 m";1;1
+PB291;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,945;2,4;0,05;14,267;14,267;0,713;"standard b=2.40; spann 7.8 m";1;1
+PB292;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;7,979;2,4;0,05;19,15;19,15;0,957;"standard b=2.40; spann 7.8 m";1;1
+PB293;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;3,694;2,4;0,05;8,865;8,865;0,443;"standard b=2.40; spann 7.8 m";1;1
+PB294;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;7,98;2,4;0,05;19,152;19,152;0,958;"standard b=2.40; spann 7.8 m";1;1
+PB295;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;7,98;1,799;0,05;14,359;14,359;0,718;"passbit b=1.80; spann 7.8 m";1;1
+PB296;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;6,058;2,4;0,05;14,54;14,54;0,727;"standard b=2.40; spann 5.8 m";1;1
+PB297;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;6,02;2,4;0,05;14,447;14,447;0,722;"standard b=2.40; spann 5.8 m";1;1
+PB298;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;6,02;2,4;0,05;14,447;14,447;0,722;"standard b=2.40; spann 5.8 m";1;1
+PB299;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;6,02;0,77;0,05;4,632;4,632;0,232;"passbit b=0.77; spann 5.8 m";1;1
+PB300;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,519;2,4;0,05;13,246;13,246;0,662;"standard b=2.40; spann 5.3 m";1;1
+PB301;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,522;2,4;0,05;13,254;13,254;0,663;"standard b=2.40; spann 5.3 m";1;1
+PB302;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,461;1,183;0,05;6,461;6,461;0,323;"passbit b=1.18; spann 5.3 m";1;1
+PB303;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;6,179;2,4;0,05;14,829;14,829;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB304;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;6,178;2,4;0,05;14,827;14,827;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB305;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;6,178;2,4;0,05;14,828;14,828;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB306;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;6,179;0,864;0,05;5,338;5,338;0,267;"passbit b=0.86; spann 6.0 m";1;1
 BJ007;Pågjutning;Pågjutning 220;Plan 14;Hus 7;34,67;0,0;0,0;0,22;486,356;486,356;106,998;nettoarea mellan bärande väggar;1;0
-PB326;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,984;2,4;0,05;14,332;14,332;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB327;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,984;2,4;0,05;13,779;13,779;0,689;"standard b=2.40; spann 6.0 m";1;1
-PB328;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,982;2,4;0,05;14,349;14,349;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB329;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,981;2,4;0,05;13,647;13,647;0,682;"standard b=2.40; spann 6.0 m";1;1
-PB330;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;4,549;1,765;0,05;7,531;7,531;0,377;"passbit b=1.77; spann 6.0 m";1;1
-PB331;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;3,299;2,4;0,05;7,904;7,904;0,395;"standard b=2.40; spann 3.8 m";1;1
-PB332;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;3,299;2,4;0,05;4,997;4,997;0,25;"passbit b=2.40; spann 3.8 m";1;1
-PB333;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;1,617;2,4;0,05;3,498;3,498;0,175;"standard b=2.40; spann 3.8 m";1;1
-PB334;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;1,403;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 3.8 m";1;1
-PB335;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;1,403;2,4;0,05;3,359;3,359;0,168;"standard b=2.40; spann 3.8 m";1;1
-PB336;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;1,403;2,4;0,05;3,359;3,359;0,168;"standard b=2.40; spann 3.8 m";1;1
-PB337;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;1,403;2,4;0,05;3,361;3,361;0,168;"standard b=2.40; spann 3.8 m";1;1
-PB338;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;1,403;2,4;0,05;3,362;3,362;0,168;"standard b=2.40; spann 3.8 m";1;1
-PB339;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;3,704;2,4;0,05;5,834;5,834;0,292;"passbit b=2.40; spann 3.8 m";1;1
-PB340;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;4,413;2,4;0,05;9,733;9,733;0,487;"standard b=2.40; spann 3.8 m";1;1
-PB341;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;6,634;2,4;0,05;7,305;7,305;0,365;"passbit b=2.40; spann 3.8 m";1;1
-PB342;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;7,816;2,4;0,05;7,313;7,313;0,366;"passbit b=2.40; spann 3.8 m";1;1
-PB343;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;7,462;2,4;0,05;10,091;10,091;0,505;"passbit b=2.40; spann 3.8 m";1;1
-PB344;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;8,017;2,4;0,05;16,315;16,315;0,816;"passbit b=2.40; spann 3.8 m";1;1
-PB345;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;7,668;2,4;0,05;15,73;15,73;0,786;"passbit b=2.40; spann 3.8 m";1;1
-PB346;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;5,095;2,057;0,05;5,241;5,241;0,262;"passbit b=2.06; spann 3.8 m";1;1
-PB347;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;4,413;2,4;0,05;10,475;10,475;0,524;"standard b=2.40; spann 5.2 m";1;1
-PB348;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;6,025;2,4;0,05;12,491;12,491;0,625;"passbit b=2.40; spann 5.2 m";1;1
-PB349;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;6,095;1,18;0,05;6,473;6,473;0,324;"passbit b=1.18; spann 5.2 m";1;1
-PB350;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;1,573;2,4;0,05;3,661;3,661;0,183;"standard b=2.40; spann 1.6 m";1;1
-PB351;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;1,663;2,4;0,05;3,806;3,806;0,19;"standard b=2.40; spann 1.6 m";1;1
-PB352;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;1,572;2,4;0,05;3,767;3,767;0,188;"standard b=2.40; spann 1.6 m";1;1
-PB353;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;1,571;1,454;0,05;2,28;2,28;0,114;"passbit b=1.45; spann 1.6 m";1;1
-PB354;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;4,306;2,4;0,05;10,061;10,061;0,503;"standard b=2.40; spann 4.3 m";1;1
-PB355;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;4,327;2,4;0,05;10,179;10,179;0,509;"standard b=2.40; spann 4.3 m";1;1
-PB356;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;4,306;2,4;0,05;10,262;10,262;0,513;"standard b=2.40; spann 4.3 m";1;1
-PB357;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;4,35;1,975;0,05;8,53;8,53;0,427;"passbit b=1.98; spann 4.3 m";1;1
-PB358;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,982;2,4;0,05;14,328;14,328;0,716;"standard b=2.40; spann 6.0 m";1;1
-PB359;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,984;2,4;0,05;13,742;13,742;0,687;"standard b=2.40; spann 6.0 m";1;1
-PB360;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,984;2,4;0,05;14,185;14,185;0,709;"standard b=2.40; spann 6.0 m";1;1
-PB361;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;4,501;1,567;0,05;5,736;5,736;0,287;"passbit b=1.57; spann 6.0 m";1;1
-PB362;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,981;2,4;0,05;14,321;14,321;0,716;"standard b=2.40; spann 6.0 m";1;1
-PB363;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,982;2,4;0,05;14,347;14,347;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB364;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,982;2,4;0,05;14,349;14,349;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB365;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;5,98;1,91;0,05;10,372;10,372;0,519;"passbit b=1.91; spann 6.0 m";1;1
-PB366;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;4,663;2,014;0,05;8,999;8,999;0,45;"passbit b=2.01; spann 6.0 m";1;1
-PB367;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;1,213;2,4;0,05;1,454;1,454;0,073;"passbit b=2.40; spann 6.0 m";1;1
-PB368;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,983;2,4;0,05;14,307;14,307;0,715;"standard b=2.40; spann 6.0 m";1;1
-PB369;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,983;2,4;0,05;14,354;14,354;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB370;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,983;2,4;0,05;13,745;13,745;0,687;"standard b=2.40; spann 6.0 m";1;1
-PB371;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;5,982;1,344;0,05;8,041;8,041;0,402;"passbit b=1.34; spann 6.0 m";1;1
-PB372;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;5,981;1,344;0,05;8,026;8,026;0,401;"passbit b=1.34; spann 6.0 m";1;1
-PB373;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;4,385;2,4;0,05;6,505;6,505;0,325;"passbit b=2.40; spann 6.0 m";1;1
-PB374;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,305;2,4;0,05;11,689;11,689;0,584;"standard b=2.40; spann 6.0 m";1;1
-PB375;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,983;2,4;0,05;14,106;14,106;0,705;"standard b=2.40; spann 6.0 m";1;1
-PB376;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,983;2,4;0,05;14,35;14,35;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB377;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,981;2,4;0,05;14,35;14,35;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB378;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,981;2,4;0,05;13,943;13,943;0,697;"standard b=2.40; spann 6.0 m";1;1
-PB379;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;4,959;0,742;0,05;3,629;3,629;0,181;"passbit b=0.74; spann 6.0 m";1;1
+PB307;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;6,181;2,4;0,05;14,833;14,833;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB308;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;6,18;2,4;0,05;14,832;14,832;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB309;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;6,179;2,4;0,05;14,83;14,83;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB310;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;6,178;2,4;0,05;14,828;14,828;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB311;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;4,515;1,765;0,05;7,969;7,969;0,398;"passbit b=1.77; spann 6.0 m";1;1
+PB312;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;3,496;2,4;0,05;8,39;8,39;0,42;"standard b=2.40; spann 3.8 m";1;1
+PB313;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;2,191;2,4;0,05;5,258;5,258;0,263;"standard b=2.40; spann 3.8 m";1;1
+PB314;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB315;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB316;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;1,6;2,4;0,05;3,839;3,839;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB317;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;1,6;2,4;0,05;3,839;3,839;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB318;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;1,6;2,4;0,05;3,841;3,841;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB319;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;1,601;2,4;0,05;3,842;3,842;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB320;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;2,801;2,4;0,05;6,721;6,721;0,336;"standard b=2.40; spann 3.8 m";1;1
+PB321;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;4,592;2,4;0,05;11,021;11,021;0,551;"standard b=2.40; spann 3.8 m";1;1
+PB322;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;4,286;2,4;0,05;10,287;10,287;0,514;"standard b=2.40; spann 3.8 m";1;1
+PB323;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;3,533;2,4;0,05;8,48;8,48;0,424;"standard b=2.40; spann 3.8 m";1;1
+PB324;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;3,623;2,4;0,05;8,696;8,696;0,435;"standard b=2.40; spann 3.8 m";1;1
+PB325;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;7,022;2,4;0,05;16,853;16,853;0,843;"standard b=2.40; spann 3.8 m";1;1
+PB326;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;6,819;2,4;0,05;16,366;16,366;0,818;"standard b=2.40; spann 3.8 m";1;1
+PB327;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;2,952;2,057;0,05;6,072;6,072;0,304;"passbit b=2.06; spann 3.8 m";1;1
+PB328;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;4,571;2,4;0,05;10,97;10,97;0,548;"standard b=2.40; spann 5.2 m";1;1
+PB329;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,464;2,4;0,05;13,113;13,113;0,656;"standard b=2.40; spann 5.2 m";1;1
+PB330;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;3,295;1,18;0,05;3,888;3,888;0,194;"passbit b=1.18; spann 5.2 m";1;1
+PB331;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;1,77;2,4;0,05;4,249;4,249;0,212;"standard b=2.40; spann 1.6 m";1;1
+PB332;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;1,771;2,4;0,05;4,249;4,249;0,212;"standard b=2.40; spann 1.6 m";1;1
+PB333;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;1,77;2,4;0,05;4,247;4,247;0,212;"standard b=2.40; spann 1.6 m";1;1
+PB334;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;1,769;1,454;0,05;2,573;2,573;0,129;"passbit b=1.45; spann 1.6 m";1;1
+PB335;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;4,397;2,4;0,05;10,552;10,552;0,528;"standard b=2.40; spann 4.3 m";1;1
+PB336;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;4,441;2,4;0,05;10,658;10,658;0,533;"standard b=2.40; spann 4.3 m";1;1
+PB337;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;4,476;2,4;0,05;10,742;10,742;0,537;"standard b=2.40; spann 4.3 m";1;1
+PB338;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;4,525;1,975;0,05;8,94;8,94;0,447;"passbit b=1.98; spann 4.3 m";1;1
+PB339;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;6,179;2,4;0,05;14,83;14,83;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB340;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB341;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;6,181;2,4;0,05;14,833;14,833;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB342;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;4,7;1,567;0,05;7,366;7,366;0,368;"passbit b=1.57; spann 6.0 m";1;1
+PB343;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;6,178;2,4;0,05;14,828;14,828;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB344;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;6,179;2,4;0,05;14,83;14,83;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB345;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;6,179;2,4;0,05;14,829;14,829;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB346;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;6,178;1,91;0,05;11,798;11,798;0,59;"passbit b=1.91; spann 6.0 m";1;1
+PB347;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;4,712;2,4;0,05;11,308;11,308;0,565;"standard b=2.40; spann 6.0 m";1;1
+PB348;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;6,181;2,4;0,05;14,834;14,834;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB349;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;6,181;2,4;0,05;14,834;14,834;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB350;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;6,18;2,4;0,05;14,832;14,832;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB351;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;6,181;1,344;0,05;8,31;8,31;0,415;"passbit b=1.34; spann 6.0 m";1;1
+PB352;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;6,18;1,344;0,05;8,31;8,31;0,415;"passbit b=1.34; spann 6.0 m";1;1
+PB353;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;3,296;2,4;0,05;7,909;7,909;0,395;"standard b=2.40; spann 6.0 m";1;1
+PB354;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,091;2,4;0,05;12,218;12,218;0,611;"standard b=2.40; spann 6.0 m";1;1
+PB355;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;6,181;2,4;0,05;14,834;14,834;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB356;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB357;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB358;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB359;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;5,099;0,742;0,05;3,785;3,785;0,189;"passbit b=0.74; spann 6.0 m";1;1
 BJ008;Pågjutning;Pågjutning 220;Plan 15;Hus 8;37,7;0,0;0,0;0,22;492,665;492,665;108,386;nettoarea mellan bärande väggar;1;0
-PB380;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,982;2,4;0,05;14,338;14,338;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB381;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,981;2,4;0,05;13,888;13,888;0,694;"standard b=2.40; spann 6.0 m";1;1
-PB382;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,982;2,4;0,05;12,828;12,828;0,641;"passbit b=2.40; spann 6.0 m";1;1
-PB383;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;3,489;1,75;0,05;5,631;5,631;0,282;"passbit b=1.75; spann 6.0 m";1;1
-PB384;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,98;2,4;0,05;3,896;3,896;0,195;"passbit b=2.40; spann 6.0 m";1;1
-PB385;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,981;2,4;0,05;14,351;14,351;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB386;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,981;2,4;0,05;14,35;14,35;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB387;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,982;2,4;0,05;13,667;13,667;0,683;"standard b=2.40; spann 6.0 m";1;1
-PB388;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;2,794;1,035;0,05;2,886;2,886;0,144;"passbit b=1.03; spann 6.0 m";1;1
-PB389;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;1,585;1,037;0,05;1,627;1,627;0,081;"passbit b=1.04; spann 6.0 m";1;1
-PB390;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;1,753;2,4;0,05;2,52;2,52;0,126;"passbit b=2.40; spann 6.0 m";1;1
-PB391;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;0,634;0,682;0,05;0,216;0,216;0,011;"passbit b=0.68; spann 6.0 m";1;1
-PB392;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;2,762;1,33;0,05;3,633;3,633;0,182;"passbit b=1.33; spann 6.0 m";1;1
-PB393;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,981;2,4;0,05;13,771;13,771;0,689;"standard b=2.40; spann 6.0 m";1;1
-PB394;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,981;2,4;0,05;13,891;13,891;0,695;"standard b=2.40; spann 6.0 m";1;1
-PB395;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,982;2,4;0,05;14,351;14,351;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB396;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,982;2,163;0,05;3,553;3,553;0,178;"passbit b=2.16; spann 6.0 m";1;1
-PB397;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,978;2,4;0,05;5,555;5,555;0,278;"passbit b=2.40; spann 6.0 m";1;1
-PB398;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,981;2,4;0,05;13,969;13,969;0,698;"standard b=2.40; spann 6.0 m";1;1
-PB399;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,981;1,23;0,05;7,354;7,354;0,368;"passbit b=1.23; spann 6.0 m";1;1
-PB400;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,981;1,23;0,05;7,34;7,34;0,367;"passbit b=1.23; spann 6.0 m";1;1
-PB401;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;3,007;2,4;0,05;6,886;6,886;0,344;"standard b=2.40; spann 3.0 m";1;1
-PB402;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;0,745;0,596;0,05;0,222;0,222;0,011;"passbit b=0.60; spann 3.0 m";1;1
-PB403;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,332;1,721;0,05;7,732;7,732;0,387;"passbit b=1.72; spann 3.0 m";1;1
-PB404;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.8 m";1;1
-PB405;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.8 m";1;1
-PB406;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.8 m";1;1
-PB407;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.8 m";1;1
-PB408;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;3,879;2,4;0,05;5,779;5,779;0,289;"passbit b=2.40; spann 7.8 m";1;1
-PB409;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,395;2,4;0,05;11,266;11,266;0,563;"passbit b=2.40; spann 7.8 m";1;1
-PB410;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,395;1,279;0,05;6,889;6,889;0,344;"passbit b=1.28; spann 7.8 m";1;1
-PB411;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,395;2,4;0,05;6,683;6,683;0,334;"passbit b=2.40; spann 7.8 m";1;1
-PB412;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,395;2,4;0,05;12,946;12,946;0,647;"standard b=2.40; spann 7.8 m";1;1
-PB413;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;7,782;2,4;0,05;18,672;18,672;0,934;"standard b=2.40; spann 7.8 m";1;1
-PB414;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;7,782;2,4;0,05;18,672;18,672;0,934;"standard b=2.40; spann 7.8 m";1;1
-PB415;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;7,782;2,4;0,05;17,581;17,581;0,879;"standard b=2.40; spann 7.8 m";1;1
-PB416;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;7,782;2,4;0,05;18,013;18,013;0,901;"standard b=2.40; spann 7.8 m";1;1
-PB417;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;7,782;2,4;0,05;16,819;16,819;0,841;"standard b=2.40; spann 7.8 m";1;1
-PB418;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;7,782;2,4;0,05;18,672;18,672;0,934;"standard b=2.40; spann 7.8 m";1;1
-PB419;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;7,781;1,799;0,05;13,975;13,975;0,699;"passbit b=1.80; spann 7.8 m";1;1
-PB420;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;6,903;2,4;0,05;13,924;13,924;0,696;"passbit b=2.40; spann 5.8 m";1;1
-PB421;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,82;2,4;0,05;13,441;13,441;0,672;"standard b=2.40; spann 5.8 m";1;1
-PB422;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,82;2,4;0,05;13,743;13,743;0,687;"standard b=2.40; spann 5.8 m";1;1
-PB423;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,82;0,77;0,05;4,478;4,478;0,224;"passbit b=0.77; spann 5.8 m";1;1
-PB424;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,695;2,4;0,05;12,236;12,236;0,612;"passbit b=2.40; spann 5.3 m";1;1
-PB425;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,348;2,4;0,05;12,769;12,769;0,638;"standard b=2.40; spann 5.3 m";1;1
-PB426;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,283;1,183;0,05;6,214;6,214;0,311;"passbit b=1.18; spann 5.3 m";1;1
-PB427;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,981;2,4;0,05;14,334;14,334;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB428;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,981;2,4;0,05;13,891;13,891;0,695;"standard b=2.40; spann 6.0 m";1;1
-PB429;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,981;2,4;0,05;14,174;14,174;0,709;"standard b=2.40; spann 6.0 m";1;1
-PB430;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,979;0,864;0,05;5,151;5,151;0,258;"passbit b=0.86; spann 6.0 m";1;1
+PB360;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;6,18;2,4;0,05;14,832;14,832;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB361;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;6,179;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB362;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;6,179;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB363;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;3,487;1,75;0,05;6,104;6,104;0,305;"passbit b=1.75; spann 6.0 m";1;1
+PB364;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;1,644;2,4;0,05;3,947;3,947;0,197;"standard b=2.40; spann 6.0 m";1;1
+PB365;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;6,18;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB366;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB367;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;6,179;2,4;0,05;14,829;14,829;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB368;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;2,993;1,037;0,05;3,104;3,104;0,155;"passbit b=1.04; spann 6.0 m";1;1
+PB369;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;2,956;2,4;0,05;7,094;7,094;0,355;"standard b=2.40; spann 6.0 m";1;1
+PB370;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;6,179;2,4;0,05;14,829;14,829;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB371;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;6,179;2,4;0,05;14,829;14,829;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB372;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;6,18;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB373;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;1,644;2,163;0,05;3,557;3,557;0,178;"passbit b=2.16; spann 6.0 m";1;1
+PB374;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;3,099;2,4;0,05;7,436;7,436;0,372;"standard b=2.40; spann 6.0 m";1;1
+PB375;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;6,179;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB376;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;6,18;1,23;0,05;7,6;7,6;0,38;"passbit b=1.23; spann 6.0 m";1;1
+PB377;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;6,18;1,23;0,05;7,6;7,6;0,38;"passbit b=1.23; spann 6.0 m";1;1
+PB378;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;3,162;2,4;0,05;7,59;7,59;0,379;"standard b=2.40; spann 3.0 m";1;1
+PB379;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;4,505;1,721;0,05;7,755;7,755;0,388;"passbit b=1.72; spann 3.0 m";1;1
+PB380;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.8 m";1;1
+PB381;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.8 m";1;1
+PB382;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.8 m";1;1
+PB383;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.8 m";1;1
+PB384;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;1,65;2,4;0,05;3,96;3,96;0,198;"standard b=2.40; spann 7.8 m";1;1
+PB385;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,494;2,4;0,05;13,187;13,187;0,659;"standard b=2.40; spann 7.8 m";1;1
+PB386;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,494;2,4;0,05;13,187;13,187;0,659;"standard b=2.40; spann 7.8 m";1;1
+PB387;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;7,98;2,4;0,05;19,153;19,153;0,958;"standard b=2.40; spann 7.8 m";1;1
+PB388;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;7,98;2,4;0,05;19,152;19,152;0,958;"standard b=2.40; spann 7.8 m";1;1
+PB389;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;7,98;2,4;0,05;19,152;19,152;0,958;"standard b=2.40; spann 7.8 m";1;1
+PB390;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,945;2,4;0,05;14,267;14,267;0,713;"standard b=2.40; spann 7.8 m";1;1
+PB391;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;7,979;2,4;0,05;19,15;19,15;0,957;"standard b=2.40; spann 7.8 m";1;1
+PB392;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;3,694;2,4;0,05;8,865;8,865;0,443;"standard b=2.40; spann 7.8 m";1;1
+PB393;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;7,98;2,4;0,05;19,152;19,152;0,958;"standard b=2.40; spann 7.8 m";1;1
+PB394;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;7,98;1,799;0,05;14,359;14,359;0,718;"passbit b=1.80; spann 7.8 m";1;1
+PB395;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;6,058;2,4;0,05;14,54;14,54;0,727;"standard b=2.40; spann 5.8 m";1;1
+PB396;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;6,02;2,4;0,05;14,447;14,447;0,722;"standard b=2.40; spann 5.8 m";1;1
+PB397;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;6,02;2,4;0,05;14,447;14,447;0,722;"standard b=2.40; spann 5.8 m";1;1
+PB398;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;6,02;0,77;0,05;4,632;4,632;0,232;"passbit b=0.77; spann 5.8 m";1;1
+PB399;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,519;2,4;0,05;13,246;13,246;0,662;"standard b=2.40; spann 5.3 m";1;1
+PB400;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,522;2,4;0,05;13,254;13,254;0,663;"standard b=2.40; spann 5.3 m";1;1
+PB401;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,461;1,183;0,05;6,461;6,461;0,323;"passbit b=1.18; spann 5.3 m";1;1
+PB402;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;6,179;2,4;0,05;14,829;14,829;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB403;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;6,178;2,4;0,05;14,827;14,827;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB404;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;6,178;2,4;0,05;14,828;14,828;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB405;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;6,179;0,864;0,05;5,338;5,338;0,267;"passbit b=0.86; spann 6.0 m";1;1
 BJ009;Pågjutning;Pågjutning 220;Plan 15;Hus 7;37,7;0,0;0,0;0,22;486,356;486,356;106,998;nettoarea mellan bärande väggar;1;0
-PB431;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,984;2,4;0,05;14,332;14,332;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB432;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,984;2,4;0,05;13,779;13,779;0,689;"standard b=2.40; spann 6.0 m";1;1
-PB433;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,982;2,4;0,05;14,349;14,349;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB434;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,981;2,4;0,05;13,647;13,647;0,682;"standard b=2.40; spann 6.0 m";1;1
-PB435;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;4,549;1,765;0,05;7,531;7,531;0,377;"passbit b=1.77; spann 6.0 m";1;1
-PB436;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;3,299;2,4;0,05;7,904;7,904;0,395;"standard b=2.40; spann 3.8 m";1;1
-PB437;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;3,299;2,4;0,05;4,997;4,997;0,25;"passbit b=2.40; spann 3.8 m";1;1
-PB438;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;1,617;2,4;0,05;3,498;3,498;0,175;"standard b=2.40; spann 3.8 m";1;1
-PB439;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;1,403;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 3.8 m";1;1
-PB440;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;1,801;2,4;0,05;3,511;3,511;0,176;"passbit b=2.40; spann 3.8 m";1;1
-PB441;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;1,645;2,4;0,05;3,777;3,777;0,189;"standard b=2.40; spann 3.8 m";1;1
-PB442;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;1,6;2,4;0,05;3,366;3,366;0,168;"passbit b=2.40; spann 3.8 m";1;1
-PB443;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;1,403;2,4;0,05;3,361;3,361;0,168;"standard b=2.40; spann 3.8 m";1;1
-PB444;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;3,704;2,4;0,05;5,834;5,834;0,292;"passbit b=2.40; spann 3.8 m";1;1
-PB445;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;4,413;2,4;0,05;9,733;9,733;0,487;"standard b=2.40; spann 3.8 m";1;1
-PB446;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;6,634;2,4;0,05;7,305;7,305;0,365;"passbit b=2.40; spann 3.8 m";1;1
-PB447;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;7,816;2,4;0,05;7,313;7,313;0,366;"passbit b=2.40; spann 3.8 m";1;1
-PB448;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;7,462;2,4;0,05;10,086;10,086;0,504;"passbit b=2.40; spann 3.8 m";1;1
-PB449;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;8,017;2,4;0,05;16,315;16,315;0,816;"passbit b=2.40; spann 3.8 m";1;1
-PB450;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;7,668;2,4;0,05;15,73;15,73;0,786;"passbit b=2.40; spann 3.8 m";1;1
-PB451;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;5,095;2,057;0,05;5,241;5,241;0,262;"passbit b=2.06; spann 3.8 m";1;1
-PB452;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;4,413;2,4;0,05;10,475;10,475;0,524;"standard b=2.40; spann 5.2 m";1;1
-PB453;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;6,025;2,4;0,05;12,491;12,491;0,625;"passbit b=2.40; spann 5.2 m";1;1
-PB454;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;6,095;1,18;0,05;6,473;6,473;0,324;"passbit b=1.18; spann 5.2 m";1;1
-PB455;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;1,573;2,4;0,05;3,661;3,661;0,183;"standard b=2.40; spann 1.6 m";1;1
-PB456;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;1,663;2,4;0,05;3,806;3,806;0,19;"standard b=2.40; spann 1.6 m";1;1
-PB457;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;1,572;2,4;0,05;3,767;3,767;0,188;"standard b=2.40; spann 1.6 m";1;1
-PB458;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;1,571;1,454;0,05;2,28;2,28;0,114;"passbit b=1.45; spann 1.6 m";1;1
-PB459;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;4,306;2,4;0,05;10,061;10,061;0,503;"standard b=2.40; spann 4.3 m";1;1
-PB460;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;4,327;2,4;0,05;10,179;10,179;0,509;"standard b=2.40; spann 4.3 m";1;1
-PB461;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;4,306;2,4;0,05;10,262;10,262;0,513;"standard b=2.40; spann 4.3 m";1;1
-PB462;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;4,35;1,975;0,05;8,53;8,53;0,427;"passbit b=1.98; spann 4.3 m";1;1
-PB463;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,982;2,4;0,05;14,328;14,328;0,716;"standard b=2.40; spann 6.0 m";1;1
-PB464;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,984;2,4;0,05;13,742;13,742;0,687;"standard b=2.40; spann 6.0 m";1;1
-PB465;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,984;2,4;0,05;14,185;14,185;0,709;"standard b=2.40; spann 6.0 m";1;1
-PB466;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;4,501;1,567;0,05;5,735;5,735;0,287;"passbit b=1.57; spann 6.0 m";1;1
-PB467;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,981;2,4;0,05;14,321;14,321;0,716;"standard b=2.40; spann 6.0 m";1;1
-PB468;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,982;2,4;0,05;14,347;14,347;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB469;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,982;2,4;0,05;14,349;14,349;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB470;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;5,98;1,91;0,05;10,372;10,372;0,519;"passbit b=1.91; spann 6.0 m";1;1
-PB471;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;4,663;2,014;0,05;8,999;8,999;0,45;"passbit b=2.01; spann 6.0 m";1;1
-PB472;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;1,213;2,4;0,05;1,454;1,454;0,073;"passbit b=2.40; spann 6.0 m";1;1
-PB473;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,983;2,4;0,05;14,307;14,307;0,715;"standard b=2.40; spann 6.0 m";1;1
-PB474;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,983;2,4;0,05;14,354;14,354;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB475;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,983;2,4;0,05;13,745;13,745;0,687;"standard b=2.40; spann 6.0 m";1;1
-PB476;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;5,982;1,344;0,05;8,041;8,041;0,402;"passbit b=1.34; spann 6.0 m";1;1
-PB477;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;5,981;1,344;0,05;8,026;8,026;0,401;"passbit b=1.34; spann 6.0 m";1;1
-PB478;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;4,385;2,4;0,05;6,505;6,505;0,325;"passbit b=2.40; spann 6.0 m";1;1
-PB479;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,305;2,4;0,05;11,689;11,689;0,584;"standard b=2.40; spann 6.0 m";1;1
-PB480;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,983;2,4;0,05;14,106;14,106;0,705;"standard b=2.40; spann 6.0 m";1;1
-PB481;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,983;2,4;0,05;14,35;14,35;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB482;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,981;2,4;0,05;14,35;14,35;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB483;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,981;2,4;0,05;13,943;13,943;0,697;"standard b=2.40; spann 6.0 m";1;1
-PB484;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;4,959;0,742;0,05;3,629;3,629;0,181;"passbit b=0.74; spann 6.0 m";1;1
+PB406;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;6,181;2,4;0,05;14,833;14,833;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB407;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;6,18;2,4;0,05;14,832;14,832;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB408;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;6,179;2,4;0,05;14,83;14,83;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB409;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;6,178;2,4;0,05;14,828;14,828;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB410;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;4,515;1,765;0,05;7,97;7,97;0,399;"passbit b=1.77; spann 6.0 m";1;1
+PB411;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;3,496;2,4;0,05;8,39;8,39;0,42;"standard b=2.40; spann 3.8 m";1;1
+PB412;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;2,191;2,4;0,05;5,258;5,258;0,263;"standard b=2.40; spann 3.8 m";1;1
+PB413;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB414;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB415;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;1,6;2,4;0,05;3,839;3,839;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB416;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;1,8;2,4;0,05;4,319;4,319;0,216;"standard b=2.40; spann 3.8 m";1;1
+PB417;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;1,6;2,4;0,05;3,841;3,841;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB418;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;1,601;2,4;0,05;3,841;3,841;0,192;"standard b=2.40; spann 3.8 m";1;1
+PB419;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;2,801;2,4;0,05;6,721;6,721;0,336;"standard b=2.40; spann 3.8 m";1;1
+PB420;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;4,592;2,4;0,05;11,021;11,021;0,551;"standard b=2.40; spann 3.8 m";1;1
+PB421;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;4,286;2,4;0,05;10,287;10,287;0,514;"standard b=2.40; spann 3.8 m";1;1
+PB422;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;3,533;2,4;0,05;8,48;8,48;0,424;"standard b=2.40; spann 3.8 m";1;1
+PB423;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;3,623;2,4;0,05;8,696;8,696;0,435;"standard b=2.40; spann 3.8 m";1;1
+PB424;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;7,022;2,4;0,05;16,853;16,853;0,843;"standard b=2.40; spann 3.8 m";1;1
+PB425;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;6,819;2,4;0,05;16,366;16,366;0,818;"standard b=2.40; spann 3.8 m";1;1
+PB426;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;2,952;2,057;0,05;6,072;6,072;0,304;"passbit b=2.06; spann 3.8 m";1;1
+PB427;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;4,571;2,4;0,05;10,97;10,97;0,548;"standard b=2.40; spann 5.2 m";1;1
+PB428;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,464;2,4;0,05;13,113;13,113;0,656;"standard b=2.40; spann 5.2 m";1;1
+PB429;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;3,295;1,18;0,05;3,888;3,888;0,194;"passbit b=1.18; spann 5.2 m";1;1
+PB430;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;1,77;2,4;0,05;4,249;4,249;0,212;"standard b=2.40; spann 1.6 m";1;1
+PB431;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;1,771;2,4;0,05;4,249;4,249;0,212;"standard b=2.40; spann 1.6 m";1;1
+PB432;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;1,77;2,4;0,05;4,247;4,247;0,212;"standard b=2.40; spann 1.6 m";1;1
+PB433;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;1,769;1,454;0,05;2,573;2,573;0,129;"passbit b=1.45; spann 1.6 m";1;1
+PB434;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;4,397;2,4;0,05;10,552;10,552;0,528;"standard b=2.40; spann 4.3 m";1;1
+PB435;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;4,441;2,4;0,05;10,658;10,658;0,533;"standard b=2.40; spann 4.3 m";1;1
+PB436;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;4,476;2,4;0,05;10,742;10,742;0,537;"standard b=2.40; spann 4.3 m";1;1
+PB437;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;4,525;1,975;0,05;8,94;8,94;0,447;"passbit b=1.98; spann 4.3 m";1;1
+PB438;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;6,179;2,4;0,05;14,83;14,83;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB439;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB440;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;6,181;2,4;0,05;14,833;14,833;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB441;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;4,7;1,567;0,05;7,366;7,366;0,368;"passbit b=1.57; spann 6.0 m";1;1
+PB442;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;6,178;2,4;0,05;14,828;14,828;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB443;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;6,179;2,4;0,05;14,83;14,83;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB444;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;6,179;2,4;0,05;14,829;14,829;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB445;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;6,178;1,91;0,05;11,798;11,798;0,59;"passbit b=1.91; spann 6.0 m";1;1
+PB446;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;4,712;2,4;0,05;11,308;11,308;0,565;"standard b=2.40; spann 6.0 m";1;1
+PB447;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;6,181;2,4;0,05;14,834;14,834;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB448;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;6,181;2,4;0,05;14,834;14,834;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB449;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;6,18;2,4;0,05;14,832;14,832;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB450;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;6,181;1,344;0,05;8,31;8,31;0,415;"passbit b=1.34; spann 6.0 m";1;1
+PB451;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;6,18;1,344;0,05;8,31;8,31;0,415;"passbit b=1.34; spann 6.0 m";1;1
+PB452;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;3,296;2,4;0,05;7,909;7,909;0,395;"standard b=2.40; spann 6.0 m";1;1
+PB453;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,091;2,4;0,05;12,218;12,218;0,611;"standard b=2.40; spann 6.0 m";1;1
+PB454;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;6,181;2,4;0,05;14,834;14,834;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB455;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB456;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB457;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB458;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;5,099;0,742;0,05;3,785;3,785;0,189;"passbit b=0.74; spann 6.0 m";1;1
 BJ010;Pågjutning;Pågjutning 220;Plan 16;Hus 8;40,73;0,0;0,0;0,22;493,283;493,283;108,522;nettoarea mellan bärande väggar;1;0
-PB485;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;1,753;2,4;0,05;2,523;2,523;0,126;"passbit b=2.40; spann 6.2 m";1;1
-PB486;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;0,634;0,682;0,05;0,216;0,216;0,011;"passbit b=0.68; spann 6.2 m";1;1
-PB487;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;2,808;1,332;0,05;3,678;3,678;0,184;"passbit b=1.33; spann 6.2 m";1;1
-PB488;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,031;2,4;0,05;13,839;13,839;0,692;"standard b=2.40; spann 6.2 m";1;1
-PB489;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,282;2,4;0,05;14,361;14,361;0,718;"standard b=2.40; spann 6.2 m";1;1
-PB490;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;6,28;1,488;0,05;9,204;9,204;0,46;"passbit b=1.49; spann 6.2 m";1;1
-PB491;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;6,181;1,488;0,05;6,134;6,134;0,307;"passbit b=1.49; spann 6.2 m";1;1
-PB492;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,978;2,4;0,05;14,276;14,276;0,714;"standard b=2.40; spann 6.0 m";1;1
-PB493;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,981;2,4;0,05;13,884;13,884;0,694;"standard b=2.40; spann 6.0 m";1;1
-PB494;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;6,0;2,4;0,05;12,89;12,89;0,644;"passbit b=2.40; spann 6.0 m";1;1
-PB495;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;3,542;1,741;0,05;5,664;5,664;0,283;"passbit b=1.74; spann 6.0 m";1;1
-PB496;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;5,98;2,4;0,05;6,517;6,517;0,326;"passbit b=2.40; spann 6.0 m";1;1
-PB497;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,98;2,4;0,05;14,348;14,348;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB498;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,979;2,4;0,05;13,882;13,882;0,694;"standard b=2.40; spann 6.0 m";1;1
-PB499;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;5,977;1,417;0,05;8,372;8,372;0,419;"passbit b=1.42; spann 6.0 m";1;1
-PB500;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;5,977;1,417;0,05;8,455;8,455;0,423;"passbit b=1.42; spann 6.0 m";1;1
-PB501;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;3,002;2,4;0,05;6,874;6,874;0,344;"standard b=2.40; spann 3.0 m";1;1
-PB502;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;0,904;0,943;0,05;0,426;0,426;0,021;"passbit b=0.94; spann 3.0 m";1;1
-PB503;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;5,341;1,721;0,05;7,806;7,806;0,39;"passbit b=1.72; spann 3.0 m";1;1
-PB504;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;5,971;2,4;0,05;5,83;5,83;0,292;"passbit b=2.40; spann 6.0 m";1;1
-PB505;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,973;2,4;0,05;13,951;13,951;0,698;"standard b=2.40; spann 6.0 m";1;1
-PB506;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,973;2,388;0,05;14,238;14,238;0,712;"standard b=2.39; spann 6.0 m";1;1
-PB507;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.5 m";1;1
-PB508;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.5 m";1;1
-PB509;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.5 m";1;1
-PB510;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.5 m";1;1
-PB511;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;4,552;2,4;0,05;6,496;6,496;0,325;"passbit b=2.40; spann 7.5 m";1;1
-PB512;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,051;2,4;0,05;11,098;11,098;0,555;"standard b=2.40; spann 7.5 m";1;1
-PB513;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;4,919;2,4;0,05;4,345;4,345;0,217;"passbit b=2.40; spann 7.5 m";1;1
-PB514;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,402;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.5 m";1;1
-PB515;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;7,806;2,4;0,05;13,378;13,378;0,669;"passbit b=2.40; spann 7.5 m";1;1
-PB516;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;7,871;2,4;0,05;16,413;16,413;0,821;"passbit b=2.40; spann 7.5 m";1;1
-PB517;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;7,983;2,4;0,05;18,127;18,127;0,906;"standard b=2.40; spann 7.5 m";1;1
-PB518;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;8,213;2,4;0,05;17,059;17,059;0,853;"passbit b=2.40; spann 7.5 m";1;1
-PB519;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;7,903;2,4;0,05;18,787;18,787;0,939;"standard b=2.40; spann 7.5 m";1;1
-PB520;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;7,834;1,797;0,05;13,991;13,991;0,7;"passbit b=1.80; spann 7.5 m";1;1
-PB521;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;6,894;2,4;0,05;13,903;13,903;0,695;"passbit b=2.40; spann 5.8 m";1;1
-PB522;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,81;2,4;0,05;13,418;13,418;0,671;"standard b=2.40; spann 5.8 m";1;1
-PB523;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,81;2,4;0,05;13,721;13,721;0,686;"standard b=2.40; spann 5.8 m";1;1
-PB524;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;5,81;0,794;0,05;4,579;4,579;0,229;"passbit b=0.79; spann 5.8 m";1;1
-PB525;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,005;2,4;0,05;14,238;14,238;0,712;"standard b=2.40; spann 6.0 m";1;1
-PB526;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,005;2,4;0,05;13,949;13,949;0,697;"standard b=2.40; spann 6.0 m";1;1
-PB527;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,003;2,4;0,05;14,221;14,221;0,711;"standard b=2.40; spann 6.0 m";1;1
-PB528;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;5,996;0,864;0,05;5,166;5,166;0,258;"passbit b=0.86; spann 6.0 m";1;1
-PB529;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;5,695;2,4;0,05;12,236;12,236;0,612;"passbit b=2.40; spann 5.3 m";1;1
-PB530;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,348;2,4;0,05;12,83;12,83;0,641;"standard b=2.40; spann 5.3 m";1;1
-PB531;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;5,347;1,204;0,05;6,424;6,424;0,321;"passbit b=1.20; spann 5.3 m";1;1
-PB532;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;4,882;2,4;0,05;11,513;11,513;0,576;"standard b=2.40; spann 4.9 m";1;1
-PB533;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;4,882;2,4;0,05;11,685;11,685;0,584;"standard b=2.40; spann 4.9 m";1;1
-PB534;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;4,882;1,478;0,05;6,487;6,487;0,324;"passbit b=1.48; spann 4.9 m";1;1
-HD001;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,221;1,2;0,32;8,314;8,314;2,661;"standard b=1.20; spann 7.0 m";1;1
-HD002;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,973;1,2;0,32;8,365;8,365;2,677;"standard b=1.20; spann 7.0 m";1;1
-HD003;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,974;1,2;0,32;8,367;8,367;2,677;"standard b=1.20; spann 7.0 m";1;1
-HD004;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,975;1,2;0,32;8,368;8,368;2,678;"standard b=1.20; spann 7.0 m";1;1
-HD005;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,976;1,2;0,32;8,37;8,37;2,678;"standard b=1.20; spann 7.0 m";1;1
-HD006;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,978;1,2;0,32;8,371;8,371;2,679;"standard b=1.20; spann 7.0 m";1;1
-HD007;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,985;1,2;0,32;8,379;8,379;2,681;"standard b=1.20; spann 7.0 m";1;1
-HD008;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,984;1,2;0,32;8,38;8,38;2,682;"standard b=1.20; spann 7.0 m";1;1
-HD009;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,983;1,2;0,32;8,379;8,379;2,681;"standard b=1.20; spann 7.0 m";1;1
-HD010;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,067;1,2;0,32;8,452;8,452;2,705;"standard b=1.20; spann 7.0 m";1;1
-HD011;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,073;1,2;0,32;8,483;8,483;2,715;"standard b=1.20; spann 7.0 m";1;1
-HD012;HDF;HDF 320 passbit;Plan 11;Podium;25,4;7,077;0,752;0,32;5,213;5,213;1,668;"passbit b=0.75; spann 7.0 m";1;1
-HD013;HDF;HDF 320 passbit;Plan 11;Podium;25,4;1,701;0,752;0,32;1,279;1,279;0,409;"passbit b=0.75; spann 7.0 m";1;1
-HD014;HDF;HDF 320 passbit;Plan 11;Podium;25,4;2,296;1,2;0,32;1,394;1,394;0,446;"passbit b=1.20; spann 5.0 m";1;1
-HD015;HDF;HDF 320 passbit;Plan 11;Podium;25,4;4,635;1,2;0,32;4,155;4,155;1,33;"passbit b=1.20; spann 5.0 m";1;1
-HD016;HDF;HDF 320 passbit;Plan 11;Podium;25,4;6,613;1,2;0,32;6,841;6,841;2,189;"passbit b=1.20; spann 5.0 m";1;1
-HD017;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,116;1,2;0,32;6,966;6,966;2,229;"standard b=1.20; spann 5.0 m";1;1
-HD018;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;5,501;1,2;0,32;6,235;6,235;1,995;"standard b=1.20; spann 5.0 m";1;1
-HD019;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;4,892;1,2;0,32;5,503;5,503;1,761;"standard b=1.20; spann 5.0 m";1;1
-HD020;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;4,282;1,2;0,32;4,771;4,771;1,527;"standard b=1.20; spann 5.0 m";1;1
-HD021;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;3,74;1,2;0,32;4,046;4,046;1,295;"standard b=1.20; spann 5.0 m";1;1
-HD022;HDF;HDF 320 passbit;Plan 11;Podium;25,4;3,163;1,2;0,32;3,33;3,33;1,066;"passbit b=1.20; spann 5.0 m";1;1
-HD023;HDF;HDF 320 passbit;Plan 11;Podium;25,4;2,452;1,2;0,32;2,576;2,576;0,824;"passbit b=1.20; spann 5.0 m";1;1
-HD024;HDF;HDF 320 passbit;Plan 11;Podium;25,4;1,843;1,2;0,32;1,844;1,844;0,59;"passbit b=1.20; spann 5.0 m";1;1
-HD025;HDF;HDF 320 passbit;Plan 11;Podium;25,4;1,233;1,2;0,32;1,112;1,112;0,356;"passbit b=1.20; spann 5.0 m";1;1
-HD026;HDF;HDF 320 passbit;Plan 11;Podium;25,4;0,623;1,2;0,32;0,381;0,381;0,122;"passbit b=1.20; spann 5.0 m";1;1
-HD027;HDF;HDF 320 passbit;Plan 11;Podium;25,4;5,421;1,2;0,32;5,644;5,644;1,806;"passbit b=1.20; spann 5.2 m";1;1
-HD028;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;5,113;1,2;0,32;6,078;6,078;1,945;"standard b=1.20; spann 5.2 m";1;1
-HD029;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;4,982;1,2;0,32;5,873;5,873;1,879;"standard b=1.20; spann 5.2 m";1;1
-HD030;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;4,881;1,2;0,32;5,832;5,832;1,866;"standard b=1.20; spann 5.2 m";1;1
-HD031;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;5,118;1,2;0,32;5,982;5,982;1,914;"standard b=1.20; spann 5.2 m";1;1
-HD032;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;5,529;1,2;0,32;6,351;6,351;2,032;"standard b=1.20; spann 5.2 m";1;1
-HD033;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,15;1,2;0,32;6,968;6,968;2,23;"standard b=1.20; spann 5.2 m";1;1
-HD034;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,968;1,2;0,32;7,89;7,89;2,525;"standard b=1.20; spann 5.2 m";1;1
-HD035;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,081;1,2;0,32;7,974;7,974;2,552;"standard b=1.20; spann 5.2 m";1;1
-HD036;HDF;HDF 320 passbit;Plan 11;Podium;25,4;6,09;1,2;0,32;6,482;6,482;2,074;"passbit b=1.20; spann 5.2 m";1;1
-HD037;HDF;HDF 320 passbit;Plan 11;Podium;25,4;5,15;1,2;0,32;4,883;4,883;1,563;"passbit b=1.20; spann 5.2 m";1;1
-HD038;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;4,391;1,2;0,32;5,042;5,042;1,613;"standard b=1.20; spann 5.2 m";1;1
-HD039;HDF;HDF 320 passbit;Plan 11;Podium;25,4;4,014;1,2;0,32;4,112;4,112;1,316;"passbit b=1.20; spann 5.2 m";1;1
-HD040;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;3,496;1,2;0,32;3,948;3,948;1,263;"standard b=1.20; spann 5.2 m";1;1
-HD041;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;3,427;1,2;0,32;3,993;3,993;1,278;"standard b=1.20; spann 5.2 m";1;1
-HD042;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;3,234;1,2;0,32;3,768;3,768;1,206;"standard b=1.20; spann 5.2 m";1;1
-HD043;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;3,394;1,2;0,32;4,039;4,039;1,292;"standard b=1.20; spann 5.2 m";1;1
-HD044;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;3,42;1,2;0,32;3,858;3,858;1,234;"standard b=1.20; spann 5.2 m";1;1
-HD045;HDF;HDF 320 passbit;Plan 11;Podium;25,4;3,864;1,2;0,32;4,17;4,17;1,334;"passbit b=1.20; spann 5.2 m";1;1
-HD046;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;4,214;1,2;0,32;4,698;4,698;1,503;"standard b=1.20; spann 5.2 m";1;1
-HD047;HDF;HDF 320 passbit;Plan 11;Podium;25,4;3,141;0,784;0,32;2,462;2,462;0,788;"passbit b=0.78; spann 5.2 m";1;1
-HD048;HDF;HDF 320 passbit;Plan 11;Podium;25,4;3,518;1,2;0,32;2,829;2,829;0,905;"passbit b=1.20; spann 6.8 m";1;1
-HD049;HDF;HDF 320 passbit;Plan 11;Podium;25,4;5,107;1,2;0,32;5,471;5,471;1,751;"passbit b=1.20; spann 6.8 m";1;1
-HD050;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;5,091;1,2;0,32;6,079;6,079;1,945;"standard b=1.20; spann 6.8 m";1;1
-HD051;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,081;1,2;0,32;7,815;7,815;2,501;"standard b=1.20; spann 6.8 m";1;1
-HD052;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,831;1,2;0,32;8,196;8,196;2,623;"standard b=1.20; spann 6.8 m";1;1
-HD053;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,831;1,2;0,32;8,196;8,196;2,623;"standard b=1.20; spann 6.8 m";1;1
-HD054;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,831;1,2;0,32;8,196;8,196;2,623;"standard b=1.20; spann 6.8 m";1;1
-HD055;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,831;1,2;0,32;8,196;8,196;2,623;"standard b=1.20; spann 6.8 m";1;1
-HD056;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,831;1,2;0,32;8,196;8,196;2,623;"standard b=1.20; spann 6.8 m";1;1
-HD057;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,831;1,2;0,32;8,196;8,196;2,623;"standard b=1.20; spann 6.8 m";1;1
-HD058;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,831;1,2;0,32;8,196;8,196;2,623;"standard b=1.20; spann 6.8 m";1;1
-HD059;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,831;1,2;0,32;8,196;8,196;2,623;"standard b=1.20; spann 6.8 m";1;1
-HD060;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,831;1,2;0,32;8,196;8,196;2,623;"standard b=1.20; spann 6.8 m";1;1
-HD061;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,831;1,2;0,32;8,196;8,196;2,623;"standard b=1.20; spann 6.8 m";1;1
-HD062;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,831;1,2;0,32;8,196;8,196;2,623;"standard b=1.20; spann 6.8 m";1;1
-HD063;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,831;1,2;0,32;8,196;8,196;2,623;"standard b=1.20; spann 6.8 m";1;1
-HD064;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,831;1,2;0,32;8,196;8,196;2,623;"standard b=1.20; spann 6.8 m";1;1
-HD065;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,081;1,2;0,32;8,254;8,254;2,641;"standard b=1.20; spann 6.8 m";1;1
-HD066;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,765;1,2;0,32;7,751;7,751;2,48;"standard b=1.20; spann 6.8 m";1;1
-HD067;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,153;1,2;0,32;7,016;7,016;2,245;"standard b=1.20; spann 6.8 m";1;1
-HD068;HDF;HDF 320 passbit;Plan 11;Podium;25,4;5,79;0,682;0,32;3,66;3,66;1,171;"passbit b=0.68; spann 6.8 m";1;1
-HD069;HDF;HDF 320 passbit;Plan 11;Podium;25,4;3,635;1,2;0,32;2,942;2,942;0,942;"passbit b=1.20; spann 5.7 m";1;1
-HD070;HDF;HDF 320 passbit;Plan 11;Podium;25,4;5,953;1,2;0,32;5,751;5,751;1,84;"passbit b=1.20; spann 5.7 m";1;1
-HD071;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,081;1,2;0,32;8,07;8,07;2,582;"standard b=1.20; spann 5.7 m";1;1
-HD072;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,766;1,2;0,32;7,752;7,752;2,48;"standard b=1.20; spann 5.7 m";1;1
-HD073;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,153;1,2;0,32;6,897;6,897;2,207;"standard b=1.20; spann 5.7 m";1;1
-HD074;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;5,429;1,2;0,32;6,147;6,147;1,967;"standard b=1.20; spann 5.7 m";1;1
-HD075;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;4,817;1,2;0,32;5,413;5,413;1,732;"standard b=1.20; spann 5.7 m";1;1
-HD076;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;4,204;1,2;0,32;4,678;4,678;1,497;"standard b=1.20; spann 5.7 m";1;1
-HD077;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;3,592;1,2;0,32;4,064;4,064;1,301;"standard b=1.20; spann 5.7 m";1;1
-HD078;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;3,092;1,2;0,32;3,342;3,342;1,07;"standard b=1.20; spann 5.7 m";1;1
-HD079;HDF;HDF 320 passbit;Plan 11;Podium;25,4;2,479;1,2;0,32;2,608;2,608;0,835;"passbit b=1.20; spann 5.7 m";1;1
-HD080;HDF;HDF 320 passbit;Plan 11;Podium;25,4;1,867;1,2;0,32;1,757;1,757;0,562;"passbit b=1.20; spann 5.7 m";1;1
-HD081;HDF;HDF 320 passbit;Plan 11;Podium;25,4;1,142;1,2;0,32;1,003;1,003;0,321;"passbit b=1.20; spann 5.7 m";1;1
-HD082;HDF;HDF 320 passbit;Plan 11;Podium;25,4;0,53;1,039;0,32;0,275;0,275;0,088;"passbit b=1.04; spann 5.7 m";1;1
-PB535;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;4,703;2,4;0,05;5,644;5,644;0,282;"passbit b=2.40; spann 5.6 m";1;1
-PB536;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,378;2,4;0,05;13,959;13,959;0,698;"standard b=2.40; spann 5.6 m";1;1
-PB537;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;5,574;2,4;0,05;11,881;11,881;0,594;"passbit b=2.40; spann 5.6 m";1;1
-PB538;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;4,327;1,406;0,05;5,365;5,365;0,268;"passbit b=1.41; spann 5.6 m";1;1
-PB539;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;3,546;2,4;0,05;7,013;7,013;0,351;"passbit b=2.40; spann 3.0 m";1;1
-PB540;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;2,305;2,153;0,05;3,229;3,229;0,161;"passbit b=2.15; spann 3.0 m";1;1
-PB541;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,184;2,4;0,05;14,309;14,309;0,715;"standard b=2.40; spann 6.1 m";1;1
-PB542;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,183;2,4;0,05;14,745;14,745;0,737;"standard b=2.40; spann 6.1 m";1;1
-PB543;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,179;2,4;0,05;14,633;14,633;0,732;"standard b=2.40; spann 6.1 m";1;1
-PB544;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,183;2,4;0,05;14,154;14,154;0,708;"standard b=2.40; spann 6.1 m";1;1
-PB545;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;4,75;1,788;0,05;7,995;7,995;0,4;"passbit b=1.79; spann 6.1 m";1;1
-PB546;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,403;2,4;0,05;3,353;3,353;0,168;"standard b=2.40; spann 1.4 m";1;1
-PB547;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,404;2,4;0,05;3,363;3,363;0,168;"standard b=2.40; spann 1.4 m";1;1
-PB548;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,404;2,4;0,05;3,362;3,362;0,168;"standard b=2.40; spann 1.4 m";1;1
-PB549;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;1,402;1,049;0,05;1,468;1,468;0,073;"passbit b=1.05; spann 1.4 m";1;1
-PB550;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,948;2,4;0,05;14,141;14,141;0,707;"standard b=2.40; spann 5.9 m";1;1
-PB551;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,933;2,4;0,05;13,78;13,78;0,689;"standard b=2.40; spann 5.9 m";1;1
-PB552;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;5,917;1,3;0,05;7,089;7,089;0,354;"passbit b=1.30; spann 5.9 m";1;1
-PB553;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,573;2,4;0,05;3,661;3,661;0,183;"standard b=2.40; spann 1.6 m";1;1
-PB554;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,629;2,4;0,05;3,792;3,792;0,19;"standard b=2.40; spann 1.6 m";1;1
-PB555;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,572;2,4;0,05;3,767;3,767;0,188;"standard b=2.40; spann 1.6 m";1;1
-PB556;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;1,571;1,454;0,05;2,28;2,28;0,114;"passbit b=1.45; spann 1.6 m";1;1
-PB557;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;4,606;2,4;0,05;10,431;10,431;0,522;"standard b=2.40; spann 4.4 m";1;1
-PB558;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;4,526;2,4;0,05;10,326;10,326;0,516;"standard b=2.40; spann 4.4 m";1;1
-PB559;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;4,358;2,4;0,05;10,359;10,359;0,518;"standard b=2.40; spann 4.4 m";1;1
-PB560;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;4,371;2,327;0,05;8,731;8,731;0,437;"passbit b=2.33; spann 4.4 m";1;1
-PB561;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,182;2,4;0,05;14,808;14,808;0,74;"standard b=2.40; spann 6.2 m";1;1
-PB562;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,184;2,4;0,05;14,727;14,727;0,736;"standard b=2.40; spann 6.2 m";1;1
-PB563;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,184;2,4;0,05;14,667;14,667;0,733;"standard b=2.40; spann 6.2 m";1;1
-PB564;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;4,701;1,567;0,05;5,985;5,985;0,299;"passbit b=1.57; spann 6.2 m";1;1
-PB565;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;2,472;2,4;0,05;3,273;3,273;0,164;"passbit b=2.40; spann 6.1 m";1;1
-PB566;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;2,798;2,4;0,05;3,776;3,776;0,189;"passbit b=2.40; spann 6.1 m";1;1
-PB567;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;6,179;2,4;0,05;9,312;9,312;0,466;"passbit b=2.40; spann 6.1 m";1;1
-PB568;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;5,508;2,4;0,05;9,729;9,729;0,486;"passbit b=2.40; spann 6.1 m";1;1
-PB569;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,72;2,4;0,05;13,258;13,258;0,663;"standard b=2.40; spann 6.1 m";1;1
-PB570;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;5,72;2,391;0,05;8,314;8,314;0,416;"passbit b=2.39; spann 6.1 m";1;1
-PB571;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;5,72;1,418;0,05;7,187;7,187;0,359;"passbit b=1.42; spann 6.1 m";1;1
-PB572;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,053;2,4;0,05;14,523;14,523;0,726;"standard b=2.40; spann 6.1 m";1;1
-PB573;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,052;2,4;0,05;14,522;14,522;0,726;"standard b=2.40; spann 6.1 m";1;1
-PB574;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;6,051;0,606;0,05;3,561;3,561;0,178;"passbit b=0.61; spann 6.1 m";1;1
-PB575;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;4,862;1,743;0,05;7,822;7,822;0,391;"passbit b=1.74; spann 6.2 m";1;1
-PB576;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;1,213;2,4;0,05;1,454;1,454;0,073;"passbit b=2.40; spann 6.2 m";1;1
-PB577;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,183;2,4;0,05;14,576;14,576;0,729;"standard b=2.40; spann 6.2 m";1;1
-PB578;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,182;2,4;0,05;14,745;14,745;0,737;"standard b=2.40; spann 6.2 m";1;1
-PB579;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,414;2,4;0,05;14,238;14,238;0,712;"standard b=2.40; spann 6.2 m";1;1
-PB580;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;6,028;1,475;0,05;8,854;8,854;0,443;"passbit b=1.48; spann 6.2 m";1;1
-PB581;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;6,033;1,475;0,05;8,852;8,852;0,443;"passbit b=1.48; spann 6.2 m";1;1
-PB582;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,178;2,4;0,05;14,306;14,306;0,715;"standard b=2.40; spann 6.2 m";1;1
-PB583;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,28;2,4;0,05;14,903;14,903;0,745;"standard b=2.40; spann 6.2 m";1;1
-PB584;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,282;2,4;0,05;14,624;14,624;0,731;"standard b=2.40; spann 6.2 m";1;1
-PB585;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;6,009;1,91;0,05;10,417;10,417;0,521;"passbit b=1.91; spann 6.2 m";1;1
-PB586;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;4,576;2,4;0,05;6,579;6,579;0,329;"passbit b=2.40; spann 7.6 m";1;1
-PB587;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,605;2,4;0,05;12,395;12,395;0,62;"standard b=2.40; spann 7.6 m";1;1
-PB588;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;7,573;2,4;0,05;17,491;17,491;0,875;"standard b=2.40; spann 7.6 m";1;1
-PB589;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;7,573;2,4;0,05;17,624;17,624;0,881;"standard b=2.40; spann 7.6 m";1;1
-PB590;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;7,573;2,4;0,05;17,474;17,474;0,874;"standard b=2.40; spann 7.6 m";1;1
-PB591;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,18;2,4;0,05;14,051;14,051;0,703;"standard b=2.40; spann 7.6 m";1;1
-PB592;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;1,071;0,64;0,05;0,343;0,343;0,017;"passbit b=0.64; spann 7.6 m";1;1
-PB593;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;5,026;0,759;0,05;3,719;3,719;0,186;"passbit b=0.76; spann 7.6 m";1;1
+PB459;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;2,973;2,4;0,05;7,136;7,136;0,357;"standard b=2.40; spann 6.2 m";1;1
+PB460;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,198;2,4;0,05;14,875;14,875;0,744;"standard b=2.40; spann 6.2 m";1;1
+PB461;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,48;2,4;0,05;15,552;15,552;0,778;"standard b=2.40; spann 6.2 m";1;1
+PB462;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;6,381;1,488;0,05;9,495;9,495;0,475;"passbit b=1.49; spann 6.2 m";1;1
+PB463;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;5,975;1,488;0,05;8,892;8,892;0,445;"passbit b=1.49; spann 6.2 m";1;1
+PB464;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,175;2,4;0,05;14,82;14,82;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB465;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,178;2,4;0,05;14,826;14,826;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB466;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,198;2,4;0,05;14,876;14,876;0,744;"standard b=2.40; spann 6.0 m";1;1
+PB467;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;3,513;1,741;0,05;6,117;6,117;0,306;"passbit b=1.74; spann 6.0 m";1;1
+PB468;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;2,261;2,4;0,05;5,426;5,426;0,271;"standard b=2.40; spann 6.0 m";1;1
+PB469;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,178;2,4;0,05;14,828;14,828;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB470;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,177;2,4;0,05;14,824;14,824;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB471;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;6,176;1,417;0,05;8,753;8,753;0,438;"passbit b=1.42; spann 6.0 m";1;1
+PB472;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;6,176;1,417;0,05;8,753;8,753;0,438;"passbit b=1.42; spann 6.0 m";1;1
+PB473;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;3,157;2,4;0,05;7,577;7,577;0,379;"standard b=2.40; spann 3.0 m";1;1
+PB474;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;4,54;1,721;0,05;7,816;7,816;0,391;"passbit b=1.72; spann 3.0 m";1;1
+PB475;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;3,099;2,4;0,05;7,437;7,437;0,372;"standard b=2.40; spann 6.0 m";1;1
+PB476;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,172;2,4;0,05;14,813;14,813;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB477;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,172;2,388;0,05;14,738;14,738;0,737;"standard b=2.39; spann 6.0 m";1;1
+PB478;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.5 m";1;1
+PB479;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.5 m";1;1
+PB480;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.5 m";1;1
+PB481;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.5 m";1;1
+PB482;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,65;2,4;0,05;3,96;3,96;0,198;"standard b=2.40; spann 7.5 m";1;1
+PB483;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;4,741;2,4;0,05;11,378;11,378;0,569;"standard b=2.40; spann 7.5 m";1;1
+PB484;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,601;2,4;0,05;3,842;3,842;0,192;"standard b=2.40; spann 7.5 m";1;1
+PB485;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,6;2,4;0,05;3,84;3,84;0,192;"standard b=2.40; spann 7.5 m";1;1
+PB486;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;8,004;2,4;0,05;19,21;19,21;0,96;"standard b=2.40; spann 7.5 m";1;1
+PB487;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;4,456;2,4;0,05;10,694;10,694;0,535;"standard b=2.40; spann 7.5 m";1;1
+PB488;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;8,0;2,4;0,05;19,2;19,2;0,96;"standard b=2.40; spann 7.5 m";1;1
+PB489;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,849;2,4;0,05;14,038;14,038;0,702;"standard b=2.40; spann 7.5 m";1;1
+PB490;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;7,997;2,4;0,05;19,193;19,193;0,96;"standard b=2.40; spann 7.5 m";1;1
+PB491;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;8,004;1,797;0,05;14,386;14,386;0,719;"passbit b=1.80; spann 7.5 m";1;1
+PB492;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,049;2,4;0,05;14,517;14,517;0,726;"standard b=2.40; spann 5.8 m";1;1
+PB493;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,01;2,4;0,05;14,424;14,424;0,721;"standard b=2.40; spann 5.8 m";1;1
+PB494;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,01;2,4;0,05;14,424;14,424;0,721;"standard b=2.40; spann 5.8 m";1;1
+PB495;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;6,01;0,794;0,05;4,773;4,773;0,239;"passbit b=0.79; spann 5.8 m";1;1
+PB496;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,203;2,4;0,05;14,888;14,888;0,744;"standard b=2.40; spann 6.0 m";1;1
+PB497;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,203;2,4;0,05;14,887;14,887;0,744;"standard b=2.40; spann 6.0 m";1;1
+PB498;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,198;2,4;0,05;14,875;14,875;0,744;"standard b=2.40; spann 6.0 m";1;1
+PB499;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;6,196;0,864;0,05;5,353;5,353;0,268;"passbit b=0.86; spann 6.0 m";1;1
+PB500;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,519;2,4;0,05;13,246;13,246;0,662;"standard b=2.40; spann 5.3 m";1;1
+PB501;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,546;2,4;0,05;13,31;13,31;0,665;"standard b=2.40; spann 5.3 m";1;1
+PB502;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;5,546;1,204;0,05;6,678;6,678;0,334;"passbit b=1.20; spann 5.3 m";1;1
+PB503;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,07;2,4;0,05;12,168;12,168;0,608;"standard b=2.40; spann 4.9 m";1;1
+PB504;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,082;2,4;0,05;12,197;12,197;0,61;"standard b=2.40; spann 4.9 m";1;1
+PB505;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;5,082;1,478;0,05;7,513;7,513;0,376;"passbit b=1.48; spann 4.9 m";1;1
+HD001;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,17;1,2;0,32;8,604;8,604;2,753;"standard b=1.20; spann 7.0 m";1;1
+HD002;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,171;1,2;0,32;8,605;8,605;2,754;"standard b=1.20; spann 7.0 m";1;1
+HD003;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,172;1,2;0,32;8,607;8,607;2,754;"standard b=1.20; spann 7.0 m";1;1
+HD004;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,174;1,2;0,32;8,608;8,608;2,755;"standard b=1.20; spann 7.0 m";1;1
+HD005;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,175;1,2;0,32;8,61;8,61;2,755;"standard b=1.20; spann 7.0 m";1;1
+HD006;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,176;1,2;0,32;8,611;8,611;2,756;"standard b=1.20; spann 7.0 m";1;1
+HD007;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,184;1,2;0,32;8,621;8,621;2,759;"standard b=1.20; spann 7.0 m";1;1
+HD008;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,184;1,2;0,32;8,62;8,62;2,758;"standard b=1.20; spann 7.0 m";1;1
+HD009;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,183;1,2;0,32;8,619;8,619;2,758;"standard b=1.20; spann 7.0 m";1;1
+HD010;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,263;1,2;0,32;8,716;8,716;2,789;"standard b=1.20; spann 7.0 m";1;1
+HD011;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,269;1,2;0,32;8,723;8,723;2,791;"standard b=1.20; spann 7.0 m";1;1
+HD012;HDF;HDF 320 passbit;Plan 11;Podium;25,4;7,274;0,752;0,32;5,471;5,471;1,751;"passbit b=0.75; spann 7.0 m";1;1
+HD013;HDF;HDF 320 passbit;Plan 11;Podium;25,4;1,901;0,752;0,32;1,429;1,429;0,457;"passbit b=0.75; spann 7.0 m";1;1
+HD014;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;1,48;1,2;0,32;1,776;1,776;0,568;"standard b=1.20; spann 5.0 m";1;1
+HD015;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;3,783;1,2;0,32;4,54;4,54;1,453;"standard b=1.20; spann 5.0 m";1;1
+HD016;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,125;1,2;0,32;7,35;7,35;2,352;"standard b=1.20; spann 5.0 m";1;1
+HD017;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,018;1,2;0,32;7,221;7,221;2,311;"standard b=1.20; spann 5.0 m";1;1
+HD018;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;5,408;1,2;0,32;6,489;6,489;2,077;"standard b=1.20; spann 5.0 m";1;1
+HD019;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;4,798;1,2;0,32;5,758;5,758;1,842;"standard b=1.20; spann 5.0 m";1;1
+HD020;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;4,188;1,2;0,32;5,026;5,026;1,608;"standard b=1.20; spann 5.0 m";1;1
+HD021;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;3,578;1,2;0,32;4,294;4,294;1,374;"standard b=1.20; spann 5.0 m";1;1
+HD022;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;2,969;1,2;0,32;3,563;3,563;1,14;"standard b=1.20; spann 5.0 m";1;1
+HD023;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;2,359;1,2;0,32;2,83;2,83;0,906;"standard b=1.20; spann 5.0 m";1;1
+HD024;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;1,749;1,2;0,32;2,099;2,099;0,672;"standard b=1.20; spann 5.0 m";1;1
+HD025;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;1,139;1,2;0,32;1,367;1,367;0,437;"standard b=1.20; spann 5.0 m";1;1
+HD026;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;5,311;1,2;0,32;6,373;6,373;2,039;"standard b=1.20; spann 5.2 m";1;1
+HD027;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;5,273;1,2;0,32;6,328;6,328;2,025;"standard b=1.20; spann 5.2 m";1;1
+HD028;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;5,092;1,2;0,32;6,11;6,11;1,955;"standard b=1.20; spann 5.2 m";1;1
+HD029;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;5,06;1,2;0,32;6,072;6,072;1,943;"standard b=1.20; spann 5.2 m";1;1
+HD030;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;5,184;1,2;0,32;6,221;6,221;1,991;"standard b=1.20; spann 5.2 m";1;1
+HD031;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;5,476;1,2;0,32;6,571;6,571;2,103;"standard b=1.20; spann 5.2 m";1;1
+HD032;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;5,999;1,2;0,32;7,199;7,199;2,304;"standard b=1.20; spann 5.2 m";1;1
+HD033;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,882;1,2;0,32;8,258;8,258;2,643;"standard b=1.20; spann 5.2 m";1;1
+HD034;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,902;1,2;0,32;8,283;8,283;2,65;"standard b=1.20; spann 5.2 m";1;1
+HD035;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;5,76;1,2;0,32;6,912;6,912;2,212;"standard b=1.20; spann 5.2 m";1;1
+HD036;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;3,182;1,2;0,32;3,819;3,819;1,222;"standard b=1.20; spann 5.2 m";1;1
+HD037;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;4,406;1,2;0,32;5,288;5,288;1,692;"standard b=1.20; spann 5.2 m";1;1
+HD038;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;3,334;1,2;0,32;4,0;4,0;1,28;"standard b=1.20; spann 5.2 m";1;1
+HD039;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;3,523;1,2;0,32;4,228;4,228;1,353;"standard b=1.20; spann 5.2 m";1;1
+HD040;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;3,564;1,2;0,32;4,277;4,277;1,368;"standard b=1.20; spann 5.2 m";1;1
+HD041;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;3,336;1,2;0,32;4,004;4,004;1,281;"standard b=1.20; spann 5.2 m";1;1
+HD042;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;3,572;1,2;0,32;4,286;4,286;1,372;"standard b=1.20; spann 5.2 m";1;1
+HD043;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;3,338;1,2;0,32;4,006;4,006;1,282;"standard b=1.20; spann 5.2 m";1;1
+HD044;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;3,867;1,2;0,32;4,64;4,64;1,485;"standard b=1.20; spann 5.2 m";1;1
+HD045;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;4,239;1,2;0,32;5,087;5,087;1,628;"standard b=1.20; spann 5.2 m";1;1
+HD046;HDF;HDF 320 passbit;Plan 11;Podium;25,4;3,341;0,784;0,32;2,619;2,619;0,838;"passbit b=0.78; spann 5.2 m";1;1
+HD047;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;2,675;1,2;0,32;3,211;3,211;1,027;"standard b=1.20; spann 6.8 m";1;1
+HD048;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;4,994;1,2;0,32;5,993;5,993;1,918;"standard b=1.20; spann 6.8 m";1;1
+HD049;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;5,266;1,2;0,32;6,319;6,319;2,022;"standard b=1.20; spann 6.8 m";1;1
+HD050;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,031;1,2;0,32;8,437;8,437;2,7;"standard b=1.20; spann 6.8 m";1;1
+HD051;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,03;1,2;0,32;8,436;8,436;2,7;"standard b=1.20; spann 6.8 m";1;1
+HD052;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,03;1,2;0,32;8,436;8,436;2,7;"standard b=1.20; spann 6.8 m";1;1
+HD053;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,03;1,2;0,32;8,436;8,436;2,7;"standard b=1.20; spann 6.8 m";1;1
+HD054;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,03;1,2;0,32;8,436;8,436;2,7;"standard b=1.20; spann 6.8 m";1;1
+HD055;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,03;1,2;0,32;8,436;8,436;2,7;"standard b=1.20; spann 6.8 m";1;1
+HD056;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,03;1,2;0,32;8,436;8,436;2,7;"standard b=1.20; spann 6.8 m";1;1
+HD057;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,03;1,2;0,32;8,436;8,436;2,7;"standard b=1.20; spann 6.8 m";1;1
+HD058;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,03;1,2;0,32;8,436;8,436;2,7;"standard b=1.20; spann 6.8 m";1;1
+HD059;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,03;1,2;0,32;8,436;8,436;2,7;"standard b=1.20; spann 6.8 m";1;1
+HD060;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,03;1,2;0,32;8,436;8,436;2,7;"standard b=1.20; spann 6.8 m";1;1
+HD061;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,03;1,2;0,32;8,436;8,436;2,7;"standard b=1.20; spann 6.8 m";1;1
+HD062;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,03;1,2;0,32;8,436;8,436;2,7;"standard b=1.20; spann 6.8 m";1;1
+HD063;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,03;1,2;0,32;8,436;8,436;2,7;"standard b=1.20; spann 6.8 m";1;1
+HD064;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,042;1,2;0,32;8,451;8,451;2,704;"standard b=1.20; spann 6.8 m";1;1
+HD065;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,671;1,2;0,32;8,006;8,006;2,562;"standard b=1.20; spann 6.8 m";1;1
+HD066;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,059;1,2;0,32;7,271;7,271;2,327;"standard b=1.20; spann 6.8 m";1;1
+HD067;HDF;HDF 320 passbit;Plan 11;Podium;25,4;5,574;0,682;0,32;3,803;3,803;1,217;"passbit b=0.68; spann 6.8 m";1;1
+HD068;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;2,792;1,2;0,32;3,35;3,35;1,072;"standard b=1.20; spann 5.7 m";1;1
+HD069;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;5,111;1,2;0,32;6,133;6,133;1,962;"standard b=1.20; spann 5.7 m";1;1
+HD070;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;7,081;1,2;0,32;8,497;8,497;2,719;"standard b=1.20; spann 5.7 m";1;1
+HD071;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;6,672;1,2;0,32;8,006;8,006;2,562;"standard b=1.20; spann 5.7 m";1;1
+HD072;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;5,947;1,2;0,32;7,137;7,137;2,284;"standard b=1.20; spann 5.7 m";1;1
+HD073;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;5,335;1,2;0,32;6,402;6,402;2,049;"standard b=1.20; spann 5.7 m";1;1
+HD074;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;4,723;1,2;0,32;5,667;5,667;1,814;"standard b=1.20; spann 5.7 m";1;1
+HD075;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;4,11;1,2;0,32;4,932;4,932;1,578;"standard b=1.20; spann 5.7 m";1;1
+HD076;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;3,61;1,2;0,32;4,332;4,332;1,386;"standard b=1.20; spann 5.7 m";1;1
+HD077;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;2,997;1,2;0,32;3,597;3,597;1,151;"standard b=1.20; spann 5.7 m";1;1
+HD078;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;2,385;1,2;0,32;2,863;2,863;0,916;"standard b=1.20; spann 5.7 m";1;1
+HD079;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;1,661;1,2;0,32;1,993;1,993;0,638;"standard b=1.20; spann 5.7 m";1;1
+HD080;HDF;HDF 320 b=1200;Plan 11;Podium;25,4;1,048;1,2;0,32;1,258;1,258;0,403;"standard b=1.20; spann 5.7 m";1;1
+PB506;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;2,671;2,4;0,05;6,411;6,411;0,321;"standard b=2.40; spann 5.6 m";1;1
+PB507;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,109;2,4;0,05;14,661;14,661;0,733;"standard b=2.40; spann 5.6 m";1;1
+PB508;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,163;2,4;0,05;12,391;12,391;0,62;"standard b=2.40; spann 5.6 m";1;1
+PB509;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;4,176;1,406;0,05;5,87;5,87;0,293;"passbit b=1.41; spann 5.6 m";1;1
+PB510;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;3,137;2,4;0,05;7,529;7,529;0,376;"standard b=2.40; spann 3.0 m";1;1
+PB511;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;1,972;2,153;0,05;4,246;4,246;0,212;"passbit b=2.15; spann 3.0 m";1;1
+PB512;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,205;2,4;0,05;14,893;14,893;0,745;"standard b=2.40; spann 6.1 m";1;1
+PB513;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,38;2,4;0,05;15,312;15,312;0,766;"standard b=2.40; spann 6.1 m";1;1
+PB514;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,318;2,4;0,05;15,164;15,164;0,758;"standard b=2.40; spann 6.1 m";1;1
+PB515;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,38;2,4;0,05;15,312;15,312;0,766;"standard b=2.40; spann 6.1 m";1;1
+PB516;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;4,729;1,788;0,05;8,456;8,456;0,423;"passbit b=1.79; spann 6.1 m";1;1
+PB517;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,6;2,4;0,05;3,841;3,841;0,192;"standard b=2.40; spann 1.4 m";1;1
+PB518;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,601;2,4;0,05;3,843;3,843;0,192;"standard b=2.40; spann 1.4 m";1;1
+PB519;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,601;2,4;0,05;3,842;3,842;0,192;"standard b=2.40; spann 1.4 m";1;1
+PB520;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;1,6;1,049;0,05;1,679;1,679;0,084;"passbit b=1.05; spann 1.4 m";1;1
+PB521;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,138;2,4;0,05;14,731;14,731;0,737;"standard b=2.40; spann 5.9 m";1;1
+PB522;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,123;2,4;0,05;14,695;14,695;0,735;"standard b=2.40; spann 5.9 m";1;1
+PB523;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;6,111;1,3;0,05;7,943;7,943;0,397;"passbit b=1.30; spann 5.9 m";1;1
+PB524;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,77;2,4;0,05;4,249;4,249;0,212;"standard b=2.40; spann 1.6 m";1;1
+PB525;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,771;2,4;0,05;4,249;4,249;0,212;"standard b=2.40; spann 1.6 m";1;1
+PB526;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,77;2,4;0,05;4,247;4,247;0,212;"standard b=2.40; spann 1.6 m";1;1
+PB527;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;1,769;1,454;0,05;2,573;2,573;0,129;"passbit b=1.45; spann 1.6 m";1;1
+PB528;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;4,696;2,4;0,05;11,271;11,271;0,564;"standard b=2.40; spann 4.4 m";1;1
+PB529;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;4,524;2,4;0,05;10,858;10,858;0,543;"standard b=2.40; spann 4.4 m";1;1
+PB530;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;4,516;2,4;0,05;10,839;10,839;0,542;"standard b=2.40; spann 4.4 m";1;1
+PB531;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;4,537;2,327;0,05;10,559;10,559;0,528;"passbit b=2.33; spann 4.4 m";1;1
+PB532;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,38;2,4;0,05;15,312;15,312;0,766;"standard b=2.40; spann 6.2 m";1;1
+PB533;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,339;2,4;0,05;15,213;15,213;0,761;"standard b=2.40; spann 6.2 m";1;1
+PB534;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,381;2,4;0,05;15,314;15,314;0,766;"standard b=2.40; spann 6.2 m";1;1
+PB535;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;4,9;1,567;0,05;7,681;7,681;0,384;"passbit b=1.57; spann 6.2 m";1;1
+PB536;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,624;2,4;0,05;3,898;3,898;0,195;"standard b=2.40; spann 6.1 m";1;1
+PB537;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;1,798;2,4;0,05;4,315;4,315;0,216;"standard b=2.40; spann 6.1 m";1;1
+PB538;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,029;2,4;0,05;12,07;12,07;0,603;"standard b=2.40; spann 6.1 m";1;1
+PB539;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;4,702;2,4;0,05;11,285;11,285;0,564;"standard b=2.40; spann 6.1 m";1;1
+PB540;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;8,29;2,4;0,05;19,896;19,896;0,995;"standard b=2.40; spann 6.1 m";1;1
+PB541;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;8,29;2,4;0,05;19,896;19,896;0,995;"standard b=2.40; spann 6.1 m";1;1
+PB542;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,251;2,4;0,05;15,003;15,003;0,75;"standard b=2.40; spann 6.1 m";1;1
+PB543;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,251;2,4;0,05;15,002;15,002;0,75;"standard b=2.40; spann 6.1 m";1;1
+PB544;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;6,251;0,606;0,05;3,787;3,787;0,189;"passbit b=0.61; spann 6.1 m";1;1
+PB545;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;4,583;2,4;0,05;10,999;10,999;0,55;"standard b=2.40; spann 6.2 m";1;1
+PB546;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,38;2,4;0,05;15,312;15,312;0,766;"standard b=2.40; spann 6.2 m";1;1
+PB547;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,38;2,4;0,05;15,313;15,313;0,766;"standard b=2.40; spann 6.2 m";1;1
+PB548;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,3;2,4;0,05;15,119;15,119;0,756;"standard b=2.40; spann 6.2 m";1;1
+PB549;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;6,198;1,475;0,05;9,145;9,145;0,457;"passbit b=1.48; spann 6.2 m";1;1
+PB550;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;6,206;1,475;0,05;9,156;9,156;0,458;"passbit b=1.48; spann 6.2 m";1;1
+PB551;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,21;2,4;0,05;14,903;14,903;0,745;"standard b=2.40; spann 6.2 m";1;1
+PB552;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,38;2,4;0,05;15,313;15,313;0,766;"standard b=2.40; spann 6.2 m";1;1
+PB553;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,223;2,4;0,05;14,935;14,935;0,747;"standard b=2.40; spann 6.2 m";1;1
+PB554;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;6,202;1,91;0,05;11,844;11,844;0,592;"passbit b=1.91; spann 6.2 m";1;1
+PB555;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;3,256;2,4;0,05;7,814;7,814;0,391;"standard b=2.40; spann 7.6 m";1;1
+PB556;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;5,398;2,4;0,05;12,955;12,955;0,648;"standard b=2.40; spann 7.6 m";1;1
+PB557;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;7,771;2,4;0,05;18,65;18,65;0,933;"standard b=2.40; spann 7.6 m";1;1
+PB558;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;7,771;2,4;0,05;18,651;18,651;0,933;"standard b=2.40; spann 7.6 m";1;1
+PB559;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;7,77;2,4;0,05;18,649;18,649;0,932;"standard b=2.40; spann 7.6 m";1;1
+PB560;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Podium;25,4;6,378;2,4;0,05;15,308;15,308;0,765;"standard b=2.40; spann 7.6 m";1;1
+PB561;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Podium;25,4;5,141;0,759;0,05;3,901;3,901;0,195;"passbit b=0.76; spann 7.6 m";1;1
 BJ011;Pågjutning;Pågjutning 350;Plan 11;Podium;25,45;0,0;0,0;0,35;1524,977;1524,977;533,742;nettoarea mellan bärande väggar (HDF-delen: 50 mm);1;0
 RB038;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Podium;24,4;7,516;0,5;1,0;0,0;0,0;3,758;förlängd fasadlinje över gården (bärlinje);1;0
 RB039;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Podium;24,4;7,516;0,5;1,0;0,0;0,0;3,758;förlängd fasadlinje över gården (bärlinje);1;0
@@ -1453,89 +1419,82 @@ RB046;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Podium;24,4;8,568;0,5;1,0;0,
 RP042;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: ände av mellanbalk;1;0
 RB047;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Podium;24,4;8,568;0,5;1,0;0,0;0,0;4,284;mellanbalk: bjälklagsfält utan stöd inom max spann;1;0
 RP043;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: ände av mellanbalk;1;0
-PB594;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,984;2,4;0,05;14,333;14,333;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB595;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,984;2,4;0,05;13,779;13,779;0,689;"standard b=2.40; spann 6.0 m";1;1
-PB596;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,982;2,4;0,05;14,35;14,35;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB597;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,981;2,4;0,05;13,647;13,647;0,682;"standard b=2.40; spann 6.0 m";1;1
-PB598;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;4,549;1,765;0,05;7,531;7,531;0,377;"passbit b=1.77; spann 6.0 m";1;1
-PB599;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,283;2,4;0,05;12,657;12,657;0,633;"standard b=2.40; spann 5.3 m";1;1
-PB600;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,517;2,4;0,05;12,588;12,588;0,629;"standard b=2.40; spann 5.3 m";1;1
-PB601;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;4,791;1,18;0,05;5,001;5,001;0,25;"passbit b=1.18; spann 5.3 m";1;1
-PB602;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;3,481;2,4;0,05;6,531;6,531;0,327;"passbit b=2.40; spann 3.5 m";1;1
-PB603;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;3,483;2,4;0,05;8,352;8,352;0,418;"standard b=2.40; spann 3.5 m";1;1
-PB604;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;3,483;2,4;0,05;8,352;8,352;0,418;"standard b=2.40; spann 3.5 m";1;1
-PB605;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;3,482;1,974;0,05;6,859;6,859;0,343;"passbit b=1.97; spann 3.5 m";1;1
-PB606;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,982;2,4;0,05;14,328;14,328;0,716;"standard b=2.40; spann 6.0 m";1;1
-PB607;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,984;2,4;0,05;13,742;13,742;0,687;"standard b=2.40; spann 6.0 m";1;1
-PB608;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,984;2,4;0,05;14,146;14,146;0,707;"standard b=2.40; spann 6.0 m";1;1
-PB609;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;4,501;1,176;0,05;5,277;5,277;0,264;"passbit b=1.18; spann 6.0 m";1;1
-PB610;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;1,403;2,4;0,05;3,36;3,36;0,168;"standard b=2.40; spann 7.6 m";1;1
-PB611;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;5,282;2,4;0,05;10,402;10,402;0,52;"passbit b=2.40; spann 7.6 m";1;1
-PB612;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;7,583;2,4;0,05;12,913;12,913;0,646;"passbit b=2.40; spann 7.6 m";1;1
-PB613;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;8,294;2,4;0,05;18,408;18,408;0,92;"standard b=2.40; spann 7.6 m";1;1
-PB614;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;8,291;2,4;0,05;15,412;15,412;0,771;"passbit b=2.40; spann 7.6 m";1;1
-PB615;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;5,973;1,464;0,05;4,526;4,526;0,226;"passbit b=1.46; spann 7.6 m";1;1
-PB616;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;3,516;1,464;0,05;2,596;2,596;0,13;"passbit b=1.46; spann 7.6 m";1;1
-PB617;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,982;2,4;0,05;14,058;14,058;0,703;"standard b=2.40; spann 6.0 m";1;1
-PB618;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,982;2,4;0,05;14,351;14,351;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB619;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,982;2,4;0,05;14,352;14,352;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB620;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;5,982;2,203;0,05;12,758;12,758;0,638;"passbit b=2.20; spann 6.0 m";1;1
-PB621;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;5,963;2,4;0,05;11,839;11,839;0,592;"passbit b=2.40; spann 3.6 m";1;1
-PB622;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;3,565;2,4;0,05;7,581;7,581;0,379;"passbit b=2.40; spann 3.6 m";1;1
-PB623;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;3,563;1,493;0,05;4,938;4,938;0,247;"passbit b=1.49; spann 3.6 m";1;1
-PB624;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;3,563;1,493;0,05;5,305;5,305;0,265;"passbit b=1.49; spann 3.6 m";1;1
-PB625;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;5,519;2,4;0,05;7,07;7,07;0,353;"passbit b=2.40; spann 6.0 m";1;1
-PB626;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;5,716;2,4;0,05;12,104;12,104;0,605;"passbit b=2.40; spann 6.0 m";1;1
-PB627;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;0,989;0,904;0,05;0,447;0,447;0,022;"passbit b=0.90; spann 6.0 m";1;1
-PB628;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,998;2,4;0,05;14,235;14,235;0,712;"standard b=2.40; spann 6.0 m";1;1
-PB629;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,982;2,4;0,05;14,351;14,351;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB630;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,98;2,4;0,05;13,88;13,88;0,694;"standard b=2.40; spann 6.0 m";1;1
-PB631;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;4,795;0,917;0,05;4,323;4,323;0,216;"passbit b=0.92; spann 6.0 m";1;1
+PB562;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;6,181;2,4;0,05;14,833;14,833;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB563;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;6,18;2,4;0,05;14,832;14,832;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB564;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;6,179;2,4;0,05;14,83;14,83;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB565;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;6,178;2,4;0,05;14,828;14,828;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB566;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;4,515;1,765;0,05;7,97;7,97;0,399;"passbit b=1.77; spann 6.0 m";1;1
+PB567;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,48;2,4;0,05;13,153;13,153;0,658;"standard b=2.40; spann 5.3 m";1;1
+PB568;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,481;2,4;0,05;13,154;13,154;0,658;"standard b=2.40; spann 5.3 m";1;1
+PB569;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;4,376;1,18;0,05;5,163;5,163;0,258;"passbit b=1.18; spann 5.3 m";1;1
+PB570;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;2,432;2,4;0,05;5,837;5,837;0,292;"standard b=2.40; spann 3.5 m";1;1
+PB571;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;3,68;2,4;0,05;8,832;8,832;0,442;"standard b=2.40; spann 3.5 m";1;1
+PB572;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;3,68;2,4;0,05;8,832;8,832;0,442;"standard b=2.40; spann 3.5 m";1;1
+PB573;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;3,68;1,974;0,05;7,263;7,263;0,363;"passbit b=1.97; spann 3.5 m";1;1
+PB574;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;6,179;2,4;0,05;14,83;14,83;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB575;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;6,179;2,4;0,05;14,83;14,83;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB576;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;6,166;2,4;0,05;14,798;14,798;0,74;"standard b=2.40; spann 6.0 m";1;1
+PB577;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;4,7;1,176;0,05;5,526;5,526;0,276;"passbit b=1.18; spann 6.0 m";1;1
+PB578;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;1,6;2,4;0,05;3,841;3,841;0,192;"standard b=2.40; spann 7.6 m";1;1
+PB579;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;4,231;2,4;0,05;10,154;10,154;0,508;"standard b=2.40; spann 7.6 m";1;1
+PB580;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,481;2,4;0,05;13,153;13,153;0,658;"standard b=2.40; spann 7.6 m";1;1
+PB581;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;7,781;2,4;0,05;18,673;18,673;0,934;"standard b=2.40; spann 7.6 m";1;1
+PB582;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;4,245;2,4;0,05;10,187;10,187;0,509;"standard b=2.40; spann 7.6 m";1;1
+PB583;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;4,245;2,4;0,05;10,187;10,187;0,509;"standard b=2.40; spann 7.6 m";1;1
+PB584;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;3,533;1,464;0,05;5,172;5,172;0,259;"passbit b=1.46; spann 7.6 m";1;1
+PB585;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;2,225;1,464;0,05;3,256;3,256;0,163;"passbit b=1.46; spann 7.6 m";1;1
+PB586;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;6,181;2,4;0,05;14,833;14,833;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB587;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB588;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;6,18;2,4;0,05;14,832;14,832;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB589;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;6,18;2,203;0,05;13,615;13,615;0,681;"passbit b=2.20; spann 6.0 m";1;1
+PB590;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;6,159;2,4;0,05;14,782;14,782;0,739;"standard b=2.40; spann 3.6 m";1;1
+PB591;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;3,761;2,4;0,05;9,026;9,026;0,451;"standard b=2.40; spann 3.6 m";1;1
+PB592;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;3,761;1,493;0,05;5,614;5,614;0,281;"passbit b=1.49; spann 3.6 m";1;1
+PB593;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;3,761;1,493;0,05;5,614;5,614;0,281;"passbit b=1.49; spann 3.6 m";1;1
+PB594;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;3,296;2,4;0,05;7,91;7,91;0,395;"standard b=2.40; spann 6.0 m";1;1
+PB595;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,391;2,4;0,05;12,939;12,939;0,647;"standard b=2.40; spann 6.0 m";1;1
+PB596;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;6,193;2,4;0,05;14,864;14,864;0,743;"standard b=2.40; spann 6.0 m";1;1
+PB597;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB598;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;6,178;2,4;0,05;14,828;14,828;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB599;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;4,923;0,917;0,05;4,515;4,515;0,226;"passbit b=0.92; spann 6.0 m";1;1
 BJ012;Pågjutning;Pågjutning 220;Tak Hus 8;Hus 8;43,76;0,0;0,0;0,22;379,175;379,175;83,418;nettoarea mellan bärande väggar;1;0
-PB632;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,14;2,4;0,05;12,322;12,322;0,616;"standard b=2.40; spann 7.8 m";1;1
-PB633;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;1,401;1,316;0,05;1,842;1,842;0,092;"passbit b=1.32; spann 7.8 m";1;1
-PB634;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,207;2,4;0,05;12,367;12,367;0,618;"standard b=2.40; spann 7.8 m";1;1
-PB635;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;7,91;2,4;0,05;14,05;14,05;0,703;"passbit b=2.40; spann 7.8 m";1;1
-PB636;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,08;2,4;0,05;15,515;15,515;0,776;"standard b=2.40; spann 7.8 m";1;1
-PB637;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,08;2,4;0,05;16,324;16,324;0,816;"standard b=2.40; spann 7.8 m";1;1
-PB638;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;7,782;2,4;0,05;8,71;8,71;0,435;"passbit b=2.40; spann 7.8 m";1;1
-PB639;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,141;2,4;0,05;12,335;12,335;0,617;"standard b=2.40; spann 7.8 m";1;1
-PB640;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;1,426;2,4;0,05;3,361;3,361;0,168;"standard b=2.40; spann 7.8 m";1;1
-PB641;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,142;2,4;0,05;12,335;12,335;0,617;"standard b=2.40; spann 7.8 m";1;1
-PB642;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;7,079;2,4;0,05;15,077;15,077;0,754;"passbit b=2.40; spann 7.8 m";1;1
-PB643;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;7,079;2,4;0,05;2,916;2,916;0,146;"passbit b=2.40; spann 7.8 m";1;1
-PB644;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;5,395;2,4;0,05;9,944;9,944;0,497;"passbit b=2.40; spann 7.8 m";1;1
-PB645;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,395;2,4;0,05;12,947;12,947;0,647;"standard b=2.40; spann 7.8 m";1;1
-PB646;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,782;2,4;0,05;18,672;18,672;0,934;"standard b=2.40; spann 7.8 m";1;1
-PB647;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,782;2,4;0,05;18,672;18,672;0,934;"standard b=2.40; spann 7.8 m";1;1
-PB648;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,782;2,4;0,05;18,204;18,204;0,91;"standard b=2.40; spann 7.8 m";1;1
-PB649;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,781;2,4;0,05;17,93;17,93;0,897;"standard b=2.40; spann 7.8 m";1;1
-PB650;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,782;2,4;0,05;17,013;17,013;0,851;"standard b=2.40; spann 7.8 m";1;1
-PB651;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,782;2,4;0,05;17,937;17,937;0,897;"standard b=2.40; spann 7.8 m";1;1
-PB652;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;7,781;1,442;0,05;11,215;11,215;0,561;"passbit b=1.44; spann 7.8 m";1;1
-PB653;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;7,781;1,442;0,05;11,191;11,191;0,56;"passbit b=1.44; spann 7.8 m";1;1
-PB654;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,982;2,4;0,05;14,338;14,338;0,717;"standard b=2.40; spann 6.0 m";1;1
-PB655;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,981;2,4;0,05;13,888;13,888;0,694;"standard b=2.40; spann 6.0 m";1;1
-PB656;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;5,982;2,4;0,05;12,828;12,828;0,641;"passbit b=2.40; spann 6.0 m";1;1
-PB657;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;3,489;1,75;0,05;5,631;5,631;0,282;"passbit b=1.75; spann 6.0 m";1;1
-PB658;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;5,98;2,4;0,05;4,034;4,034;0,202;"passbit b=2.40; spann 6.0 m";1;1
-PB659;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,981;2,4;0,05;14,351;14,351;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB660;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,981;2,4;0,05;14,35;14,35;0,718;"standard b=2.40; spann 6.0 m";1;1
-PB661;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,982;2,4;0,05;13,667;13,667;0,683;"standard b=2.40; spann 6.0 m";1;1
-PB662;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;2,794;1,035;0,05;2,886;2,886;0,144;"passbit b=1.03; spann 6.0 m";1;1
-PB663;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;1,585;1,037;0,05;1,627;1,627;0,081;"passbit b=1.04; spann 6.0 m";1;1
-PB664;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;5,978;2,4;0,05;5,555;5,555;0,278;"passbit b=2.40; spann 6.0 m";1;1
-PB665;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,981;2,4;0,05;13,969;13,969;0,698;"standard b=2.40; spann 6.0 m";1;1
-PB666;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;5,981;1,23;0,05;7,354;7,354;0,368;"passbit b=1.23; spann 6.0 m";1;1
-PB667;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;5,981;1,23;0,05;7,34;7,34;0,367;"passbit b=1.23; spann 6.0 m";1;1
-PB668;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;3,007;2,4;0,05;6,886;6,886;0,344;"standard b=2.40; spann 3.0 m";1;1
-PB669;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;0,745;0,596;0,05;0,222;0,222;0,011;"passbit b=0.60; spann 3.0 m";1;1
-PB670;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;5,332;1,721;0,05;7,732;7,732;0,387;"passbit b=1.72; spann 3.0 m";1;1
-PB671;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;6,903;2,4;0,05;13,924;13,924;0,696;"passbit b=2.40; spann 5.8 m";1;1
-PB672;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,82;2,4;0,05;13,441;13,441;0,672;"standard b=2.40; spann 5.8 m";1;1
-PB673;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,82;2,4;0,05;13,743;13,743;0,687;"standard b=2.40; spann 5.8 m";1;1
-PB674;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;5,82;0,77;0,05;4,478;4,478;0,224;"passbit b=0.77; spann 5.8 m";1;1
-PB675;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;5,695;2,4;0,05;12,236;12,236;0,612;"passbit b=2.40; spann 5.3 m";1;1
-PB676;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,348;2,4;0,05;12,769;12,769;0,638;"standard b=2.40; spann 5.3 m";1;1
-PB677;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;5,283;1,183;0,05;6,214;6,214;0,311;"passbit b=1.18; spann 5.3 m";1;1
+PB600;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,338;2,4;0,05;12,812;12,812;0,641;"standard b=2.40; spann 7.8 m";1;1
+PB601;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,98;2,4;0,05;19,151;19,151;0,958;"standard b=2.40; spann 7.8 m";1;1
+PB602;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,179;2,4;0,05;17,228;17,228;0,861;"standard b=2.40; spann 7.8 m";1;1
+PB603;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,179;2,4;0,05;17,228;17,228;0,861;"standard b=2.40; spann 7.8 m";1;1
+PB604;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,339;2,4;0,05;12,815;12,815;0,641;"standard b=2.40; spann 7.8 m";1;1
+PB605;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,34;2,4;0,05;12,815;12,815;0,641;"standard b=2.40; spann 7.8 m";1;1
+PB606;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,979;2,4;0,05;19,15;19,15;0,958;"standard b=2.40; spann 7.8 m";1;1
+PB607;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,495;2,4;0,05;13,187;13,187;0,659;"standard b=2.40; spann 7.8 m";1;1
+PB608;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,495;2,4;0,05;13,187;13,187;0,659;"standard b=2.40; spann 7.8 m";1;1
+PB609;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,98;2,4;0,05;19,152;19,152;0,958;"standard b=2.40; spann 7.8 m";1;1
+PB610;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,98;2,4;0,05;19,152;19,152;0,958;"standard b=2.40; spann 7.8 m";1;1
+PB611;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,979;2,4;0,05;19,151;19,151;0,958;"standard b=2.40; spann 7.8 m";1;1
+PB612;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,979;2,4;0,05;19,151;19,151;0,958;"standard b=2.40; spann 7.8 m";1;1
+PB613;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,98;2,4;0,05;19,152;19,152;0,958;"standard b=2.40; spann 7.8 m";1;1
+PB614;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,98;2,4;0,05;19,151;19,151;0,958;"standard b=2.40; spann 7.8 m";1;1
+PB615;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;7,98;1,442;0,05;11,504;11,504;0,575;"passbit b=1.44; spann 7.8 m";1;1
+PB616;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;7,98;1,442;0,05;11,503;11,503;0,575;"passbit b=1.44; spann 7.8 m";1;1
+PB617;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;6,18;2,4;0,05;14,832;14,832;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB618;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;6,179;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB619;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;6,179;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB620;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;3,487;1,75;0,05;6,104;6,104;0,305;"passbit b=1.75; spann 6.0 m";1;1
+PB621;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;1,645;2,4;0,05;3,947;3,947;0,197;"standard b=2.40; spann 6.0 m";1;1
+PB622;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;6,18;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB623;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;6,179;2,4;0,05;14,83;14,83;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB624;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;6,179;2,4;0,05;14,829;14,829;0,741;"standard b=2.40; spann 6.0 m";1;1
+PB625;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;2,993;1,037;0,05;3,104;3,104;0,155;"passbit b=1.04; spann 6.0 m";1;1
+PB626;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;3,099;2,4;0,05;7,436;7,436;0,372;"standard b=2.40; spann 6.0 m";1;1
+PB627;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;6,179;2,4;0,05;14,831;14,831;0,742;"standard b=2.40; spann 6.0 m";1;1
+PB628;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;6,18;1,23;0,05;7,6;7,6;0,38;"passbit b=1.23; spann 6.0 m";1;1
+PB629;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;6,18;1,23;0,05;7,6;7,6;0,38;"passbit b=1.23; spann 6.0 m";1;1
+PB630;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;3,162;2,4;0,05;7,59;7,59;0,379;"standard b=2.40; spann 3.0 m";1;1
+PB631;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;4,505;1,721;0,05;7,755;7,755;0,388;"passbit b=1.72; spann 3.0 m";1;1
+PB632;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;6,058;2,4;0,05;14,54;14,54;0,727;"standard b=2.40; spann 5.8 m";1;1
+PB633;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;6,02;2,4;0,05;14,447;14,447;0,722;"standard b=2.40; spann 5.8 m";1;1
+PB634;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;6,02;2,4;0,05;14,447;14,447;0,722;"standard b=2.40; spann 5.8 m";1;1
+PB635;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;6,02;0,77;0,05;4,632;4,632;0,232;"passbit b=0.77; spann 5.8 m";1;1
+PB636;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,519;2,4;0,05;13,246;13,246;0,662;"standard b=2.40; spann 5.3 m";1;1
+PB637;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,522;2,4;0,05;13,254;13,254;0,663;"standard b=2.40; spann 5.3 m";1;1
+PB638;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;5,461;1,183;0,05;6,461;6,461;0,323;"passbit b=1.18; spann 5.3 m";1;1
 BJ013;Pågjutning;Pågjutning 220;Tak Hus 7;Hus 7;40,73;0,0;0,0;0,22;483,722;483,722;106,419;nettoarea mellan bärande väggar;1;0
