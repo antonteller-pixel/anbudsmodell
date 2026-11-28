@@ -1,9 +1,12 @@
-import pickle,numpy as np,matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
+import sys,pickle,numpy as np,matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 from mpl_toolkits.mplot3d.art3d import Poly3DCollection
 from matplotlib.collections import PolyCollection
 S='/tmp/claude-0/-home-user/75284884-dc86-513c-b804-9efaee98ccbf/scratchpad'
 OUT='/mnt/project-files/bergkristallen2-blind/jamforelse/'
 DY=59.5
+MINE=sys.argv[1] if len(sys.argv)>1 else 'mine'   # pkl-namn i scratch
+SUF=sys.argv[2] if len(sys.argv)>2 else ''        # filsuffix, t.ex. _v3
+VER=sys.argv[3] if len(sys.argv)>3 else 'Blind'
 C={'vagg':'#cbb89a','ytter':'#a8a29a','bjl':'#8fb3d1','balk':'#d62728','pelare':'#2ca02c','balkong':'#9467bd'}
 def cat_f(t,name,pos):
     n=name.upper()
@@ -15,8 +18,12 @@ def cat_f(t,name,pos):
     if n=='KONTREFOR': return 'vagg'
     return None
 def cat_m(t,name,pos):
-    if t=='IfcPlate': return None
-    if t=='IfcSlab': return 'balkong' if 'Balkong' in name or 'Loggia' in name else 'bjl'
+    if t=='IfcOpeningElement': return None
+    if t=='IfcPlate': return 'bjl' if 'Plattbärlag' in name and ' ' in name and name[:2]=='PB' else None
+    if t=='IfcSlab':
+        if 'Balkong' in name or 'Loggia' in name: return 'balkong'
+        if 'Pågjutning' in name and any(n[:2]=='PB' for n in PBNAMES): return None
+        return 'bjl'
     if t=='IfcBeam': return 'balk'
     if t=='IfcColumn': return 'pelare'
     if t=='IfcWall': return 'ytter' if 'sandwich' in name.lower() or 'Källar' in name else 'vagg'
@@ -27,10 +34,11 @@ def load(n,catf,dy):
         if c: 
             v=v.copy(); v[:,1]+=dy; out.append((c,v,fa))
     return out
-F=load('facit',cat_f,0); M=load('mine',cat_m,DY)
+PBNAMES=[n for t,n,*_ in pickle.load(open(f'{S}/{MINE}.pkl','rb')) if t=='IfcPlate']
+F=load('facit',cat_f,0); M=load(MINE,cat_m,DY)
 # --- 3D
 fig=plt.figure(figsize=(20,9))
-for k,(data,title) in enumerate([(M,'Blind anbudsmodell (endast A-ritningar)'),(F,'Konstruktörens Tekla-modell (facit)')]):
+for k,(data,title) in enumerate([(M,f'{VER} anbudsmodell (endast A-ritningar)'),(F,'Konstruktörens Tekla-modell (facit)')]):
     ax=fig.add_subplot(1,2,k+1,projection='3d')
     for c,v,fa in data:
         al={'bjl':0.25,'ytter':0.85,'vagg':0.95}.get(c,1.0)
@@ -39,7 +47,7 @@ for k,(data,title) in enumerate([(M,'Blind anbudsmodell (endast A-ritningar)'),(
     ax.set_title(title,fontsize=16)
 from matplotlib.patches import Patch
 fig.legend(handles=[Patch(color=C[k],label=l) for k,l in [('ytter','Yttervägg (hel/halvsandwich)'),('vagg','Gråvägg'),('bjl','Bjälklag'),('balk','Balk'),('pelare','Pelare'),('balkong','Balkong')]],loc='lower center',ncol=6,fontsize=13)
-plt.savefig(OUT+'3d_blind_vs_facit.png',dpi=80,bbox_inches='tight')
+plt.savefig(OUT+f'3d_blind{SUF}_vs_facit.png',dpi=80,bbox_inches='tight')
 # --- plan 10 bärning
 def plan(ax,data,title):
     groups={'w10':[], 'w11':[], 'balk':[], 'pelare':[]}
@@ -56,10 +64,10 @@ def plan(ax,data,title):
     nb=len(groups['balk']); 
     ax.set_xlim(7,68); ax.set_ylim(4,50); ax.set_aspect('equal'); ax.axis('off'); ax.set_title(title,fontsize=15)
 fig,ax=plt.subplots(1,2,figsize=(22,9))
-plan(ax[0],M,'Blind: plan 10 med balkar/pelare under väggarna på plan 11')
+plan(ax[0],M,f'{VER}: plan 10 med balkar/pelare under väggarna på plan 11')
 plan(ax[1],F,'Facit: plan 10 (RB/FB/D-balkar, RP/stålpelare)')
 fig.legend(handles=[Patch(color='#9ecae1',label='Väggar plan 11 (ska bäras)'),Patch(color='#555555',label='Väggar plan 10'),Patch(color='#d62728',label='Balkar'),Patch(color='#2ca02c',label='Pelare')],loc='lower center',ncol=4,fontsize=13)
-plt.savefig(OUT+'plan10_barning_blind_vs_facit.png',dpi=80,bbox_inches='tight')
+plt.savefig(OUT+f'plan10_barning_blind{SUF}_vs_facit.png',dpi=80,bbox_inches='tight')
 # --- typplan 13
 def typ(ax,data,title):
     for c,v,fa in data:
@@ -68,3 +76,7 @@ def typ(ax,data,title):
             col={'bjl':'#dbe9f6'}.get(c,C[c])
             ax.add_collection(PolyCollection([v[f][:, :2] for f in fa],facecolor=col,edgecolor=('#4a78a8' if c=='bjl' else col),linewidth=0.3 if c=='bjl' else 0.2,zorder=1 if c=='bjl' else 2))
     ax.set_xlim(7,68); ax.set_ylim(4,50); ax.set_aspect('equal'); ax.axis('off'); ax.set_title(title,fontsize=15)
+fig,ax=plt.subplots(1,2,figsize=(22,9))
+typ(ax[0],M,f'{VER}: plan 13 (väggar, plattbärlag, balkonger)')
+typ(ax[1],F,'Facit: plan 13')
+plt.savefig(OUT+f'plan13_blind{SUF}_vs_facit.png',dpi=80,bbox_inches='tight')

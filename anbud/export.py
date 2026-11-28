@@ -63,6 +63,9 @@ def write_report(model, df, sm, st, outdir):
     L.append(sm.to_markdown(index=False))
     L.append('\n## Antal element per plan\n')
     L.append(st.to_markdown())
+    if getattr(model, 'notes', None):
+        L.append('\n## Härlett ur ritningarna\n')
+        L += [f'- {n}' for n in model.notes]
     L.append('\n## Antaganden\n')
     for k, v in A.items():
         L.append(f'- `{k}`: {v}')
@@ -175,12 +178,39 @@ def write_ifc(model, path):
             continue
         if e.kategori in ('Yttervägg', 'Innervägg'):
             el = box('IfcWall', e, g, e.bredd, e.hojd, e.z, 'SOLIDWALL' if e.kategori == 'Innervägg' else 'ELEMENTEDWALL')
+            (x1, y1), (x2, y2) = g.coords[0], g.coords[-1]
+            ang = math.atan2(y2 - y1, x2 - x1)
+            for off, w, sill, oh in getattr(e, 'openings', []):
+                op = run('root.create_entity', f, ifc_class='IfcOpeningElement', name='Öppning')
+                rep = run('geometry.add_wall_representation', f, context=body, length=w, height=oh, thickness=e.bredd + 0.2)
+                run('geometry.assign_representation', f, product=op, representation=rep)
+                ox, oy = x1 + math.cos(ang) * off, y1 + math.sin(ang) * off
+                nx, ny = math.sin(ang) * (e.bredd + 0.2) / 2, -math.cos(ang) * (e.bredd + 0.2) / 2
+                place(op, ox + nx, oy + ny, e.z + sill, ang)
+                run('feature.add_feature', f, feature=op, element=el)
+            for xs in getattr(e, 'extra_segs', []):
+                el2 = box('IfcWall', e, xs, e.bredd, e.hojd, e.z, 'ELEMENTEDWALL')
+                el2.Name = f'{e.id} {e.typ} (hörnstycke)'
+                run('spatial.assign_container', f, relating_structure=st, products=[el2])
         elif e.kategori == 'Balk':
             el = box('IfcBeam', e, g, e.bredd, e.hojd, e.z, 'BEAM')
-        elif e.kategori == 'Pelare':
-            d = e.bredd
+        elif e.kategori.startswith('Pelare'):
+            d = max(e.bredd, 0.15)
             line = LineString([(g.x - d / 2, g.y), (g.x + d / 2, g.y)])
             el = box('IfcColumn', e, line, d, e.hojd, e.z, 'COLUMN')
+        elif e.kategori in ('Plattbärlag', 'HDF'):
+            el = slab('IfcSlab' if e.kategori == 'HDF' else 'IfcPlate', e, g.simplify(0.02), e.hojd, e.z,
+                      'FLOOR' if e.kategori == 'HDF' else 'USERDEFINED')
+            if e.kategori == 'Plattbärlag':
+                el.ObjectType = 'Plattbärlag'
+        elif e.kategori == 'Pågjutning':
+            polys = [g] if g.geom_type == 'Polygon' else list(g.geoms)
+            for pg in polys:
+                el = slab('IfcSlab', e, pg.simplify(0.02), e.hojd, e.z, 'FLOOR')
+                pset(el, e)
+                run('spatial.assign_container', f, relating_structure=st, products=[el])
+            el = None
+            continue
         elif e.kategori == 'Bjälklag':
             polys = [g] if g.geom_type == 'Polygon' else list(g.geoms)
             for i, pg in enumerate(polys):
@@ -190,6 +220,7 @@ def write_ifc(model, path):
             el = None
             continue
         elif e.kategori == 'Balkong':
+            g = g.minimum_rotated_rectangle if g.geom_type == 'Polygon' else g
             el = slab('IfcSlab', e, g.simplify(0.02), e.hojd, e.z, 'USERDEFINED')
             el.ObjectType = 'Balkongplatta'
         if el is not None:

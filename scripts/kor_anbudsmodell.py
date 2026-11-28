@@ -10,14 +10,22 @@ import sys, os, warnings
 warnings.filterwarnings('ignore')
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 from anbud.model import Model
+from anbud.model_v3 import ModelV3
+import json
 from anbud import export
 
 cfg = sys.argv[1] if len(sys.argv) > 1 else 'projekt/bergkristallen2/config.json'
 out = os.path.join(os.path.dirname(cfg), 'ut' + ('_' + os.path.basename(cfg)[7:-5] if os.path.basename(cfg).startswith('config_') else ''))
-m = Model(cfg).run()
+m = (ModelV3 if json.load(open(cfg)).get('modell') == 'v3' else Model)(cfg).run()
 df, sm, st, ar = export.write_tables(m, out)
 export.write_report(m, df, sm, st, out)
 export.write_plots(m, out)
 export.write_ifc(m, os.path.join(out, 'anbudsmodell.ifc'))
+cj = json.load(open(cfg))
+if cj.get('sektioner'):
+    from anbud import ritningar
+    from shapely.geometry import LineString
+    ritningar.write_pdf(m, os.path.join(out, 'stomritningar.pdf'),
+                        [(n, LineString([(a, b), (c, d)])) for n, a, b, c, d in cj['sektioner']])
 print(sm.to_string(index=False))
 print('->', out)
