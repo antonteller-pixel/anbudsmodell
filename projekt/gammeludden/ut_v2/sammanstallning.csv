@@ -1,0 +1,12 @@
+kategori;typ;antal;langd_m;area_brutto_m2;area_netto_m2;betong_m3
+Balk;Balk 500x500 där vägg tagits bort (stort fält);31;132,7;0,0;0,0;33,2
+Balk;Överföringsbalk 500x500 (betong/stål);23;102,9;0,0;0,0;25,7
+Innervägg;Bärande innervägg betong 200 (ej lgh-skiljande, behålls för spannet);39;110,6;315,3;315,3;63,1
+Innervägg;Bärande innervägg betong 200 (kärna: trapphus/hiss/schakt);30;60,2;171,5;171,5;34,3
+Innervägg;Bärande innervägg betong 200 (lägenhetsskiljande);187;682,2;1944,3;1944,3;388,9
+Innervägg utgår;Utgår: icke lgh-skiljande betongvägg (blir lätt vägg);50;77,9;221,9;221,9;0,0
+Pelare;Pelare 300x300;29;8,7;0,0;0,0;6,0
+RDF massiv;Massiv RDF 250;460;1868,4;3698,9;3698,9;924,7
+RDF massiv;Massiv RDF 300;26;208,8;345,1;345,1;103,5
+RDF massiv;Massiv RDF 320 (spann > 8,6 m, kontrollera);9;89,2;167,1;167,1;53,5
+Yttervägg;SW sandwich, bärande innerskiva 150;218;975,1;3022,8;2336,1;350,4

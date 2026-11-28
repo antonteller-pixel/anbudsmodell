@@ -1,11 +1,10 @@
 """Gammeludden: läs översiktsplaner (A-40-1-0090..0130, 1:200) -> geometri per plan."""
-import os
-import sys, math, pickle, warnings; warnings.filterwarnings('ignore')
-sys.path.insert(0, os.environ.get('ANBUD_ROOT', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')))
+import os, sys, math, pickle, warnings; warnings.filterwarnings('ignore')
+sys.path.insert(0,os.environ.get('ANBUD_ROOT', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')))
 from anbud.pdfplan import Sheet, paired_walls, merge_centerlines, closed_faces, rect_dims
 from shapely.geometry import Polygon, LineString, Point, box
 from shapely.ops import unary_union
-A=os.environ.get('GAMMELUDDEN_A', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'underlag', 'exempel', 'gammeludden', 'ritningar', 'arkitekt', 'systemhandling'))+'/'
+A="/tmp/claude-0/-home-user/5fb1308b-4f92-5326-b547-95bf58f27322/scratchpad/ex/FFU/SH Byggnet/Ritning/Arkitektur/SYSTEMHANDLING/"
 SHEETS={'09':'A-40-1-0090','10':'A-40-1-0100','11':'A-40-1-0110','12':'A-40-1-0120','13':'A-40-1-0130'}
 
 def polys(g):
@@ -38,6 +37,7 @@ def read(plan):
     d['trapp']=unary_union([x.buffer(0.3) for x in s.segments(r'A-01SH',('s',))])
     d['schakt']=[f for f in closed_faces(s.segments(r'A-27HF',('s','fs','f'))) if f.area>0.15]
     d['texts']=[t for t in s.texts()]
+    d['lgh']=[g for g in s.fills(r'A-A-BOA',color=None) if g.area>8]
     return d
 
 if __name__=='__main__':

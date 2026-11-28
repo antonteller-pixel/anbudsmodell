@@ -1,5 +1,5 @@
 """Export av Gammeludden-förslaget: mängdlista, elementlista, bilder, stomritningar (PDF), IFC, rapport."""
-import sys, os, math, warnings, collections
+import os, sys, os, math, warnings, collections
 warnings.filterwarnings('ignore')
 sys.path.insert(0, '.')
 import pandas as pd
@@ -10,10 +10,12 @@ from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
 from forslag import Forslag, A, D, walls_in, outline, as_polys
+import forslag_v2
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else 'ut'
+V2 = len(sys.argv) > 2 and sys.argv[2] == 'v2'
 os.makedirs(os.path.join(OUT, 'bilder'), exist_ok=True)
-m = Forslag().run()
+m = (forslag_v2.ForslagV2() if V2 else Forslag()).run()
 df = pd.DataFrame([e.row() for e in m.elements])
 df['antal'] = 1
 
@@ -36,6 +38,8 @@ with pd.ExcelWriter(os.path.join(OUT, 'mangdlista.xlsx')) as xw:
     ar.to_excel(xw, sheet_name='Nettoarea per hus-plan')
     ln.to_excel(xw, sheet_name='Längd per hus-plan')
     an.to_excel(xw, sheet_name='Dagens bärning (K-SH)', index=False)
+    if V2:
+        pd.DataFrame(m.vaggstat).to_excel(xw, sheet_name='Bärande väggar kvar', index=False)
     df.drop(columns=['antal']).to_excel(xw, sheet_name='Elementlista', index=False)
     ant.to_excel(xw, sheet_name='Antaganden', index=False)
 
@@ -86,8 +90,9 @@ def plan_ax(ax, p, mode, labels=True):
             elif e.kategori == 'Yttervägg':
                 line(ax, g, color='#1e8449', lw=3.0, zorder=3, solid_capstyle='butt')
             elif e.kategori == 'Innervägg':
-                line(ax, g, color='#c0392b', lw=2.4, zorder=3)
-            elif e.kategori == 'Innervägg ej bärande':
+                col = '#7d3c98' if 'kärna' in e.typ else ('#d68910' if 'ej lgh' in e.typ else '#c0392b')
+                line(ax, g, color=col, lw=2.4, zorder=3)
+            elif e.kategori in ('Innervägg ej bärande', 'Innervägg utgår'):
                 line(ax, g, color='0.5', lw=1.0, ls=(0, (2, 1.5)), zorder=2)
             elif e.kategori == 'Balk':
                 line(ax, g, color='#2e86c1', lw=2.6, zorder=4)
@@ -98,9 +103,11 @@ def plan_ax(ax, p, mode, labels=True):
 
 
 LEG_F = [Line2D([], [], color='#1e8449', lw=3, label='SW-fasad (bärande innerskiva)'),
-         Line2D([], [], color='#c0392b', lw=2.4, label='Bärande innervägg betong (korridor/kärna)'),
-         Line2D([], [], color='0.5', lw=1, ls=(0, (2, 1.5)), label='Ej bärande (fd bärande lgh-skiljande)'),
-         Line2D([], [], color='#2e86c1', lw=2.6, label='Balk (korridorlinje / överföring)'),
+         Line2D([], [], color='#c0392b', lw=2.4, label='Bärande lgh-skiljande vägg' if V2 else 'Bärande innervägg betong (korridor/kärna)'),
+         Line2D([], [], color='#7d3c98', lw=2.4, label='Bärande kärnvägg (trapphus/hiss/schakt)'),
+         Line2D([], [], color='#d68910', lw=2.4, label='Ej lgh-skiljande, behålls för spannet'),
+         Line2D([], [], color='0.5', lw=1, ls=(0, (2, 1.5)), label='Utgår som betongvägg (lätt vägg)' if V2 else 'Ej bärande (fd bärande lgh-skiljande)'),
+         Line2D([], [], color='#2e86c1', lw=2.6, label='Balk (överföring / stort fält)'),
          Line2D([], [], color='#1b4f72', marker='s', ls='', label='Pelare'),
          Patch(color='#f6e7a8', label='Massiv RDF 250'), Patch(color='#f3c26b', label='Massiv RDF 300'),
          Patch(color='#e67e22', label='RDF > 8,6 m – kontrollera')]
@@ -111,7 +118,7 @@ LEG_I = [Line2D([], [], color='0.35', lw=1.2, ls=(0, (4, 2)), label='Fasad: lät
 
 
 def titel(fig, t, nr):
-    fig.text(0.01, 0.985, 'Gammeludden – förslag massiva RDF + SW (anbudsmodell)', fontsize=10, va='top', color='0.3')
+    fig.text(0.01, 0.985, 'Gammeludden – förslag massiva RDF + SW (anbudsmodell' + (' v2' if V2 else '') + ')', fontsize=10, va='top', color='0.3')
     fig.text(0.01, 0.955, t, fontsize=15, va='top', weight='bold')
     fig.text(0.99, 0.985, f'Blad {nr}   |   underlag: A-/K-systemhandling 2026   |   ej konstruktionshandling',
              fontsize=8, va='top', ha='right', color='0.4')
@@ -142,6 +149,11 @@ with PdfPages(os.path.join(OUT, 'stomritningar_forslag.pdf')) as pdf:
             if pp_ == p and f.area > 6:
                 c = f.representative_point()
                 ax.text(c.x, c.y, f'{span:.1f}', fontsize=6, color='0.25', ha='center', zorder=8)
+        if V2:
+            for e in m.elements:
+                if e.plan == p and e.kategori == 'RDF massiv' and e.area > 3:
+                    c = e.geom.representative_point()
+                    ax.text(c.x, c.y - 0.5, e.id, fontsize=3.5, color='0.45', ha='center', zorder=8)
         titel(fig, f'Stomplan plan {p} med bjälklag ovan (massiva RDF)', nr)
         fig.legend(handles=LEG_F, loc='upper right', bbox_to_anchor=(0.995, 0.9), fontsize=8, frameon=False)
         sub = df[df.plan == p]
@@ -149,7 +161,7 @@ with PdfPages(os.path.join(OUT, 'stomritningar_forslag.pdf')) as pdf:
         for (k, t), g in sub.groupby(['kategori', 'typ']):
             if k in ('RDF massiv', 'Yttervägg'):
                 txt.append(f'{t}: {len(g)} st, {g.area_netto.sum():.0f} m²')
-            elif k in ('Balk', 'Innervägg', 'Innervägg ej bärande'):
+            elif k in ('Balk', 'Innervägg', 'Innervägg ej bärande', 'Innervägg utgår'):
                 txt.append(f'{t}: {g.langd.sum():.0f} m')
             else:
                 txt.append(f'{t}: {len(g)} st')
@@ -216,6 +228,8 @@ def write_ifc(path):
     for e in m.elements:
         g = e.geom
         el = None
+        if e.kategori == 'Innervägg utgår':
+            continue
         if e.kategori.startswith('Innervägg') or e.kategori == 'Yttervägg':
             if g.length < 0.05:
                 continue
@@ -241,7 +255,7 @@ def write_ifc(path):
 
 
 from shapely.geometry import LineString as LineString_
-write_ifc(os.path.join(OUT, 'anbudsmodell_rdf_sw.ifc'))
+write_ifc(os.path.join(OUT, 'anbudsmodell_rdf_sw' + ('_v2' if V2 else '') + '.ifc'))
 
 # 3D-bild
 from mpl_toolkits.mplot3d.art3d import Poly3DCollection
@@ -268,3 +282,6 @@ an.to_csv(os.path.join(OUT, 'dagens_barning.csv'), index=False, sep=';', decimal
 print(sm.to_string())
 print(an.to_string())
 print('notes', m.notes)
+if V2:
+    print(pd.DataFrame(m.vaggstat).to_string())
+    pd.DataFrame(m.vaggstat).to_csv(os.path.join(OUT, 'barande_vaggar_kvar.csv'), index=False, sep=';', decimal=',')

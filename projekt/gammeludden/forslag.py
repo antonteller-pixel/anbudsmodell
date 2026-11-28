@@ -2,7 +2,7 @@
 
 Indata: geo.pkl från extract.py (A-översiktsplaner 1:200, lager A-01SC/A-27B/A-27D/A-71/A-01SH).
 """
-import sys, os, math, pickle, collections, warnings
+import os, sys, math, pickle, collections, warnings
 warnings.filterwarnings('ignore')
 sys.path.insert(0, os.environ.get('ANBUD_ROOT', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')))
 from shapely.geometry import LineString, Polygon, Point, MultiLineString
