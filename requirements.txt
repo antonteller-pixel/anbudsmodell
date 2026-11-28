@@ -1,0 +1,7 @@
+pymupdf
+shapely
+ifcopenshell
+pandas
+openpyxl
+tabulate
+pillow
