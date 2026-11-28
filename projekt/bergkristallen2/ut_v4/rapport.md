@@ -122,3 +122,32 @@ v4: som v3 men ny bjälklagsindelning (fält mellan bärlinjer, kortast spann, r
 - Trapphus-/schaktöppningar är inte avdragna från bjälklagsarean.
 - Plattbärlagens antal kommer från en automatisk utläggning i fält mellan bärlinjer; spännriktning väljs per fält.
 - Överföringsbalkar/pelare i plan 10 är ett behov ur geometrin, inte en dimensionering.
+
+## Armering (snåla anbudsnyckeltal)
+
+Totalt **156.9 ton** armering på 4009 m³ betong (snitt 39 kg/m³). Minimiarmering där elementen är lågt belastade; tillägg bara vid öppningskanter, väggbalkar, överföringsbalkar och podiebjälklag. Spännarmering i HDF ingår i produkten.
+
+| kategori    | typ                                           |   antal |   betong_m3 |   armering_kg |   kg_per_m3 |   kg_per_m2 | regel                                                                  |
+|:------------|:----------------------------------------------|--------:|------------:|--------------:|------------:|------------:|:-----------------------------------------------------------------------|
+| Balk        | FB L-balk 400/700                             |       4 |         5.3 |           792 |         150 |       nan   | L-balk, konsol                                                         |
+| Balk        | RB 400x800                                    |      15 |        10.9 |          1304 |         120 |       nan   |                                                                        |
+| Balk        | RB 500x1000                                   |      32 |       114.9 |         16084 |         140 |       nan   | överföringsbalk                                                        |
+| Balkong     | Balkongplatta 180 (loggia)                    |      20 |        14.7 |          1247 |          85 |        15.3 | utkragande platta, exkl. infästningsdetalj                             |
+| Balkong     | Balkongplatta 180 (utkragande)                |      48 |        39.2 |          3331 |          85 |        15.3 | utkragande platta, exkl. infästningsdetalj                             |
+| HDF         | HDF 320 b=1200                                |      85 |       167.8 |           787 |           5 |         1.5 | spännarmering ingår i produkt; fogarmering/kantjärn på plats           |
+| HDF         | HDF 320 passbit                               |       7 |         6.5 |            30 |           5 |         1.5 | spännarmering ingår i produkt; fogarmering/kantjärn på plats           |
+| Innervägg   | Gråvägg 150                                   |      18 |        25   |           664 |          27 |         4   | lätt belastad: kantarmering + centriskt nät, lyftöglor                 |
+| Innervägg   | Gråvägg 200                                   |     270 |       761   |         18856 |          25 |         5   | bostadsvägg 200, låg normalkraft: kantarmering + nät K/K 200 ena sidan |
+| Innervägg   | Gråvägg 250+ (kontrollera)                    |      11 |         9.6 |           174 |          18 |         6   | bostadsvägg 200, låg normalkraft: kantarmering + nät K/K 200 ena sidan |
+| Pelare      | RP 400x400                                    |      34 |        21.5 |          2793 |         130 |       nan   | 4–8 längsjärn + byglar                                                 |
+| Pelare      | RP 450x450                                    |       8 |         6.4 |           832 |         130 |       nan   | 4–8 längsjärn + byglar                                                 |
+| Pelare      | RP 500x500                                    |       1 |         1   |           128 |         130 |       nan   | 4–8 längsjärn + byglar                                                 |
+| Plattbärlag | Plattbärlag 50 b=2400                         |     478 |       290.2 |         34827 |         120 |         6   | underkantsarmering + gitterbalkar i fabrik (spann ~6 m)                |
+| Plattbärlag | Plattbärlag 50 passbit                        |     139 |        45.2 |          5426 |         120 |         6   | underkantsarmering + gitterbalkar i fabrik (spann ~6 m)                |
+| Pågjutning  | Pågjutning 220                                |      11 |      1107   |         20128 |          18 |         4   | stödarmering över väggar + fördelning; bostad 270                      |
+| Pågjutning  | Pågjutning 350                                |       2 |       542.4 |         13947 |          26 |         9   | podiebjälklag 400: stöd över balkar/överföring, gårdslast              |
+| RD          | RD massiv 270                                 |      27 |        65.2 |          4563 |          70 |        18.9 | massiv platta trapphus, korta spann                                    |
+| RD          | RD massiv 400                                 |       8 |        25.5 |          1786 |          70 |        28   | massiv platta trapphus, korta spann                                    |
+| Yttervägg   | Halvsandwich                                  |     184 |       410.2 |         18298 |          45 |         6.7 | bärande innerskiva + kantbalk över fönster                             |
+| Yttervägg   | Helsandwich                                   |      32 |       306.3 |          9361 |          31 |        12.2 | inner + ytterskiva, väggbalk över öppningar på entréplan               |
+| Yttervägg   | Källarvägg betong (platsgjuten/massivelement) |       9 |        33.4 |          1504 |          45 |        11.2 | jordtryck, platsgjuten                                                 |
