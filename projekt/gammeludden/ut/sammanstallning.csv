@@ -1,0 +1,11 @@
+kategori;typ;antal;langd_m;area_brutto_m2;area_netto_m2;betong_m3
+Balk;Korridorbalk 500x500 där vägg saknas;36;187,3;0,0;0,0;46,8
+Balk;Överföringsbalk 500x500 (betong/stål);8;57,2;0,0;0,0;14,3
+Innervägg;Bärande innervägg betong 200 (korridor/längs);116;370,6;1056,3;1056,3;211,3
+Innervägg;Bärande innervägg betong 200 (kärna);30;60,2;171,5;171,5;34,3
+Innervägg ej bärande;Ej bärande lgh-skiljande vägg (fd bärande betong);160;500,1;1425,2;1425,2;0,0
+Pelare;Pelare 300x300;7;2,1;0,0;0,0;1,4
+RDF massiv;Massiv RDF 250;393;1547,9;3350,5;3350,5;837,6
+RDF massiv;Massiv RDF 300;42;328,3;729,5;729,5;218,8
+RDF massiv;Massiv RDF 320 (spann > 8,6 m, kontrollera);12;110,8;230,0;230,0;73,6
+Yttervägg;SW sandwich, bärande innerskiva 150;218;975,1;3022,8;2336,1;350,4
