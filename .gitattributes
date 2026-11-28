@@ -1,0 +1,9 @@
+# Stora ritnings- och modellfiler lagras med Git LFS när de laddas upp via Git/GitHub Desktop.
+# (Uppladdning via github.com-webben fungerar som vanligt för filer under 25 MB.)
+*.dwg filter=lfs diff=lfs merge=lfs -text
+*.dxf filter=lfs diff=lfs merge=lfs -text
+*.ifc filter=lfs diff=lfs merge=lfs -text
+*.ifczip filter=lfs diff=lfs merge=lfs -text
+*.db1 filter=lfs diff=lfs merge=lfs -text
+*.rvt filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
