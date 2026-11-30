@@ -17,7 +17,7 @@ from anbud import export
 
 cfg = sys.argv[1] if len(sys.argv) > 1 else 'projekt/bergkristallen2/config.json'
 out = os.path.join(os.path.dirname(cfg), 'ut' + ('_' + os.path.basename(cfg)[7:-5] if os.path.basename(cfg).startswith('config_') else ''))
-m = {'v3': ModelV3, 'v4': ModelV4}.get(json.load(open(cfg)).get('modell'), Model)(cfg).run()
+m = {'v3': ModelV3, 'v4': ModelV4, 'v5': ModelV4}.get(json.load(open(cfg)).get('modell'), Model)(cfg).run()
 df, sm, st, ar = export.write_tables(m, out)
 export.write_report(m, df, sm, st, out)
 from anbud import armering

@@ -56,8 +56,15 @@ def stomplan(model, plan, pdf, nr, extra_title='', show_ids=True):
             r = _wall_rect(e)
             key = 'Gråvägg' if e.kategori == 'Innervägg' else next((k for k in ('Halvsandwich', 'Helsandwich', 'Källar') if k in e.typ), 'Halvsandwich')
             _poly(ax, r, fc=COL[key], ec='black', lw=0.4)
-            for xs in getattr(e, 'extra_segs', []):
+            xops = list(getattr(e, 'extra_openings', None) or []); xops += [[]] * (len(getattr(e, 'extra_segs', [])) - len(xops))
+            for xs, xo in zip(getattr(e, 'extra_segs', []), xops):
                 _poly(ax, xs.buffer(e.bredd / 2, cap_style=2), fc=COL[key], ec='black', lw=0.4)
+                (a1, b1), (a2, b2) = xs.coords[0], xs.coords[-1]
+                ag = math.atan2(b2 - b1, a2 - a1)
+                for off, w, sill, oh in xo:
+                    o = LineString([(a1 + math.cos(ag) * off, b1 + math.sin(ag) * off),
+                                    (a1 + math.cos(ag) * (off + w), b1 + math.sin(ag) * (off + w))]).buffer(e.bredd / 2 + 0.02, cap_style=2)
+                    _poly(ax, o, fc='white', ec='#1f77b4' if sill > 0 else '#ff7f0e', lw=0.4)
             (x1, y1), (x2, y2) = e.geom.coords[0], e.geom.coords[-1]
             ang = math.atan2(y2 - y1, x2 - x1)
             for off, w, sill, oh in getattr(e, 'openings', []):

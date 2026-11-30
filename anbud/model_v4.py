@@ -164,6 +164,38 @@ def best_rect(f, y, w, step=0.1, min_w=0.6, min_l=0.8):
 UPPLAG = 0.1
 
 
+def lay_hdf_rows(field, ang, W=1.2, Lmax=None, min_rest=0.3):
+    """HDF som i facit: hela 1,2 m-plattor sida vid sida över radens bredd, längd = radens
+    djup mellan upplagen; ändarna följer upplaget (snedkapade mot diagonala upplag).
+    Högst en längsgående passbit per rad (resten av bredden)."""
+    c = field.centroid
+    f = _rot(field, ang, c)
+    x0, y0, x1, y1 = f.bounds
+    H = y1 - y0
+    n = int(H // W)
+    rest = H - n * W
+    widths = [W] * n + ([rest] if rest >= min_rest else [])
+    # centrera så att passbiten hamnar i radens ena kant och inte smala remsor uppstår
+    y = y0 + (rest if rest < min_rest else 0) / 2
+    out = []
+    for w in widths:
+        piece = f.intersection(box(x0 - 1, y, x1 + 1, y + w))
+        for p in as_polys(piece):
+            if p.area < 0.3:
+                continue
+            bx0, by0, bx1, by1 = p.bounds
+            L = bx1 - bx0
+            k = math.ceil(L / Lmax) if Lmax and L > Lmax else 1
+            for j in range(k):
+                q = p.intersection(box(bx0 + L * j / k, by0 - 1, bx0 + L * (j + 1) / k, by1 + 1))
+                for qq in as_polys(q):
+                    if qq.area >= 0.3:
+                        qb = qq.bounds
+                        out.append((_unrot(qq, ang, c), min(w, qb[3] - qb[1]), qb[2] - qb[0]))
+        y += w
+    return out
+
+
 def median_rect(f, y, w, step=0.1, min_l=0.8):
     """Rak platta i bandet: plattans ändar = median av kordornas ändar över bandets bredd.
     Små ojämnheter i väggliven (ritning/tolkning) jämnas ut; plattan ligger upp på stödet."""
@@ -237,7 +269,18 @@ class ModelV4(ModelV3):
         # gården på plan 11 sträcker sig mellan husen ner till podiets fasad: stäng konturen
         # (fyller inåtgående hörn < 2r) och ta bort smala utstick (trappor/ramper utanför fasad)
         r, r2 = self.A.get('podium_stangning', 8.0), self.A.get('podium_oppning', 3.0)
-        P = unary_union([o, houses]).buffer(r, join_style=1).buffer(-r, join_style=1).simplify(0.05)
+        if self.A.get('hdf_rader'):
+            # v5: ta bort smala utstick ur entréplanets kontur (trappor/ramper) innan stängning,
+            # stäng med raka hörn (mitre, begränsad spets) så att gårdskanten blir rak
+            o = o.buffer(-2.5, join_style=2).buffer(2.5, join_style=2)
+            o = max(as_polys(o), key=lambda g: g.area)
+            # pelare i fasadliv (öppen arkad/cykeltak) definierar också bjälklagskanten
+            cols = [c.buffer(0.2, join_style=2) for c in pd.columns]
+            U = unary_union([o, houses] + cols)
+            P = U.buffer(r, join_style=2, mitre_limit=1.2).buffer(-r, join_style=2, mitre_limit=1.2)
+            P = P.intersection(U.convex_hull).simplify(0.05)
+        else:
+            P = unary_union([o, houses]).buffer(r, join_style=1).buffer(-r, join_style=1).simplify(0.05)
         o = max(as_polys(P), key=lambda g: g.area)
         o, _ = pp.split_protrusions(Polygon(o.exterior), depth=r2)
         o = Polygon(o.exterior)
@@ -474,6 +517,20 @@ class ModelV4(ModelV3):
         ang, span = best_direction(f, self._grid)
         if kind is None:
             kind = kind_fn(f, span) if kind_fn else 'PB'
+        if kind == 'HDF' and A.get('hdf_rader'):
+            # HDF spänner vinkelrätt mot fältets längsta upplagslinje (som i facit: södra gården
+            # N-S från podiets fasad, norra gården vinkelrätt mot Hus 8:s fasad)
+            cc = list(f.exterior.simplify(0.2).coords)
+            ed = list(zip(cc, cc[1:]))
+            ring = self.pod_outline.exterior.buffer(1.0) if getattr(self, 'pod_outline', None) is not None else None
+            fas = [ad for ad in ed if ring is not None and LineString(ad).intersection(ring).length > 0.8 * math.dist(*ad)]
+            # helst podiets fasadlinje som radens bas (bärs av helsandwich som väggbalk)
+            a_, d_ = max(fas if fas and max(math.dist(*x) for x in fas) > 6.0 else ed, key=lambda ad: math.dist(*ad))
+            t = math.atan2(d_[1] - a_[1], d_[0] - a_[0]) % math.pi
+            if self._grid:
+                t = min(self._grid, key=lambda g: min(abs(t - g), math.pi - abs(t - g)))
+            ang = (t + math.pi / 2) % math.pi
+            span = chord_span(f, ang)
         smax = A.get('hdf_max_spann', 8.9) if kind == 'HDF' else A.get('plattbarlag_max_spann', 8.0)
         if span > smax and depth < 2 and beams is not None:
             # mellanbalk(ar) vinkelrätt mot spannet
@@ -497,6 +554,8 @@ class ModelV4(ModelV3):
                         res += self._layout_field(plan, b, p, kind_fn, beams, depth + 1, kind)
                 return res
         W = A['plattbarlag_bredd'] if kind == 'PB' else 1.2
+        if kind == 'HDF' and A.get('hdf_rader'):
+            return [(kind, g, w, L, span) for g, w, L in lay_hdf_rows(f, ang, W, Lmax=smax + 0.3)]
         return [(kind, g, w, L, span) for g, w, L in lay_strips(f, ang, W, Lmax=smax + 0.3)]
 
     def _podium_slab(self, plan, z, pod):
@@ -508,6 +567,18 @@ class ModelV4(ModelV3):
         # under gården: plan 10:s väggar och fasader; inom huskropparna: bostadsplanets indelning
         sup10 = unary_union(self.wall_geoms(pod[0]) + [g.buffer(0.05) for g in pd10.ext_solid if g.area > 0.05]
                             + self.drawn_bearing(pd10)).difference(inne)
+        if A.get('hdf_rader'):
+            # under gården: bara genomgående väggar (>= 4 m) är upplag för HDF; kortare väggpartier
+            # under gården görs icke bärande (mjuk list) så att HDF-raderna går obrutna
+            gard_in = self.gard.buffer(-0.6, join_style=2)
+            keep = []
+            for q in as_polys(sup10):
+                if q.intersection(gard_in).area < 0.05 or max(pp.rect_dims(q)) >= A.get('hdf_stod_min_langd', 4.0):
+                    keep.append(q)
+            n_drop = len(as_polys(sup10)) - len(keep)
+            sup10 = unary_union(keep) if keep else Polygon()
+            if n_drop:
+                self.notes.append(f'Gården: {n_drop} korta väggpartier på plan 10 under gården görs icke bärande (mjuk list), HDF går över.')
         sup = unary_union([self.pod_outline.difference(self.pod_outline.buffer(-0.5, join_style=2)), sup10]
                           + [g.buffer(0.25) for g in beams_now if g.intersection(inne).length < 0.5 * g.length]
                           + [bd['core'].exterior.buffer(0.2) for bd in pd11.buildings.values()]

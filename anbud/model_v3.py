@@ -80,7 +80,7 @@ def chain_lines(lines, tol_ang=0.02, tol_off=0.1, gap=0.6):
 
 # ------------------------------------------------------------------ modell
 
-def plan_joints(L, maxl, cand, ops, margin=0.3, minlen=1.2, min_pier=0.8):
+def plan_joints(L, maxl, cand, ops, margin=0.3, minlen=1.2, min_pier=0.8, prefer_long=False, long_gain=1.5):
     """Skarvlägen för ett väggelement-band med längd L.
     - så få skarvar som möjligt (längsta element <= maxl)
     - i första hand vid anslutande innervägg (cand), annars mitt i ett väggliv mellan öppningar
@@ -92,8 +92,13 @@ def plan_joints(L, maxl, cand, ops, margin=0.3, minlen=1.2, min_pier=0.8):
     while L - cur > maxl:
         lo, hi = cur + minlen, cur + maxl
         ok = [d for d in cand if lo < d <= hi and L - d >= minlen]
-        if ok:
+        # fria lägen i väggliv (inte vid innervägg) – används om de ger klart längre element
+        pier_pts = [d / 10 for d in range(int(lo * 10) + 1, int(hi * 10) + 1)
+                    if free(d / 10) and L - d / 10 >= minlen] if prefer_long else []
+        if ok and (not pier_pts or max(pier_pts) <= max(ok) + long_gain):
             cur = max(ok)
+        elif pier_pts and prefer_long:
+            cur = max(pier_pts)
         else:
             # väggliv (solida partier) mellan öppningarna inom intervallet
             edges = sorted([(a - margin, b + margin) for a, b in ops])
@@ -107,7 +112,13 @@ def plan_joints(L, maxl, cand, ops, margin=0.3, minlen=1.2, min_pier=0.8):
             if x < hi:
                 piers.append((x, hi))
             piers = [(a, b) for a, b in piers if b - a >= min_pier - 2 * margin and b > a]
-            cur = (piers[-1][0] + piers[-1][1]) / 2 if piers else hi
+            if piers:
+                cur = (piers[-1][0] + piers[-1][1]) / 2
+            else:
+                # inget väggliv inom maxlängden: ta närmaste fria läge (kortare eller något längre element)
+                fr = [d / 20 for d in range(int((cur + 0.6) * 20), int((cur + maxl + 2.0) * 20)) if free(d / 20)]
+                fr = [d for d in fr if L - d >= minlen or d >= L]
+                cur = min(fr, key=lambda d: abs(d - hi)) if fr else hi
         sel.append(cur)
     return sel + [L]
 
@@ -165,6 +176,135 @@ class ModelV3(Model):
         self.loggias[key] = res
         return res
 
+    # ---------------------------------------------------------- fasadkedjor (v5)
+    def _facade_chains(self, sname, z, h, pd, b, edges, typ, win_geoms, outdoor, iw):
+        """Ytterväggselement längs hela fasadkedjor: en hörnpunkt bryter bara kedjan om den är
+        ett verkligt hörn (> 20°) och ingen öppning ligger vid hörnet. Skarvar läggs med
+        plan_joints: vid anslutande innervägg, annars i väggliv; aldrig i/vid en öppning."""
+        from shapely.ops import substring
+        A = self.A
+        margin = A.get('skarv_avstand_oppning', 0.3)
+        maxl = A.get('element_max_langd_yttervagg_v3', 8.4)
+        n = len(edges)
+        if n == 0:
+            return
+        info = []
+        for e in edges:
+            L = e.length
+            ops = intervals_on(e, win_geoms, band=0.5) if 'Källar' not in typ else []
+            if 'Källar' not in typ:
+                solid = intervals_on(e, [g for g in pd.ext_solid if g.area > 0.03], band=0.5, min_w=0.05, merge_gap=0.05)
+                cov = sorted(solid + ops)
+                pos, gaps = 0.0, []
+                for a, bb in cov:
+                    if a - pos >= 0.6:
+                        gaps.append((pos, a))
+                    pos = max(pos, bb)
+                if L - pos >= 0.6:
+                    gaps.append((pos, L))
+                ops = sorted(ops + [(a, bb) for a, bb in gaps if bb - a <= 3.2])
+            cuts = []
+            for c, t, r in (iw if pd.p['typ'] == 'bostad' else []):
+                for pt in (Point(c.coords[0]), Point(c.coords[-1])):
+                    if pt.distance(e) < 0.8:
+                        cuts.append(e.project(pt))
+            info.append((e, L, ops, cuts))
+
+        def ang(e):
+            (x1, y1), (x2, y2) = e.coords[0], e.coords[-1]
+            return math.atan2(y2 - y1, x2 - x1)
+
+        brk = []
+        for i in range(n):
+            ep, Lp, opp, _ = info[i - 1]
+            e, L, op, _ = info[i]
+            turn = abs((ang(e) - ang(ep) + math.pi) % (2 * math.pi) - math.pi)
+            blocked = any(bb > Lp - margin for a, bb in opp) or any(a < margin for a, bb in op)
+            brk.append((turn > math.radians(20) and not blocked, turn, blocked))
+        starts = [i for i in range(n) if brk[i][0]]
+        if not starts:
+            cand = [i for i in range(n) if not brk[i][2]] or list(range(n))
+            starts = [max(cand, key=lambda i: brk[i][1])]
+        chains = []
+        for k, s0 in enumerate(starts):
+            s1 = starts[(k + 1) % len(starts)]
+            idx = []
+            i = s0
+            while True:
+                idx.append(i)
+                i = (i + 1) % n
+                if i == s1:
+                    break
+            chains.append(idx)
+        for idx in chains:
+            offs, o = [], 0.0
+            for i in idx:
+                offs.append(o)
+                o += info[i][1]
+            Lc = o
+            ops_c, cuts_c = [], []
+            for i, off in zip(idx, offs):
+                ops_c += [(a + off, bb + off) for a, bb in info[i][2]]
+                cuts_c += [d + off for d in info[i][3]]
+            ops_c.sort()
+            mo = []
+            for a, bb in ops_c:
+                if mo and a <= mo[-1][1] + 0.15:
+                    mo[-1][1] = max(mo[-1][1], bb)
+                else:
+                    mo.append([a, bb])
+            ops_c = [tuple(x) for x in mo]
+            jp = plan_joints(Lc, maxl, cuts_c, ops_c, margin=margin, prefer_long=A.get('skarv_langa_element', False)) if Lc > maxl else [0.0, Lc]
+            self.__dict__.setdefault('skarv_stat', collections.Counter())
+            for d in jp[1:-1]:
+                self.skarv_stat['skarv'] += 1
+                if any(oa - margin + 0.01 < d < ob + margin - 0.01 for oa, ob in ops_c):
+                    self.skarv_stat['skarv_vid_oppning'] += 1
+            # kedjans ändar = verkliga hörn utan öppning (per definition)
+            for d in (0.0, Lc):
+                if any(oa - 0.05 < d < ob + 0.05 for oa, ob in ops_c):
+                    self.skarv_stat['kedjeande_i_oppning'] += 1
+            for a, bb in zip(jp, jp[1:]):
+                subs = []
+                for i, off in zip(idx, offs):
+                    e, L = info[i][0], info[i][1]
+                    lo, hi = max(a, off), min(bb, off + L)
+                    if hi - lo > 0.02:
+                        subs.append((substring(e, lo - off, hi - off), lo))
+                seg_ops = []
+                oa_ = 0.0
+                for sg, s_lo in subs:
+                    so = []
+                    for oa, ob in ops_c:
+                        lo, hi = max(oa, s_lo), min(ob, s_lo + sg.length)
+                        if hi - lo < 0.3:
+                            continue
+                        mid = sg.interpolate((lo + hi) / 2 - s_lo)
+                        if pd.p['typ'] == 'entreplan':
+                            oh, sill = A.get('oppningshojd_entreplan_v3', 2.8), 0.0
+                        elif mid.distance(outdoor) < 0.05:
+                            oh, sill = self.door_h, 0.0
+                        else:
+                            oh, sill = self.win_h, 0.8
+                        so.append((lo - s_lo, hi - lo, sill, oh))
+                        oa_ += (hi - lo) * oh
+                    seg_ops.append(so)
+                k = max(range(len(subs)), key=lambda j: subs[j][0].length)
+                main = subs[k][0]
+                ar = (bb - a) * h
+                an = max(ar - oa_, 0.15 * ar)
+                tt = A['helsandwich_tjocklek'] if 'Hel' in typ else A['yttervagg_tjocklek_ritad']
+                tbet = tt if 'Hel' in typ else A['halvsandwich_innerskiva']
+                if 'Källar' in typ:
+                    tt = tbet = 0.25
+                nop = sum(len(x) for x in seg_ops)
+                el = Element(self.nid('YV'), 'Yttervägg', typ, sname, b, z, bb - a, tt, h, ar, an, an * tbet,
+                             f'{nop} öppningar, {oa_:.1f} m²' + (' (hörnelement)' if len(subs) > 1 else ''), main)
+                el.openings = seg_ops[k]
+                el.extra_segs = [sg for j, (sg, _) in enumerate(subs) if j != k]
+                el.extra_openings = [so for j, so in enumerate(seg_ops) if j != k]
+                self.elements.append(el)
+
     # ---------------------------------------------------------- väggar
     def build_walls(self, sname, z, h, pd):
         A = self.A
@@ -183,6 +323,9 @@ class ModelV3(Model):
             coords = list(core.exterior.simplify(tol).coords)
             edges = [LineString([a, c]) for a, c in zip(coords, coords[1:]) if math.dist(a, c) > 0.3]
             first_idx = len(self.elements)
+            if A.get('fasad_kedjor'):
+                self._facade_chains(sname, z, h, pd, b, edges, typ, win_geoms, outdoor, iw)
+                edges = []
             for e in edges:
                 L = e.length
                 ops = intervals_on(e, win_geoms, band=0.5) if 'Källar' not in typ else []

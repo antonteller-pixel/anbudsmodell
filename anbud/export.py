@@ -188,10 +188,20 @@ def write_ifc(model, path):
                 nx, ny = math.sin(ang) * (e.bredd + 0.2) / 2, -math.cos(ang) * (e.bredd + 0.2) / 2
                 place(op, ox + nx, oy + ny, e.z + sill, ang)
                 run('feature.add_feature', f, feature=op, element=el)
-            for xs in getattr(e, 'extra_segs', []):
+            xops = list(getattr(e, 'extra_openings', None) or []); xops += [[]] * (len(getattr(e, 'extra_segs', [])) - len(xops))
+            for xs, xo in zip(getattr(e, 'extra_segs', []), xops):
                 el2 = box('IfcWall', e, xs, e.bredd, e.hojd, e.z, 'ELEMENTEDWALL')
                 el2.Name = f'{e.id} {e.typ} (hörnstycke)'
                 run('spatial.assign_container', f, relating_structure=st, products=[el2])
+                (a1, b1), (a2, b2) = xs.coords[0], xs.coords[-1]
+                ag = math.atan2(b2 - b1, a2 - a1)
+                for off, w, sill, oh in xo:
+                    op = run('root.create_entity', f, ifc_class='IfcOpeningElement', name='Öppning')
+                    rep = run('geometry.add_wall_representation', f, context=body, length=w, height=oh, thickness=e.bredd + 0.2)
+                    run('geometry.assign_representation', f, product=op, representation=rep)
+                    nx, ny = math.sin(ag) * (e.bredd + 0.2) / 2, -math.cos(ag) * (e.bredd + 0.2) / 2
+                    place(op, a1 + math.cos(ag) * off + nx, b1 + math.sin(ag) * off + ny, e.z + sill, ag)
+                    run('feature.add_feature', f, feature=op, element=el2)
         elif e.kategori == 'Balk':
             el = box('IfcBeam', e, g, e.bredd, e.hojd, e.z, 'BEAM')
         elif e.kategori.startswith('Pelare'):
