@@ -1,0 +1,591 @@
+{
+ "projekt": "Täby Vårdboende (Bergkristallen 3, Täby Park kv 1, Hus B)",
+ "modell": "revit-v1",
+ "underlag_dir": "../../../taby_zip",
+ "planblad": "T#U00e4by Hus B BL GH 2026-11-10.pdf",
+ "kommentar": "Anbudsmodell ur bygglovs-/granskningshandling A 2026-11-10 (Local Architects, Revit-PDF) med arkitektens IFC A-40-V-B00 (2026-09-24) som stöd för nivåer och öppningshöjder.",
+ "ifc": {
+  "fil": "../taby_work/A-40-V-B00.ifc",
+  "cache": "/home/user/taby_work/ia.pkl",
+  "transform": [
+   115.18,
+   108.556,
+   43.221
+  ]
+ },
+ "husriktningar": [
+  0.0,
+  -7.2
+ ],
+ "plan": [
+  {
+   "namn": "Plan 09",
+   "sida": 2,
+   "golv": 17.6,
+   "hojd": 3.0,
+   "typ": "kallare",
+   "yttervagg": "Källarvägg betong 250",
+   "oppning": [
+    0.0,
+    2.1
+   ]
+  },
+  {
+   "namn": "Plan 10",
+   "sida": 3,
+   "golv": 20.6,
+   "hojd": 4.4,
+   "typ": "entreplan",
+   "yttervagg": "Helsandwich",
+   "oppning": [
+    0.0,
+    3.0
+   ]
+  },
+  {
+   "namn": "Plan 11",
+   "sida": 4,
+   "golv": 25.0,
+   "hojd": 3.0,
+   "typ": "bostad",
+   "yttervagg": "Halvsandwich"
+  },
+  {
+   "namn": "Plan 12",
+   "sida": 5,
+   "golv": 28.0,
+   "hojd": 3.0,
+   "typ": "bostad",
+   "yttervagg": "Halvsandwich"
+  },
+  {
+   "namn": "Plan 13",
+   "sida": 6,
+   "golv": 31.0,
+   "hojd": 3.0,
+   "typ": "bostad",
+   "yttervagg": "Halvsandwich"
+  },
+  {
+   "namn": "Plan 14",
+   "sida": 7,
+   "golv": 34.0,
+   "hojd": 3.0,
+   "typ": "bostad",
+   "yttervagg": "Halvsandwich"
+  },
+  {
+   "namn": "Plan 15",
+   "sida": 8,
+   "golv": 37.0,
+   "hojd": 3.6,
+   "typ": "bostad",
+   "yttervagg": "Halvsandwich"
+  },
+  {
+   "namn": "Plan 16",
+   "sida": 9,
+   "golv": 40.6,
+   "hojd": 3.0,
+   "typ": "verksamhet",
+   "yttervagg": "Halvsandwich",
+   "kontur_minus": [
+    [
+     [
+      0,
+      -29
+     ],
+     [
+      40.75,
+      -29
+     ],
+     [
+      40.75,
+      -40.25
+     ],
+     [
+      52,
+      -40.25
+     ],
+     [
+      52,
+      -50
+     ],
+     [
+      0,
+      -50
+     ]
+    ]
+   ],
+   "kontur_plus": [
+    [
+     [
+      6.85,
+      -35.45
+     ],
+     [
+      9.45,
+      -35.45
+     ],
+     [
+      9.45,
+      -39.5
+     ],
+     [
+      6.85,
+      -39.5
+     ]
+    ]
+   ]
+  }
+ ],
+ "schakt": [
+  {
+   "namn": "Trapphus väst",
+   "poly": [
+    [
+     6.85,
+     -34.3
+    ],
+    [
+     8.85,
+     -34.3
+    ],
+    [
+     8.85,
+     -38.5
+    ],
+    [
+     6.85,
+     -38.5
+    ]
+   ],
+   "bjalklag": [
+    "Bjälklag 11",
+    "Bjälklag 12",
+    "Bjälklag 13",
+    "Bjälklag 14",
+    "Bjälklag 15",
+    "Bjälklag 16"
+   ]
+  },
+  {
+   "namn": "Trapphus mitt",
+   "poly": [
+    [
+     40.55,
+     -32.5
+    ],
+    [
+     42.8,
+     -32.5
+    ],
+    [
+     42.8,
+     -36.6
+    ],
+    [
+     40.55,
+     -36.6
+    ]
+   ],
+   "bjalklag": [
+    "Bjälklag 11",
+    "Bjälklag 12",
+    "Bjälklag 13",
+    "Bjälklag 14",
+    "Bjälklag 15",
+    "Bjälklag 16"
+   ]
+  },
+  {
+   "namn": "Hisschakt (2 st)",
+   "poly": [
+    [
+     45.4,
+     -32.0
+    ],
+    [
+     48.7,
+     -32.0
+    ],
+    [
+     48.7,
+     -36.6
+    ],
+    [
+     45.4,
+     -36.6
+    ]
+   ],
+   "bjalklag": [
+    "Bjälklag 10",
+    "Bjälklag 11",
+    "Bjälklag 12",
+    "Bjälklag 13",
+    "Bjälklag 14",
+    "Bjälklag 15",
+    "Bjälklag 16"
+   ]
+  },
+  {
+   "namn": "Trapphus NO",
+   "poly": [
+    [
+     58.55,
+     -12.2
+    ],
+    [
+     61.75,
+     -12.2
+    ],
+    [
+     61.75,
+     -14.6
+    ],
+    [
+     58.4,
+     -14.45
+    ]
+   ],
+   "bjalklag": [
+    "Bjälklag 11",
+    "Bjälklag 12",
+    "Bjälklag 13",
+    "Bjälklag 14",
+    "Bjälklag 15",
+    "Bjälklag 16"
+   ]
+  },
+  {
+   "namn": "Trappa källare",
+   "poly": [
+    [
+     55.2,
+     -34.0
+    ],
+    [
+     56.6,
+     -34.0
+    ],
+    [
+     56.6,
+     -39.7
+    ],
+    [
+     55.2,
+     -39.7
+    ]
+   ],
+   "bjalklag": [
+    "Bjälklag 10"
+   ]
+  }
+ ],
+ "bjalklag": [
+  {
+   "namn": "Grundplatta källare",
+   "z": 17.6,
+   "tjocklek": 0.6,
+   "kontur_av": [
+    "Plan 09"
+   ],
+   "typ": "platsgjuten",
+   "beskr": "Grundplatta källare 600 (platsgjuten)"
+  },
+  {
+   "namn": "Platta på mark plan 10",
+   "z": 20.6,
+   "tjocklek": 0.3,
+   "kontur_av": [
+    "Plan 10"
+   ],
+   "minus_av": [
+    "Plan 09"
+   ],
+   "typ": "platsgjuten",
+   "beskr": "Platta på mark 300 (platsgjuten)"
+  },
+  {
+   "namn": "Bjälklag 10",
+   "z": 20.6,
+   "kontur_av": [
+    "Plan 09"
+   ],
+   "under": "Plan 09"
+  },
+  {
+   "namn": "Bjälklag 11",
+   "z": 25.0,
+   "kontur_av": [
+    "Plan 10",
+    "Plan 11"
+   ],
+   "under": "Plan 10"
+  },
+  {
+   "namn": "Bjälklag 12",
+   "z": 28.0,
+   "kontur_av": [
+    "Plan 11",
+    "Plan 12"
+   ],
+   "under": "Plan 11"
+  },
+  {
+   "namn": "Bjälklag 13",
+   "z": 31.0,
+   "kontur_av": [
+    "Plan 12",
+    "Plan 13"
+   ],
+   "under": "Plan 12"
+  },
+  {
+   "namn": "Bjälklag 14",
+   "z": 34.0,
+   "kontur_av": [
+    "Plan 13",
+    "Plan 14"
+   ],
+   "under": "Plan 13"
+  },
+  {
+   "namn": "Bjälklag 15",
+   "z": 37.0,
+   "kontur_av": [
+    "Plan 14",
+    "Plan 15"
+   ],
+   "under": "Plan 14"
+  },
+  {
+   "namn": "Bjälklag 16",
+   "z": 40.6,
+   "kontur_av": [
+    "Plan 15",
+    "Plan 16"
+   ],
+   "under": "Plan 15"
+  },
+  {
+   "namn": "Tak",
+   "z": 43.6,
+   "kontur_av": [
+    "Plan 16"
+   ],
+   "under": "Plan 16"
+  }
+ ],
+ "overforing": {
+  "ovan": "Plan 11",
+  "under": "Plan 10",
+  "ritade_pelare": [
+   [
+    56.4,
+    -16.9
+   ],
+   [
+    59.9,
+    -17.3
+   ],
+   [
+    62.3,
+    -16.7
+   ],
+   [
+    65.9,
+    -17.1
+   ],
+   [
+    59.5,
+    -21.8
+   ],
+   [
+    61.8,
+    -21.6
+   ],
+   [
+    59.0,
+    -26.4
+   ],
+   [
+    61.3,
+    -26.4
+   ],
+   [
+    64.9,
+    -26.8
+   ],
+   [
+    60.3,
+    -36.2
+   ],
+   [
+    63.9,
+    -36.6
+   ]
+  ]
+ },
+ "balkonger": [
+  {
+   "poly": [
+    [
+     37.3,
+     -29.75
+    ],
+    [
+     48.5,
+     -29.75
+    ],
+    [
+     48.5,
+     -26.6
+    ],
+    [
+     37.3,
+     -26.6
+    ]
+   ],
+   "plan": [
+    "Plan 11",
+    "Plan 12",
+    "Plan 13",
+    "Plan 14",
+    "Plan 15"
+   ],
+   "anm": "stor balkong norr, pelare i hörn (ritade)"
+  },
+  {
+   "poly": [
+    [
+     57.3,
+     -40.95
+    ],
+    [
+     59.8,
+     -41.25
+    ],
+    [
+     59.65,
+     -42.45
+    ],
+    [
+     57.15,
+     -42.15
+    ]
+   ],
+   "plan": [
+    "Plan 11",
+    "Plan 12",
+    "Plan 13",
+    "Plan 14"
+   ],
+   "anm": "liten balkong NO-flygeln"
+  }
+ ],
+ "antaganden": {
+  "bjalklag_typ": "Plattbärlag 50 + pågjutning (totalt 270 enligt A-modellen)",
+  "bjalklag_tjocklek": 0.27,
+  "plattbarlag_bredd": 2.4,
+  "plattbarlag_max_spann": 7.8,
+  "plattbarlag_max_langd": 12.0,
+  "hdf_tjocklek": 0.22,
+  "hdf_max_spann": 9.0,
+  "rd_tjocklek": 0.27,
+  "rd_zon": 0.8,
+  "rd_max_falt": 18,
+  "spann_tvars_huskropp": true,
+  "betong_tmin": 0.17,
+  "betong_tmax": 0.33,
+  "yttervagg_bredd": 0.48,
+  "betong_halvsandwich": 0.15,
+  "betong_helsandwich": 0.22,
+  "betong_källarvägg": 0.25,
+  "dorr_max": 1.4,
+  "dorrhojd": 2.1,
+  "innervagg_min_langd": 0.9,
+  "element_max_langd_yttervagg": 9.0,
+  "element_max_langd_innervagg": 9.0,
+  "skarv_avstand_oppning": 0.3,
+  "oppning_min": 0.45,
+  "kontur_stangning": 1.8,
+  "kontur_min_area": 8,
+  "dorrhal_slut_bjalklag": 1.4,
+  "stod_tolerans": 0.3,
+  "huvudlinje_min_langd": 1.5,
+  "balk_min_langd": 0.8,
+  "balk_upplag": 0.2,
+  "balk_max_spann": 7.2,
+  "balk_tung_over_spann": 4.0,
+  "balk_tung": "RB 500x700",
+  "balk_latt": "RB 400x500",
+  "pelare_dim": 0.4,
+  "balkong_tjocklek": 0.2,
+  "vagg_forlang": 2.6,
+  "passbit_min": 1.2
+ },
+ "sektioner": [
+  [
+   "A-A (längs västflygeln)",
+   6,
+   -37.5,
+   52,
+   -37.5
+  ],
+  [
+   "B-B (tvärs västflygeln)",
+   25,
+   -28,
+   25,
+   -47
+  ],
+  [
+   "C-C (tvärs NO-flygeln)",
+   50,
+   -21,
+   71,
+   -24
+  ]
+ ],
+ "bjalklagsplaner": [
+  "Bjälklag 10",
+  "Bjälklag 11",
+  "Bjälklag 12",
+  "Bjälklag 16",
+  "Tak"
+ ],
+ "fastighet": "Täby Park kv 1",
+ "byggnad": "Hus B Vårdboende",
+ "stampel": "Anbudsmodell",
+ "stomplaner": [
+  [
+   "Plan 09",
+   " (källare)"
+  ],
+  [
+   "Plan 10 (under bjälklag 11)",
+   "– BÄRNING UNDER BJÄLKLAG 11 (balkar, pelare)"
+  ],
+  [
+   "Plan 10",
+   ""
+  ],
+  [
+   "Plan 11",
+   ""
+  ],
+  [
+   "Plan 12",
+   "(typplan 12–15)"
+  ],
+  [
+   "Plan 16",
+   ""
+  ]
+ ],
+ "nyckelplan": [
+  "Plan 12",
+  "Plan 10"
+ ]
+}

@@ -118,8 +118,8 @@ def write_ifc(model, path):
     run('unit.assign_unit', f, length={'is_metric': True, 'raw': 'METERS'})
     ctx = run('context.add_context', f, context_type='Model')
     body = run('context.add_context', f, context_type='Model', context_identifier='Body', target_view='MODEL_VIEW', parent=ctx)
-    site = run('root.create_entity', f, ifc_class='IfcSite', name='Täby Park kv 2')
-    bld = run('root.create_entity', f, ifc_class='IfcBuilding', name='Bergkristallen 2')
+    site = run('root.create_entity', f, ifc_class='IfcSite', name=model.cfg.get('fastighet', 'Täby Park kv 2'))
+    bld = run('root.create_entity', f, ifc_class='IfcBuilding', name=model.cfg.get('byggnad', 'Bergkristallen 2'))
     run('aggregate.assign_object', f, relating_object=proj, products=[site])
     run('aggregate.assign_object', f, relating_object=site, products=[bld])
 

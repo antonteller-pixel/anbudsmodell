@@ -21,10 +21,11 @@ def _poly(ax, g, **kw):
 
 
 VERSION = 'v3'
+STAMPEL = 'Blind anbudsmodell'
 
 
 def _titel(fig, projekt, titel, nr, skala='~1:200 (A3)'):
-    fig.text(0.985, 0.03, f'{projekt}\n{titel}\nBlind anbudsmodell {VERSION} – ej konstruktionshandling\n'
+    fig.text(0.985, 0.03, f'{projekt}\n{titel}\n{STAMPEL} {VERSION} – ej konstruktionshandling\n'
                           f'Skala {skala} · {datetime.date.today():%Y-%m-%d} · Ritning {nr}',
              ha='right', va='bottom', fontsize=9, family='monospace',
              bbox=dict(boxstyle='square', fc='white', ec='black'))
@@ -105,10 +106,11 @@ def stomplan(model, plan, pdf, nr, extra_title='', show_ids=True):
             allg.append(g)
     # väggar på planet ovanför (för bärningsplan)
     if 'under' in plan:
-        above = [e for e in model.elements if e.plan == 'Plan 11' and e.kategori in ('Yttervägg', 'Innervägg')]
+        pa, pb_ = model.cfg.get('overforing_planer', ['Plan 11', 'Plan 10'])
+        above = [e for e in model.elements if e.plan == pa and e.kategori in ('Yttervägg', 'Innervägg')]
         for e in above:
             _poly(ax, _wall_rect(e), fc='none', ec='#6baed6', lw=0.5)
-        below = [e for e in model.elements if e.plan == 'Plan 10' and e.kategori in ('Yttervägg', 'Innervägg', 'Pelare', 'Pelare (trä/stål)')]
+        below = [e for e in model.elements if e.plan == pb_ and e.kategori in ('Yttervägg', 'Innervägg', 'Pelare', 'Pelare (trä/stål)')]
         for e in below:
             if e.kategori.startswith('Pelare'):
                 g = e.geom.buffer(max(e.bredd, 0.15) / 2, cap_style=3)
@@ -156,9 +158,9 @@ def bjalklagsplan(model, plan, pdf, nr):
     from matplotlib.patches import Patch
     npb = sum(1 for e in els if e.kategori == 'Plattbärlag')
     nh = sum(1 for e in els if e.kategori == 'HDF')
-    ax.legend(handles=[Patch(fc=COL['PB'], ec='#3d6b99', label=f'Plattbärlag 2400 ({sum(1 for e in els if e.kategori == "Plattbärlag" and "passbit" not in e.typ)} st)'),
+    ax.legend(handles=[Patch(fc=COL['PB'], ec='#3d6b99', label=f'Plattbärlag {int(model.A.get("plattbarlag_bredd", 2.4) * 1000)} ({sum(1 for e in els if e.kategori == "Plattbärlag" and "passbit" not in e.typ)} st)'),
                        Patch(fc=COL['PBpass'], ec='#3d6b99', label=f'Plattbärlag passbit ({sum(1 for e in els if "passbit" in e.typ and e.kategori == "Plattbärlag")} st)'),
-                       Patch(fc=COL['HDF'], ec='#3d6b99', label=f'HDF 320 ({nh} st)'),
+                       Patch(fc=COL['HDF'], ec='#3d6b99', label=f'HDF {int(model.A.get("hdf_tjocklek", 0.32) * 1000)} ({nh} st)'),
                        Patch(fc=COL['RD'], ec='#3d6b99', label=f'RD massiv, trapphus ({sum(1 for e in els if e.kategori == "RD")} st)'),
                        Patch(fc='#777777', alpha=0.35, label='Väggar på planet')], loc='upper left', fontsize=8)
     ax.set_title(f'BJÄLKLAGSPLAN {plan.upper()} – {npb} plattbärlag, {nh} HDF (text: id / spann m)', fontsize=14, loc='left')
@@ -219,10 +221,10 @@ def sektion(model, cut, namn, pdf, nr):
     # nyckelplan
     kax = fig.add_axes([0.80, 0.70, 0.18, 0.25])
     for e in model.elements:
-        if e.plan == 'Plan 12' and e.kategori == 'Yttervägg':
+        if e.plan == model.cfg.get('nyckelplan', ['Plan 12', 'Plan 10'])[0] and e.kategori == 'Yttervägg':
             kax.plot(*zip(*e.geom.coords), color='#888888', lw=0.6)
     for e in model.elements:
-        if e.plan == 'Plan 10' and e.kategori == 'Yttervägg':
+        if e.plan == model.cfg.get('nyckelplan', ['Plan 12', 'Plan 10'])[1] and e.kategori == 'Yttervägg':
             kax.plot(*zip(*e.geom.coords), color='#cccccc', lw=0.4)
     kax.plot(*zip(*cut.coords), color='red', lw=1.2)
     kax.set_aspect('equal'); kax.axis('off'); kax.set_title('Nyckelplan', fontsize=8)
@@ -232,12 +234,14 @@ def sektion(model, cut, namn, pdf, nr):
 
 
 def write_pdf(model, path, sektioner):
-    global VERSION
+    global VERSION, STAMPEL
+    STAMPEL = model.cfg.get('stampel', 'Blind anbudsmodell')
     VERSION = model.cfg.get('modell', 'v3')
     with PdfPages(path) as pdf:
         nr = 1
-        for plan, t in [('Plan 10 (under bjälklag 11)', '– BÄRNING UNDER BJÄLKLAG 11 (balkar, pelare)'), ('Plan 10', ''),
-                        ('Plan 11', ''), ('Plan 12', '(typplan 12–14)'), ('Plan 15', ''), ('Plan 16', '')]:
+        default = [('Plan 10 (under bjälklag 11)', '– BÄRNING UNDER BJÄLKLAG 11 (balkar, pelare)'), ('Plan 10', ''),
+                   ('Plan 11', ''), ('Plan 12', '(typplan 12–14)'), ('Plan 15', ''), ('Plan 16', '')]
+        for plan, t in model.cfg.get('stomplaner', default):
             stomplan(model, plan, pdf, f'K-{nr:02d}', t)
             nr += 1
         for plan in model.cfg.get('bjalklagsplaner', ['Plan 11', 'Plan 13', 'Tak Hus 8']):
