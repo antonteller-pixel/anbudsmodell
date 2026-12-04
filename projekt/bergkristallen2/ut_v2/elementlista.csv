@@ -1,0 +1,842 @@
+id;kategori;typ;plan;byggnad;z;langd;bredd;hojd;area;area_netto;volym;anm;antal;plattor_st
+YV001;Yttervägg;Källarvägg betong (platsgjuten/massivelement);Plan 09;Podium;18,8;6,504;0,25;2,65;17,235;17,235;4,309;öppningar ~0.0 m × 2.0 m;1;0
+YV002;Yttervägg;Källarvägg betong (platsgjuten/massivelement);Plan 09;Podium;18,8;4,983;0,25;2,65;13,205;13,205;3,301;öppningar ~0.0 m × 2.0 m;1;0
+YV003;Yttervägg;Källarvägg betong (platsgjuten/massivelement);Plan 09;Podium;18,8;4,983;0,25;2,65;13,205;13,205;3,301;öppningar ~0.0 m × 2.0 m;1;0
+YV004;Yttervägg;Källarvägg betong (platsgjuten/massivelement);Plan 09;Podium;18,8;4,983;0,25;2,65;13,205;13,205;3,301;öppningar ~0.0 m × 2.0 m;1;0
+YV005;Yttervägg;Källarvägg betong (platsgjuten/massivelement);Plan 09;Podium;18,8;3,775;0,25;2,65;10,003;10,003;2,501;öppningar ~0.0 m × 2.0 m;1;0
+YV006;Yttervägg;Källarvägg betong (platsgjuten/massivelement);Plan 09;Podium;18,8;3,775;0,25;2,65;10,003;10,003;2,501;öppningar ~0.0 m × 2.0 m;1;0
+YV007;Yttervägg;Källarvägg betong (platsgjuten/massivelement);Plan 09;Podium;18,8;1,166;0,25;2,65;3,089;3,089;0,772;öppningar ~0.0 m × 2.0 m;1;0
+YV008;Yttervägg;Källarvägg betong (platsgjuten/massivelement);Plan 09;Podium;18,8;6,763;0,25;2,65;17,921;14,871;3,718;öppningar ~1.5 m × 2.0 m;1;0
+YV009;Yttervägg;Källarvägg betong (platsgjuten/massivelement);Plan 09;Podium;18,8;6,763;0,25;2,65;17,921;14,871;3,718;öppningar ~1.5 m × 2.0 m;1;0
+YV010;Yttervägg;Källarvägg betong (platsgjuten/massivelement);Plan 09;Podium;18,8;6,763;0,25;2,65;17,921;14,871;3,718;öppningar ~1.5 m × 2.0 m;1;0
+YV011;Yttervägg;Helsandwich;Plan 10;Podium;21,45;4,199;0,4;4,35;18,267;11,067;4,427;öppningar ~2.4 m × 3.0 m;1;0
+YV012;Yttervägg;Helsandwich;Plan 10;Podium;21,45;4,199;0,4;4,35;18,267;11,067;4,427;öppningar ~2.4 m × 3.0 m;1;0
+YV013;Yttervägg;Helsandwich;Plan 10;Podium;21,45;4,188;0,4;4,35;18,219;10,887;4,355;öppningar ~2.4 m × 3.0 m;1;0
+YV014;Yttervägg;Helsandwich;Plan 10;Podium;21,45;4,188;0,4;4,35;18,219;10,887;4,355;öppningar ~2.4 m × 3.0 m;1;0
+YV015;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,277;0,4;4,35;5,554;1,724;0,689;öppningar ~1.3 m × 3.0 m;1;0
+YV016;Yttervägg;Helsandwich;Plan 10;Podium;21,45;0,852;0,4;4,35;3,706;1,21;0,484;öppningar ~0.8 m × 3.0 m;1;0
+YV017;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,146;0,4;4,35;22,386;16,092;6,437;öppningar ~2.1 m × 3.0 m;1;0
+YV018;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,146;0,4;4,35;22,386;16,092;6,437;öppningar ~2.1 m × 3.0 m;1;0
+YV019;Yttervägg;Helsandwich;Plan 10;Podium;21,45;0,898;0,4;4,35;3,905;3,661;1,465;öppningar ~0.1 m × 3.0 m;1;0
+YV020;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,695;0,4;4,35;7,375;2,931;1,172;öppningar ~1.5 m × 3.0 m;1;0
+YV021;Yttervägg;Helsandwich;Plan 10;Podium;21,45;0,796;0,4;4,35;3,463;1,075;0,43;öppningar ~0.8 m × 3.0 m;1;0
+YV022;Yttervägg;Helsandwich;Plan 10;Podium;21,45;0,611;0,4;4,35;2,658;0,921;0,368;öppningar ~0.6 m × 3.0 m;1;0
+YV023;Yttervägg;Helsandwich;Plan 10;Podium;21,45;3,669;0,4;4,35;15,959;12,275;4,91;öppningar ~1.2 m × 3.0 m;1;0
+YV024;Yttervägg;Helsandwich;Plan 10;Podium;21,45;3,669;0,4;4,35;15,959;12,275;4,91;öppningar ~1.2 m × 3.0 m;1;0
+YV025;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,4;0,4;4,35;6,088;5,996;2,399;öppningar ~0.0 m × 3.0 m;1;0
+YV026;Yttervägg;Helsandwich;Plan 10;Podium;21,45;0,801;0,4;4,35;3,485;1,144;0,457;öppningar ~0.8 m × 3.0 m;1;0
+YV027;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,201;0,4;4,35;5,224;1,778;0,711;öppningar ~1.1 m × 3.0 m;1;0
+YV028;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,2;0,4;4,35;5,221;1,77;0,708;öppningar ~1.2 m × 3.0 m;1;0
+YV029;Yttervägg;Helsandwich;Plan 10;Podium;21,45;0,801;0,4;4,35;3,484;1,141;0,457;öppningar ~0.8 m × 3.0 m;1;0
+YV030;Yttervägg;Helsandwich;Plan 10;Podium;21,45;6,061;0,4;4,35;26,365;18,403;7,361;öppningar ~2.7 m × 3.0 m;1;0
+YV031;Yttervägg;Helsandwich;Plan 10;Podium;21,45;6,061;0,4;4,35;26,365;18,403;7,361;öppningar ~2.7 m × 3.0 m;1;0
+YV032;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,053;0,4;4,35;21,98;14,902;5,961;öppningar ~2.4 m × 3.0 m;1;0
+YV033;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,053;0,4;4,35;21,98;14,902;5,961;öppningar ~2.4 m × 3.0 m;1;0
+YV034;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,053;0,4;4,35;21,98;14,902;5,961;öppningar ~2.4 m × 3.0 m;1;0
+YV035;Yttervägg;Helsandwich;Plan 10;Podium;21,45;7,174;0,4;4,35;31,208;17,902;7,161;öppningar ~4.4 m × 3.0 m;1;0
+YV036;Yttervägg;Helsandwich;Plan 10;Podium;21,45;7,174;0,4;4,35;31,208;17,902;7,161;öppningar ~4.4 m × 3.0 m;1;0
+YV037;Yttervägg;Helsandwich;Plan 10;Podium;21,45;0,799;0,4;4,35;3,477;1,139;0,456;öppningar ~0.8 m × 3.0 m;1;0
+YV038;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,202;0,4;4,35;5,229;1,79;0,716;öppningar ~1.1 m × 3.0 m;1;0
+YV039;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,203;0,4;4,35;5,234;1,787;0,715;öppningar ~1.1 m × 3.0 m;1;0
+YV040;Yttervägg;Helsandwich;Plan 10;Podium;21,45;0,799;0,4;4,35;3,477;1,139;0,456;öppningar ~0.8 m × 3.0 m;1;0
+YV041;Yttervägg;Helsandwich;Plan 10;Podium;21,45;2,8;0,4;4,35;12,18;12,088;4,835;öppningar ~0.0 m × 3.0 m;1;0
+YV042;Yttervägg;Helsandwich;Plan 10;Podium;21,45;3,573;0,4;4,35;15,542;4,86;1,944;öppningar ~3.6 m × 3.0 m;1;0
+YV043;Yttervägg;Helsandwich;Plan 10;Podium;21,45;3,041;0,4;4,35;13,226;13,226;5,291;öppningar ~0.0 m × 3.0 m;1;0
+YV044;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,781;0,4;4,35;7,747;2,469;0,988;öppningar ~1.8 m × 3.0 m;1;0
+YV045;Yttervägg;Helsandwich;Plan 10;Podium;21,45;4,57;0,4;4,35;19,881;14,575;5,83;öppningar ~1.8 m × 3.0 m;1;0
+YV046;Yttervägg;Helsandwich;Plan 10;Podium;21,45;4,57;0,4;4,35;19,881;14,575;5,83;öppningar ~1.8 m × 3.0 m;1;0
+YV047;Yttervägg;Helsandwich;Plan 10;Podium;21,45;0,782;0,4;4,35;3,403;3,403;1,361;öppningar ~0.0 m × 3.0 m;1;0
+YV048;Yttervägg;Helsandwich;Plan 10;Podium;21,45;0,808;0,4;4,35;3,515;2,558;1,023;öppningar ~0.3 m × 3.0 m;1;0
+YV049;Yttervägg;Helsandwich;Plan 10;Podium;21,45;3,613;0,4;4,35;15,716;11,742;4,697;öppningar ~1.3 m × 3.0 m;1;0
+YV050;Yttervägg;Helsandwich;Plan 10;Podium;21,45;0,849;0,4;4,35;3,693;1,206;0,482;öppningar ~0.8 m × 3.0 m;1;0
+YV051;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,201;0,4;4,35;5,223;1,621;0,648;öppningar ~1.2 m × 3.0 m;1;0
+YV052;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,447;0,4;4,35;6,296;6,054;2,422;öppningar ~0.1 m × 3.0 m;1;0
+YV053;Yttervägg;Helsandwich;Plan 10;Podium;21,45;3,754;0,4;4,35;16,329;13,664;5,465;öppningar ~0.9 m × 3.0 m;1;0
+YV054;Yttervägg;Helsandwich;Plan 10;Podium;21,45;3,754;0,4;4,35;16,329;13,664;5,465;öppningar ~0.9 m × 3.0 m;1;0
+YV055;Yttervägg;Helsandwich;Plan 10;Podium;21,45;0,801;0,4;4,35;3,485;3,237;1,295;öppningar ~0.1 m × 3.0 m;1;0
+YV056;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,484;0,4;4,35;6,455;3,253;1,301;öppningar ~1.1 m × 3.0 m;1;0
+YV057;Yttervägg;Helsandwich;Plan 10;Podium;21,45;3,401;0,4;4,35;14,796;13,482;5,393;öppningar ~0.4 m × 3.0 m;1;0
+YV058;Yttervägg;Helsandwich;Plan 10;Podium;21,45;0,832;0,4;4,35;3,619;3,53;1,412;öppningar ~0.0 m × 3.0 m;1;0
+YV059;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,274;0,4;4,35;5,543;1,72;0,688;öppningar ~1.3 m × 3.0 m;1;0
+YV060;Yttervägg;Helsandwich;Plan 10;Podium;21,45;0,901;0,4;4,35;3,921;1,277;0,511;öppningar ~0.9 m × 3.0 m;1;0
+YV061;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,799;0,4;4,35;7,826;7,648;3,059;öppningar ~0.1 m × 3.0 m;1;0
+YV062;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,655;0,4;4,35;7,201;7,201;2,88;öppningar ~0.0 m × 3.0 m;1;0
+YV063;Yttervägg;Helsandwich;Plan 10;Podium;21,45;3,138;0,4;4,35;13,651;13,651;5,461;öppningar ~0.0 m × 3.0 m;1;0
+YV064;Yttervägg;Helsandwich;Plan 10;Podium;21,45;4,543;0,4;4,35;19,761;19,761;7,904;öppningar ~0.0 m × 3.0 m;1;0
+YV065;Yttervägg;Helsandwich;Plan 10;Podium;21,45;6,058;0,4;4,35;26,354;26,354;10,541;öppningar ~0.0 m × 3.0 m;1;0
+YV066;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,716;0,4;4,35;7,466;7,433;2,973;öppningar ~0.0 m × 3.0 m;1;0
+YV067;Yttervägg;Helsandwich;Plan 10;Podium;21,45;2,599;0,4;4,35;11,308;11,308;4,523;öppningar ~0.0 m × 3.0 m;1;0
+YV068;Yttervägg;Helsandwich;Plan 10;Podium;21,45;6,341;0,4;4,35;27,584;27,584;11,034;öppningar ~0.0 m × 3.0 m;1;0
+YV069;Yttervägg;Helsandwich;Plan 10;Podium;21,45;0,931;0,4;4,35;4,05;4,05;1,62;öppningar ~0.0 m × 3.0 m;1;0
+YV070;Yttervägg;Helsandwich;Plan 10;Podium;21,45;0,747;0,4;4,35;3,249;3,249;1,3;öppningar ~0.0 m × 3.0 m;1;0
+YV071;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,308;0,4;4,35;5,691;2,16;0,864;öppningar ~1.2 m × 3.0 m;1;0
+YV072;Yttervägg;Helsandwich;Plan 10;Podium;21,45;0,741;0,4;4,35;3,222;3,222;1,289;öppningar ~0.0 m × 3.0 m;1;0
+YV073;Yttervägg;Helsandwich;Plan 10;Podium;21,45;0,698;0,4;4,35;3,037;2,82;1,128;öppningar ~0.1 m × 3.0 m;1;0
+YV074;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,222;0,4;4,35;22,715;22,715;9,086;öppningar ~0.0 m × 3.0 m;1;0
+YV075;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,222;0,4;4,35;22,715;22,715;9,086;öppningar ~0.0 m × 3.0 m;1;0
+YV076;Yttervägg;Helsandwich;Plan 10;Podium;21,45;7,036;0,4;4,35;30,606;30,606;12,242;öppningar ~0.0 m × 3.0 m;1;0
+YV077;Yttervägg;Helsandwich;Plan 10;Podium;21,45;3,707;0,4;4,35;16,126;10,522;4,209;öppningar ~1.9 m × 3.0 m;1;0
+YV078;Yttervägg;Helsandwich;Plan 10;Podium;21,45;0,8;0,4;4,35;3,479;1,14;0,456;öppningar ~0.8 m × 3.0 m;1;0
+YV079;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,126;0,4;4,35;22,296;14,327;5,731;öppningar ~2.7 m × 3.0 m;1;0
+YV080;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,126;0,4;4,35;22,296;14,327;5,731;öppningar ~2.7 m × 3.0 m;1;0
+YV081;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,577;0,4;4,35;6,859;3,634;1,454;öppningar ~1.1 m × 3.0 m;1;0
+YV082;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,492;0,4;4,35;6,491;2,014;0,806;öppningar ~1.5 m × 3.0 m;1;0
+YV083;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,491;0,4;4,35;6,488;2,013;0,805;öppningar ~1.5 m × 3.0 m;1;0
+YV084;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,491;0,4;4,35;6,488;2,013;0,805;öppningar ~1.5 m × 3.0 m;1;0
+YV085;Yttervägg;Helsandwich;Plan 10;Podium;21,45;0,6;0,4;4,35;2,612;0,811;0,324;öppningar ~0.6 m × 3.0 m;1;0
+YV086;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,491;0,4;4,35;6,488;2,013;0,805;öppningar ~1.5 m × 3.0 m;1;0
+YV087;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,491;0,4;4,35;6,488;4,084;1,634;öppningar ~0.8 m × 3.0 m;1;0
+YV088;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,555;0,4;4,35;24,164;20,727;8,291;öppningar ~1.1 m × 3.0 m;1;0
+YV089;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,555;0,4;4,35;24,164;20,727;8,291;öppningar ~1.1 m × 3.0 m;1;0
+YV090;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,749;0,4;4,35;25,009;14,132;5,653;öppningar ~3.6 m × 3.0 m;1;0
+YV091;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,749;0,4;4,35;25,009;14,132;5,653;öppningar ~3.6 m × 3.0 m;1;0
+YV092;Yttervägg;Helsandwich;Plan 10;Podium;21,45;1,274;0,4;4,35;5,543;1,72;0,688;öppningar ~1.3 m × 3.0 m;1;0
+YV093;Yttervägg;Helsandwich;Plan 10;Podium;21,45;0,852;0,4;4,35;3,707;1,212;0,485;öppningar ~0.8 m × 3.0 m;1;0
+IV001;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;7,898;0,2;3,95;31,196;31,196;6,239;;1;0
+IV002;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;3,282;0,2;3,95;12,964;12,964;2,593;;1;0
+IV003;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;0,523;0,2;3,95;2,066;2,066;0,413;;1;0
+IV004;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,447;0,2;3,95;17,567;17,567;3,513;;1;0
+IV005;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;2,881;0,2;3,95;11,381;11,381;2,276;;1;0
+IV006;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;5,341;0,2;3,95;21,099;21,099;4,22;;1;0
+IV007;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;5,341;0,2;3,95;21,099;21,099;4,22;;1;0
+IV008;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;5,183;0,2;3,95;20,473;20,473;4,095;;1;0
+IV009;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;5,183;0,2;3,95;20,473;20,473;4,095;;1;0
+IV010;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;3,632;0,2;3,95;14,347;14,347;2,869;;1;0
+IV011;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;5,055;0,2;3,95;19,966;19,966;3,993;;1;0
+IV012;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;5,055;0,2;3,95;19,966;19,966;3,993;;1;0
+IV013;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;2,826;0,2;3,95;11,162;11,162;2,232;;1;0
+IV014;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;6,14;0,2;3,95;24,255;24,255;4,851;;1;0
+IV015;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,278;0,2;3,95;16,897;16,897;3,379;;1;0
+IV016;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,278;0,2;3,95;16,897;16,897;3,379;;1;0
+IV017;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,555;0,2;3,95;17,993;17,993;3,599;;1;0
+IV018;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,555;0,2;3,95;17,993;17,993;3,599;;1;0
+IV019;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,472;0,2;3,95;17,666;17,666;3,533;;1;0
+IV020;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;2,0;0,2;3,95;7,899;7,899;1,58;;1;0
+IV021;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;6,615;0,2;3,95;26,129;26,129;5,226;;1;0
+IV022;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;6,615;0,2;3,95;26,129;26,129;5,226;;1;0
+IV023;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,54;0,2;3,95;17,933;17,933;3,587;;1;0
+IV024;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;5,303;0,2;3,95;20,947;20,947;4,189;;1;0
+IV025;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;2,918;0,2;3,95;11,524;11,524;2,305;;1;0
+IV026;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;2,0;0,2;3,95;7,901;7,901;1,58;;1;0
+IV027;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;7,893;0,2;3,95;31,178;31,178;6,236;;1;0
+IV028;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;7,893;0,2;3,95;31,178;31,178;6,236;;1;0
+IV029;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,659;0,2;3,95;18,402;18,402;3,68;;1;0
+IV030;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,852;0,2;3,95;19,167;19,167;3,833;;1;0
+IV031;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,852;0,2;3,95;19,167;19,167;3,833;;1;0
+IV032;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,514;0,2;3,95;17,829;17,829;3,566;;1;0
+IV033;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,514;0,2;3,95;17,829;17,829;3,566;;1;0
+YV094;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;1,6;0,45;3,03;4,848;1,688;0,253;öppningar ~1.6 m × 2.0 m;1;0
+YV095;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;3,499;0,45;3,03;10,601;10,601;1,59;öppningar ~0.0 m × 2.0 m;1;0
+YV096;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;5,941;0,45;3,03;18,002;16,765;2,515;öppningar ~0.6 m × 2.0 m;1;0
+YV097;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;5,941;0,45;3,03;18,002;16,765;2,515;öppningar ~0.6 m × 2.0 m;1;0
+YV098;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;5,941;0,45;3,03;18,002;16,765;2,515;öppningar ~0.6 m × 2.0 m;1;0
+YV099;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;5,941;0,45;3,03;18,002;16,765;2,515;öppningar ~0.6 m × 2.0 m;1;0
+YV100;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;5,941;0,45;3,03;18,002;16,765;2,515;öppningar ~0.6 m × 2.0 m;1;0
+YV101;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;3,836;0,45;3,03;11,624;8,842;1,326;öppningar ~1.4 m × 2.0 m;1;0
+YV102;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;5,614;0,45;3,03;17,012;16,054;2,408;öppningar ~0.5 m × 2.0 m;1;0
+YV103;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;5,614;0,45;3,03;17,012;16,054;2,408;öppningar ~0.5 m × 2.0 m;1;0
+YV104;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;4,469;0,45;3,03;13,541;11,84;1,776;öppningar ~0.9 m × 2.0 m;1;0
+YV105;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;5,243;0,45;3,03;15,885;15,885;2,383;öppningar ~0.0 m × 2.0 m;1;0
+YV106;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;5,243;0,45;3,03;15,885;15,885;2,383;öppningar ~0.0 m × 2.0 m;1;0
+YV107;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;4,279;0,45;3,03;12,965;11,27;1,691;öppningar ~0.8 m × 2.0 m;1;0
+YV108;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;6,402;0,45;3,03;19,398;19,398;2,91;öppningar ~0.0 m × 2.0 m;1;0
+YV109;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;4,469;0,45;3,03;13,541;11,843;1,776;öppningar ~0.8 m × 2.0 m;1;0
+YV110;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;5,053;0,45;3,03;15,31;14,167;2,125;öppningar ~0.6 m × 2.0 m;1;0
+YV111;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;5,053;0,45;3,03;15,31;14,167;2,125;öppningar ~0.6 m × 2.0 m;1;0
+YV112;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;5,053;0,45;3,03;15,31;14,167;2,125;öppningar ~0.6 m × 2.0 m;1;0
+YV113;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;7,092;0,45;3,03;21,488;18,057;2,709;öppningar ~1.7 m × 2.0 m;1;0
+YV114;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;1,321;0,45;3,03;4,002;1,36;0,204;öppningar ~1.3 m × 2.0 m;1;0
+YV115;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;0,899;0,45;3,03;2,725;2,725;0,409;öppningar ~0.0 m × 2.0 m;1;0
+YV116;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;1,6;0,45;3,03;4,848;1,688;0,253;öppningar ~1.6 m × 2.0 m;1;0
+YV117;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;3,9;0,45;3,03;11,816;4,017;0,602;öppningar ~3.9 m × 2.0 m;1;0
+YV118;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;3,9;0,45;3,03;11,816;4,017;0,602;öppningar ~3.9 m × 2.0 m;1;0
+IV034;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;5,257;0,2;2,76;14,508;14,508;2,902;;1;0
+IV035;Innervägg;Gråvägg 250–340 (kontrollera);Plan 11;Hus 8;25,8;0,581;0,32;2,76;1,604;1,604;0,513;;1;0
+IV036;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;0,521;0,2;2,76;1,438;1,438;0,288;;1;0
+IV037;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;6,326;0,2;2,76;17,459;17,459;3,492;;1;0
+IV038;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;3,011;0,2;2,76;8,309;8,309;1,662;;1;0
+IV039;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;1,269;0,2;2,76;3,502;3,502;0,7;;1;0
+IV040;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;4,702;0,2;2,76;12,976;12,976;2,595;;1;0
+IV041;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;6,127;0,2;2,76;16,91;16,91;3,382;;1;0
+IV042;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;3,701;0,2;2,76;10,216;10,216;2,043;;1;0
+IV043;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;6,327;0,2;2,76;17,462;17,462;3,492;;1;0
+IV044;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;0,55;0,2;2,76;1,519;1,519;0,304;;1;0
+IV045;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;5,503;0,2;2,76;15,189;15,189;3,038;;1;0
+IV046;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;0,999;0,2;2,76;2,758;2,758;0,552;;1;0
+IV047;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;1,26;0,2;2,76;3,479;3,479;0,696;;1;0
+IV048;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;7,406;0,2;2,76;20,44;20,44;4,088;;1;0
+IV049;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;7,311;0,2;2,76;20,179;20,179;4,036;;1;0
+IV050;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;6,115;0,2;2,76;16,876;16,876;3,375;;1;0
+IV051;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;4,655;0,2;2,76;12,849;12,849;2,57;;1;0
+IV052;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;4,655;0,2;2,76;12,849;12,849;2,57;;1;0
+IV053;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;7,15;0,2;2,76;19,733;19,733;3,947;;1;0
+IV054;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;5,831;0,2;2,76;16,093;16,093;3,219;;1;0
+IV055;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;6,023;0,2;2,76;16,623;16,623;3,325;;1;0
+IV056;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;6,023;0,2;2,76;16,623;16,623;3,325;;1;0
+IV057;Innervägg;Gråvägg 250–340 (kontrollera);Plan 11;Hus 8;25,8;4,33;0,25;2,76;11,95;11,95;2,987;;1;0
+IV058;Innervägg;Gråvägg 250–340 (kontrollera);Plan 11;Hus 8;25,8;4,33;0,25;2,76;11,95;11,95;2,987;;1;0
+BK001;Balkong;Loggiaplatta/indragen balkong;Plan 11;Hus 8;25,6;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+YV119;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;3,889;0,45;3,03;11,783;10,824;1,624;öppningar ~0.5 m × 2.0 m;1;0
+YV120;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;3,889;0,45;3,03;11,783;10,824;1,624;öppningar ~0.5 m × 2.0 m;1;0
+YV121;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;5,465;0,45;3,03;16,56;14,853;2,228;öppningar ~0.9 m × 2.0 m;1;0
+YV122;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;5,728;0,45;3,03;17,355;13,938;2,091;öppningar ~1.7 m × 2.0 m;1;0
+YV123;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;4,141;0,45;3,03;12,547;12,547;1,882;öppningar ~0.0 m × 2.0 m;1;0
+YV124;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;5,053;0,45;3,03;15,31;14,168;2,125;öppningar ~0.6 m × 2.0 m;1;0
+YV125;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;5,053;0,45;3,03;15,31;14,168;2,125;öppningar ~0.6 m × 2.0 m;1;0
+YV126;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;5,053;0,45;3,03;15,31;14,168;2,125;öppningar ~0.6 m × 2.0 m;1;0
+YV127;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;5,919;0,45;3,03;17,933;16,791;2,519;öppningar ~0.6 m × 2.0 m;1;0
+YV128;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;5,919;0,45;3,03;17,933;16,791;2,519;öppningar ~0.6 m × 2.0 m;1;0
+YV129;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;5,919;0,45;3,03;17,933;16,791;2,519;öppningar ~0.6 m × 2.0 m;1;0
+YV130;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;2,792;0,45;3,03;8,461;6,392;0,959;öppningar ~1.0 m × 2.0 m;1;0
+YV131;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;1,835;0,45;3,03;5,561;5,561;0,834;öppningar ~0.0 m × 2.0 m;1;0
+YV132;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;2,792;0,45;3,03;8,461;6,38;0,957;öppningar ~1.0 m × 2.0 m;1;0
+YV133;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;5,919;0,45;3,03;17,935;16,792;2,519;öppningar ~0.6 m × 2.0 m;1;0
+YV134;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;5,919;0,45;3,03;17,935;16,792;2,519;öppningar ~0.6 m × 2.0 m;1;0
+YV135;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;5,919;0,45;3,03;17,935;16,792;2,519;öppningar ~0.6 m × 2.0 m;1;0
+YV136;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;5,053;0,45;3,03;15,31;14,168;2,125;öppningar ~0.6 m × 2.0 m;1;0
+YV137;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;5,053;0,45;3,03;15,31;14,168;2,125;öppningar ~0.6 m × 2.0 m;1;0
+YV138;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;5,053;0,45;3,03;15,31;14,168;2,125;öppningar ~0.6 m × 2.0 m;1;0
+YV139;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;4,141;0,45;3,03;12,547;12,547;1,882;öppningar ~0.0 m × 2.0 m;1;0
+YV140;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;6,265;0,45;3,03;18,984;14,356;2,153;öppningar ~2.3 m × 2.0 m;1;0
+YV141;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;3,848;0,45;3,03;11,659;8,243;1,236;öppningar ~1.7 m × 2.0 m;1;0
+IV059;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;2,378;0,2;2,76;6,564;6,564;1,313;;1;0
+IV060;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;2,734;0,2;2,76;7,545;7,545;1,509;;1;0
+IV061;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;0,715;0,2;2,76;1,974;1,974;0,395;;1;0
+IV062;Innervägg;Gråvägg 250–340 (kontrollera);Plan 11;Hus 7;25,8;0,974;0,33;2,76;2,687;2,687;0,887;;1;0
+IV063;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV064;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;0,55;0,2;2,76;1,519;1,519;0,304;;1;0
+IV065;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV066;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV067;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;2,811;0,2;2,76;7,758;7,758;1,552;;1;0
+IV068;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;3,01;0,2;2,76;8,307;8,307;1,661;;1;0
+IV069;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV070;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;1,003;0,2;2,76;2,769;2,769;0,554;;1;0
+IV071;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;2,951;0,2;2,76;8,144;8,144;1,629;;1;0
+IV072;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;2,36;0,2;2,76;6,514;6,514;1,303;;1;0
+IV073;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;6,128;0,2;2,76;16,913;16,913;3,383;;1;0
+IV074;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;0,55;0,2;2,76;1,519;1,519;0,304;;1;0
+IV075;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV076;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;4,201;0,2;2,76;11,596;11,596;2,319;;1;0
+IV077;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;2,298;0,2;2,76;6,341;6,341;1,268;;1;0
+IV078;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;6,027;0,2;2,76;16,635;16,635;3,327;;1;0
+IV079;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;5,725;0,2;2,76;15,8;15,8;3,16;;1;0
+IV080;Innervägg;Gråvägg 250–340 (kontrollera);Plan 11;Hus 7;25,8;0,959;0,34;2,76;2,646;2,646;0,899;;1;0
+IV081;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;1,685;0,2;2,76;4,65;4,65;0,93;;1;0
+IV082;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;4,648;0,2;2,76;12,829;12,829;2,566;;1;0
+IV083;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;4,648;0,2;2,76;12,829;12,829;2,566;;1;0
+IV084;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;5,006;0,2;2,76;13,816;13,816;2,763;;1;0
+IV085;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;6,02;0,2;2,76;16,615;16,615;3,323;;1;0
+IV086;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;6,02;0,2;2,76;16,615;16,615;3,323;;1;0
+IV087;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;6,02;0,2;2,76;16,615;16,615;3,323;;1;0
+IV088;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;0,531;0,2;2,76;1,466;1,466;0,293;;1;0
+IV089;Innervägg;Gråvägg 250–340 (kontrollera);Plan 11;Hus 7;25,8;5,956;0,25;2,76;16,439;16,439;4,11;;1;0
+IV090;Innervägg;Gråvägg 250–340 (kontrollera);Plan 11;Hus 7;25,8;5,956;0,25;2,76;16,439;16,439;4,11;;1;0
+IV091;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;5,546;0,2;2,76;15,306;15,306;3,061;;1;0
+IV092;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;1,253;0,2;2,76;3,458;3,458;0,692;;1;0
+IV093;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;0,885;0,2;2,76;2,442;2,442;0,488;;1;0
+IV094;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;1,171;0,2;2,76;3,231;3,231;0,646;;1;0
+BK002;Balkong;Loggiaplatta/indragen balkong;Plan 11;Hus 7;25,6;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+BK003;Balkong;Loggiaplatta/indragen balkong;Plan 11;Hus 7;25,6;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+BK004;Balkong;Loggiaplatta/indragen balkong;Plan 11;Hus 7;25,6;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+YV142;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;6,933;0,45;3,03;21,006;18,933;2,84;öppningar ~1.0 m × 2.0 m;1;0
+YV143;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;6,933;0,45;3,03;21,006;18,933;2,84;öppningar ~1.0 m × 2.0 m;1;0
+YV144;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;6,933;0,45;3,03;21,006;18,933;2,84;öppningar ~1.0 m × 2.0 m;1;0
+YV145;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;5,96;0,45;3,03;18,058;16,822;2,523;öppningar ~0.6 m × 2.0 m;1;0
+YV146;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;5,96;0,45;3,03;18,058;16,822;2,523;öppningar ~0.6 m × 2.0 m;1;0
+YV147;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;5,96;0,45;3,03;18,058;16,822;2,523;öppningar ~0.6 m × 2.0 m;1;0
+YV148;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;5,96;0,45;3,03;18,058;16,822;2,523;öppningar ~0.6 m × 2.0 m;1;0
+YV149;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;5,96;0,45;3,03;18,058;16,822;2,523;öppningar ~0.6 m × 2.0 m;1;0
+YV150;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;5,054;0,45;3,03;15,312;14,339;2,151;öppningar ~0.5 m × 2.0 m;1;0
+YV151;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;5,054;0,45;3,03;15,312;14,339;2,151;öppningar ~0.5 m × 2.0 m;1;0
+YV152;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;5,054;0,45;3,03;15,312;14,339;2,151;öppningar ~0.5 m × 2.0 m;1;0
+YV153;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;6,837;0,45;3,03;20,715;18,769;2,815;öppningar ~1.0 m × 2.0 m;1;0
+YV154;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;6,837;0,45;3,03;20,715;18,769;2,815;öppningar ~1.0 m × 2.0 m;1;0
+YV155;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;6,837;0,45;3,03;20,715;18,769;2,815;öppningar ~1.0 m × 2.0 m;1;0
+YV156;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;5,754;0,45;3,03;17,435;15,976;2,396;öppningar ~0.7 m × 2.0 m;1;0
+YV157;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;5,754;0,45;3,03;17,435;15,976;2,396;öppningar ~0.7 m × 2.0 m;1;0
+YV158;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;5,053;0,45;3,03;15,31;14,21;2,131;öppningar ~0.6 m × 2.0 m;1;0
+YV159;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;5,053;0,45;3,03;15,31;14,21;2,131;öppningar ~0.6 m × 2.0 m;1;0
+YV160;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;5,053;0,45;3,03;15,31;14,21;2,131;öppningar ~0.6 m × 2.0 m;1;0
+IV095;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;5,257;0,2;2,76;14,508;14,508;2,902;;1;0
+IV096;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;1,822;0,2;2,76;5,028;5,028;1,006;;1;0
+IV097;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;6,326;0,2;2,76;17,46;17,46;3,492;;1;0
+IV098;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;0,512;0,2;2,76;1,412;1,412;0,282;;1;0
+IV099;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;2,319;0,2;2,76;6,401;6,401;1,28;;1;0
+IV100;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;4,702;0,2;2,76;12,976;12,976;2,595;;1;0
+IV101;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;6,126;0,2;2,76;16,908;16,908;3,382;;1;0
+IV102;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;7,932;0,2;2,76;21,893;21,893;4,379;;1;0
+IV103;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;6,327;0,2;2,76;17,462;17,462;3,492;;1;0
+IV104;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;0,55;0,2;2,76;1,519;1,519;0,304;;1;0
+IV105;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;5,503;0,2;2,76;15,189;15,189;3,038;;1;0
+IV106;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;1,766;0,2;2,76;4,874;4,874;0,975;;1;0
+IV107;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;0,999;0,2;2,76;2,758;2,758;0,552;;1;0
+IV108;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;4,279;0,2;2,76;11,81;11,81;2,362;;1;0
+IV109;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;4,279;0,2;2,76;11,81;11,81;2,362;;1;0
+IV110;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;7,311;0,2;2,76;20,179;20,179;4,036;;1;0
+IV111;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;6,012;0,2;2,76;16,592;16,592;3,318;;1;0
+IV112;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;6,012;0,2;2,76;16,592;16,592;3,318;;1;0
+IV113;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;5,834;0,2;2,76;16,101;16,101;3,22;;1;0
+IV114;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;5,831;0,2;2,76;16,093;16,093;3,219;;1;0
+IV115;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;6,023;0,2;2,76;16,623;16,623;3,325;;1;0
+IV116;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;6,023;0,2;2,76;16,623;16,623;3,325;;1;0
+IV117;Innervägg;Gråvägg 250–340 (kontrollera);Plan 12;Hus 8;28,83;4,33;0,25;2,76;11,95;11,95;2,987;;1;0
+IV118;Innervägg;Gråvägg 250–340 (kontrollera);Plan 12;Hus 8;28,83;4,33;0,25;2,76;11,95;11,95;2,987;;1;0
+BK005;Balkong;Balkongplatta prefab;Plan 12;Hus 8;28,63;4,5;1,59;0,2;7,153;7,153;1,431;utkragande, läst ur plan;1;0
+BK006;Balkong;Balkongplatta prefab;Plan 12;Hus 8;28,63;3,0;1,591;0,2;4,769;4,769;0,954;utkragande, läst ur plan;1;0
+BK007;Balkong;Balkongplatta prefab;Plan 12;Hus 8;28,63;3,0;1,59;0,2;4,761;4,761;0,952;utkragande, läst ur plan;1;0
+BK008;Balkong;Balkongplatta prefab;Plan 12;Hus 8;28,63;2,999;1,591;0,2;4,765;4,765;0,953;utkragande, läst ur plan;1;0
+BK009;Balkong;Balkongplatta prefab;Plan 12;Hus 8;28,63;2,999;1,59;0,2;4,762;4,762;0,952;utkragande, läst ur plan;1;0
+BK010;Balkong;Loggiaplatta/indragen balkong;Plan 12;Hus 8;28,63;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+YV161;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV162;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV163;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV164;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV165;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV166;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV167;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;5,053;0,45;3,03;15,31;11,248;1,687;öppningar ~2.0 m × 2.0 m;1;0
+YV168;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;5,053;0,45;3,03;15,31;11,248;1,687;öppningar ~2.0 m × 2.0 m;1;0
+YV169;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;5,053;0,45;3,03;15,31;11,248;1,687;öppningar ~2.0 m × 2.0 m;1;0
+YV170;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV171;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV172;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV173;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV174;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV175;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV176;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;5,053;0,45;3,03;15,31;13,991;2,099;öppningar ~0.7 m × 2.0 m;1;0
+YV177;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;5,053;0,45;3,03;15,31;13,991;2,099;öppningar ~0.7 m × 2.0 m;1;0
+YV178;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;5,053;0,45;3,03;15,31;13,991;2,099;öppningar ~0.7 m × 2.0 m;1;0
+IV119;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;2,999;0,2;2,76;8,276;8,276;1,655;;1;0
+IV120;Innervägg;Gråvägg 250–340 (kontrollera);Plan 12;Hus 7;28,83;0,622;0,32;2,76;1,717;1,717;0,549;;1;0
+IV121;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;0,716;0,2;2,76;1,976;1,976;0,395;;1;0
+IV122;Innervägg;Gråvägg 250–340 (kontrollera);Plan 12;Hus 7;28,83;0,974;0,33;2,76;2,687;2,687;0,887;;1;0
+IV123;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV124;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;0,55;0,2;2,76;1,519;1,519;0,304;;1;0
+IV125;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,085;0,2;2,76;16,796;16,796;3,359;;1;0
+IV126;Innervägg;Gråvägg 250–340 (kontrollera);Plan 12;Hus 7;28,83;0,531;0,3;2,76;1,466;1,466;0,44;;1;0
+IV127;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV128;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;4,153;0,2;2,76;11,462;11,462;2,292;;1;0
+IV129;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;2,76;0,2;2,76;7,618;7,618;1,524;;1;0
+IV130;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV131;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;3,399;0,2;2,76;9,382;9,382;1,876;;1;0
+IV132;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV133;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,128;0,2;2,76;16,913;16,913;3,383;;1;0
+IV134;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;0,55;0,2;2,76;1,519;1,519;0,304;;1;0
+IV135;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;2,479;0,2;2,76;6,841;6,841;1,368;;1;0
+IV136;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;4,201;0,2;2,76;11,596;11,596;2,319;;1;0
+IV137;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;5,926;0,2;2,76;16,355;16,355;3,271;;1;0
+IV138;Innervägg;Gråvägg 250–340 (kontrollera);Plan 12;Hus 7;28,83;0,959;0,34;2,76;2,646;2,646;0,899;;1;0
+IV139;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;0,902;0,2;2,76;2,489;2,489;0,498;;1;0
+IV140;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,009;0,2;2,76;16,583;16,583;3,317;;1;0
+IV141;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,009;0,2;2,76;16,583;16,583;3,317;;1;0
+IV142;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,009;0,2;2,76;16,583;16,583;3,317;;1;0
+IV143;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,02;0,2;2,76;16,615;16,615;3,323;;1;0
+IV144;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,02;0,2;2,76;16,615;16,615;3,323;;1;0
+IV145;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,02;0,2;2,76;16,615;16,615;3,323;;1;0
+IV146;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;0,531;0,2;2,76;1,466;1,466;0,293;;1;0
+IV147;Innervägg;Gråvägg 250–340 (kontrollera);Plan 12;Hus 7;28,83;6,699;0,25;2,76;18,49;18,49;4,622;;1;0
+IV148;Innervägg;Gråvägg 250–340 (kontrollera);Plan 12;Hus 7;28,83;5,188;0,25;2,76;14,319;14,319;3,58;;1;0
+IV149;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,465;0,2;2,76;17,844;17,844;3,569;;1;0
+IV150;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,465;0,2;2,76;17,844;17,844;3,569;;1;0
+IV151;Innervägg;Gråvägg 250–340 (kontrollera);Plan 12;Hus 7;28,83;0,584;0,28;2,76;1,612;1,612;0,451;;1;0
+BK011;Balkong;Balkongplatta prefab;Plan 12;Hus 7;28,63;2,4;1,59;0,2;3,816;3,816;0,763;utkragande, läst ur plan;1;0
+BK012;Balkong;Balkongplatta prefab;Plan 12;Hus 7;28,63;2,4;1,59;0,2;3,81;3,81;0,762;utkragande, läst ur plan;1;0
+BK013;Balkong;Balkongplatta prefab;Plan 12;Hus 7;28,63;2,4;1,59;0,2;3,81;3,81;0,762;utkragande, läst ur plan;1;0
+BK014;Balkong;Balkongplatta prefab;Plan 12;Hus 7;28,63;2,398;1,59;0,2;3,807;3,807;0,761;utkragande, läst ur plan;1;0
+BK015;Balkong;Balkongplatta prefab;Plan 12;Hus 7;28,63;2,4;1,59;0,2;3,81;3,81;0,762;utkragande, läst ur plan;1;0
+BK016;Balkong;Balkongplatta prefab;Plan 12;Hus 7;28,63;2,4;1,59;0,2;3,816;3,816;0,763;utkragande, läst ur plan;1;0
+BK017;Balkong;Loggiaplatta/indragen balkong;Plan 12;Hus 7;28,63;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+BK018;Balkong;Loggiaplatta/indragen balkong;Plan 12;Hus 7;28,63;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+BK019;Balkong;Loggiaplatta/indragen balkong;Plan 12;Hus 7;28,63;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+YV179;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;6,933;0,45;3,03;21,006;18,933;2,84;öppningar ~1.0 m × 2.0 m;1;0
+YV180;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;6,933;0,45;3,03;21,006;18,933;2,84;öppningar ~1.0 m × 2.0 m;1;0
+YV181;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;6,933;0,45;3,03;21,006;18,933;2,84;öppningar ~1.0 m × 2.0 m;1;0
+YV182;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;5,96;0,45;3,03;18,058;16,822;2,523;öppningar ~0.6 m × 2.0 m;1;0
+YV183;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;5,96;0,45;3,03;18,058;16,822;2,523;öppningar ~0.6 m × 2.0 m;1;0
+YV184;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;5,96;0,45;3,03;18,058;16,822;2,523;öppningar ~0.6 m × 2.0 m;1;0
+YV185;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;5,96;0,45;3,03;18,058;16,822;2,523;öppningar ~0.6 m × 2.0 m;1;0
+YV186;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;5,96;0,45;3,03;18,058;16,822;2,523;öppningar ~0.6 m × 2.0 m;1;0
+YV187;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;5,054;0,45;3,03;15,312;14,339;2,151;öppningar ~0.5 m × 2.0 m;1;0
+YV188;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;5,054;0,45;3,03;15,312;14,339;2,151;öppningar ~0.5 m × 2.0 m;1;0
+YV189;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;5,054;0,45;3,03;15,312;14,339;2,151;öppningar ~0.5 m × 2.0 m;1;0
+YV190;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;6,837;0,45;3,03;20,715;18,769;2,815;öppningar ~1.0 m × 2.0 m;1;0
+YV191;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;6,837;0,45;3,03;20,715;18,769;2,815;öppningar ~1.0 m × 2.0 m;1;0
+YV192;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;6,837;0,45;3,03;20,715;18,769;2,815;öppningar ~1.0 m × 2.0 m;1;0
+YV193;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;5,754;0,45;3,03;17,435;15,976;2,396;öppningar ~0.7 m × 2.0 m;1;0
+YV194;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;5,754;0,45;3,03;17,435;15,976;2,396;öppningar ~0.7 m × 2.0 m;1;0
+YV195;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;5,053;0,45;3,03;15,31;14,21;2,131;öppningar ~0.6 m × 2.0 m;1;0
+YV196;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;5,053;0,45;3,03;15,31;14,21;2,131;öppningar ~0.6 m × 2.0 m;1;0
+YV197;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;5,053;0,45;3,03;15,31;14,21;2,131;öppningar ~0.6 m × 2.0 m;1;0
+IV152;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;5,257;0,2;2,76;14,508;14,508;2,902;;1;0
+IV153;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;1,822;0,2;2,76;5,028;5,028;1,006;;1;0
+IV154;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;6,326;0,2;2,76;17,46;17,46;3,492;;1;0
+IV155;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;0,512;0,2;2,76;1,412;1,412;0,282;;1;0
+IV156;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;2,319;0,2;2,76;6,401;6,401;1,28;;1;0
+IV157;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;4,702;0,2;2,76;12,976;12,976;2,595;;1;0
+IV158;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;6,126;0,2;2,76;16,908;16,908;3,382;;1;0
+IV159;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;7,932;0,2;2,76;21,893;21,893;4,379;;1;0
+IV160;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;6,327;0,2;2,76;17,462;17,462;3,492;;1;0
+IV161;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;0,55;0,2;2,76;1,519;1,519;0,304;;1;0
+IV162;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;5,503;0,2;2,76;15,189;15,189;3,038;;1;0
+IV163;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;1,766;0,2;2,76;4,874;4,874;0,975;;1;0
+IV164;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;0,999;0,2;2,76;2,758;2,758;0,552;;1;0
+IV165;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;4,279;0,2;2,76;11,81;11,81;2,362;;1;0
+IV166;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;4,279;0,2;2,76;11,81;11,81;2,362;;1;0
+IV167;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;7,311;0,2;2,76;20,179;20,179;4,036;;1;0
+IV168;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;6,012;0,2;2,76;16,592;16,592;3,318;;1;0
+IV169;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;6,012;0,2;2,76;16,592;16,592;3,318;;1;0
+IV170;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;5,834;0,2;2,76;16,101;16,101;3,22;;1;0
+IV171;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;5,831;0,2;2,76;16,093;16,093;3,219;;1;0
+IV172;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;6,023;0,2;2,76;16,623;16,623;3,325;;1;0
+IV173;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;6,023;0,2;2,76;16,623;16,623;3,325;;1;0
+IV174;Innervägg;Gråvägg 250–340 (kontrollera);Plan 13;Hus 8;31,86;4,33;0,25;2,76;11,95;11,95;2,987;;1;0
+IV175;Innervägg;Gråvägg 250–340 (kontrollera);Plan 13;Hus 8;31,86;4,33;0,25;2,76;11,95;11,95;2,987;;1;0
+BK020;Balkong;Balkongplatta prefab;Plan 13;Hus 8;31,66;4,5;1,59;0,2;7,153;7,153;1,431;utkragande, läst ur plan;1;0
+BK021;Balkong;Balkongplatta prefab;Plan 13;Hus 8;31,66;3,0;1,591;0,2;4,769;4,769;0,954;utkragande, läst ur plan;1;0
+BK022;Balkong;Balkongplatta prefab;Plan 13;Hus 8;31,66;3,0;1,59;0,2;4,761;4,761;0,952;utkragande, läst ur plan;1;0
+BK023;Balkong;Balkongplatta prefab;Plan 13;Hus 8;31,66;2,999;1,591;0,2;4,765;4,765;0,953;utkragande, läst ur plan;1;0
+BK024;Balkong;Balkongplatta prefab;Plan 13;Hus 8;31,66;2,999;1,59;0,2;4,762;4,762;0,952;utkragande, läst ur plan;1;0
+BK025;Balkong;Loggiaplatta/indragen balkong;Plan 13;Hus 8;31,66;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+YV198;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV199;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV200;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV201;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV202;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV203;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV204;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;5,053;0,45;3,03;15,31;11,248;1,687;öppningar ~2.0 m × 2.0 m;1;0
+YV205;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;5,053;0,45;3,03;15,31;11,248;1,687;öppningar ~2.0 m × 2.0 m;1;0
+YV206;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;5,053;0,45;3,03;15,31;11,248;1,687;öppningar ~2.0 m × 2.0 m;1;0
+YV207;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV208;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV209;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV210;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV211;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV212;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV213;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;5,053;0,45;3,03;15,31;13,991;2,099;öppningar ~0.7 m × 2.0 m;1;0
+YV214;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;5,053;0,45;3,03;15,31;13,991;2,099;öppningar ~0.7 m × 2.0 m;1;0
+YV215;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;5,053;0,45;3,03;15,31;13,991;2,099;öppningar ~0.7 m × 2.0 m;1;0
+IV176;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;2,999;0,2;2,76;8,276;8,276;1,655;;1;0
+IV177;Innervägg;Gråvägg 250–340 (kontrollera);Plan 13;Hus 7;31,86;0,622;0,32;2,76;1,717;1,717;0,549;;1;0
+IV178;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;0,716;0,2;2,76;1,976;1,976;0,395;;1;0
+IV179;Innervägg;Gråvägg 250–340 (kontrollera);Plan 13;Hus 7;31,86;0,974;0,33;2,76;2,687;2,687;0,887;;1;0
+IV180;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV181;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;0,55;0,2;2,76;1,519;1,519;0,304;;1;0
+IV182;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,085;0,2;2,76;16,796;16,796;3,359;;1;0
+IV183;Innervägg;Gråvägg 250–340 (kontrollera);Plan 13;Hus 7;31,86;0,531;0,3;2,76;1,466;1,466;0,44;;1;0
+IV184;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV185;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;4,153;0,2;2,76;11,462;11,462;2,292;;1;0
+IV186;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;2,76;0,2;2,76;7,618;7,618;1,524;;1;0
+IV187;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV188;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;3,399;0,2;2,76;9,382;9,382;1,876;;1;0
+IV189;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV190;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,128;0,2;2,76;16,913;16,913;3,383;;1;0
+IV191;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;0,55;0,2;2,76;1,519;1,519;0,304;;1;0
+IV192;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;2,479;0,2;2,76;6,841;6,841;1,368;;1;0
+IV193;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;4,201;0,2;2,76;11,596;11,596;2,319;;1;0
+IV194;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;5,926;0,2;2,76;16,355;16,355;3,271;;1;0
+IV195;Innervägg;Gråvägg 250–340 (kontrollera);Plan 13;Hus 7;31,86;0,959;0,34;2,76;2,646;2,646;0,899;;1;0
+IV196;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;0,902;0,2;2,76;2,489;2,489;0,498;;1;0
+IV197;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,009;0,2;2,76;16,583;16,583;3,317;;1;0
+IV198;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,009;0,2;2,76;16,583;16,583;3,317;;1;0
+IV199;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,009;0,2;2,76;16,583;16,583;3,317;;1;0
+IV200;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,02;0,2;2,76;16,615;16,615;3,323;;1;0
+IV201;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,02;0,2;2,76;16,615;16,615;3,323;;1;0
+IV202;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,02;0,2;2,76;16,615;16,615;3,323;;1;0
+IV203;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;0,531;0,2;2,76;1,466;1,466;0,293;;1;0
+IV204;Innervägg;Gråvägg 250–340 (kontrollera);Plan 13;Hus 7;31,86;6,699;0,25;2,76;18,49;18,49;4,622;;1;0
+IV205;Innervägg;Gråvägg 250–340 (kontrollera);Plan 13;Hus 7;31,86;5,188;0,25;2,76;14,319;14,319;3,58;;1;0
+IV206;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,465;0,2;2,76;17,844;17,844;3,569;;1;0
+IV207;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,465;0,2;2,76;17,844;17,844;3,569;;1;0
+IV208;Innervägg;Gråvägg 250–340 (kontrollera);Plan 13;Hus 7;31,86;0,584;0,28;2,76;1,612;1,612;0,451;;1;0
+BK026;Balkong;Balkongplatta prefab;Plan 13;Hus 7;31,66;2,4;1,59;0,2;3,816;3,816;0,763;utkragande, läst ur plan;1;0
+BK027;Balkong;Balkongplatta prefab;Plan 13;Hus 7;31,66;2,4;1,59;0,2;3,81;3,81;0,762;utkragande, läst ur plan;1;0
+BK028;Balkong;Balkongplatta prefab;Plan 13;Hus 7;31,66;2,4;1,59;0,2;3,81;3,81;0,762;utkragande, läst ur plan;1;0
+BK029;Balkong;Balkongplatta prefab;Plan 13;Hus 7;31,66;2,398;1,59;0,2;3,807;3,807;0,761;utkragande, läst ur plan;1;0
+BK030;Balkong;Balkongplatta prefab;Plan 13;Hus 7;31,66;2,4;1,59;0,2;3,81;3,81;0,762;utkragande, läst ur plan;1;0
+BK031;Balkong;Balkongplatta prefab;Plan 13;Hus 7;31,66;2,4;1,59;0,2;3,816;3,816;0,763;utkragande, läst ur plan;1;0
+BK032;Balkong;Loggiaplatta/indragen balkong;Plan 13;Hus 7;31,66;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+BK033;Balkong;Loggiaplatta/indragen balkong;Plan 13;Hus 7;31,66;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+BK034;Balkong;Loggiaplatta/indragen balkong;Plan 13;Hus 7;31,66;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+YV216;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;6,933;0,45;3,03;21,006;18,933;2,84;öppningar ~1.0 m × 2.0 m;1;0
+YV217;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;6,933;0,45;3,03;21,006;18,933;2,84;öppningar ~1.0 m × 2.0 m;1;0
+YV218;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;6,933;0,45;3,03;21,006;18,933;2,84;öppningar ~1.0 m × 2.0 m;1;0
+YV219;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;5,96;0,45;3,03;18,058;16,822;2,523;öppningar ~0.6 m × 2.0 m;1;0
+YV220;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;5,96;0,45;3,03;18,058;16,822;2,523;öppningar ~0.6 m × 2.0 m;1;0
+YV221;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;5,96;0,45;3,03;18,058;16,822;2,523;öppningar ~0.6 m × 2.0 m;1;0
+YV222;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;5,96;0,45;3,03;18,058;16,822;2,523;öppningar ~0.6 m × 2.0 m;1;0
+YV223;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;5,96;0,45;3,03;18,058;16,822;2,523;öppningar ~0.6 m × 2.0 m;1;0
+YV224;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;5,054;0,45;3,03;15,312;14,339;2,151;öppningar ~0.5 m × 2.0 m;1;0
+YV225;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;5,054;0,45;3,03;15,312;14,339;2,151;öppningar ~0.5 m × 2.0 m;1;0
+YV226;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;5,054;0,45;3,03;15,312;14,339;2,151;öppningar ~0.5 m × 2.0 m;1;0
+YV227;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;6,837;0,45;3,03;20,715;18,769;2,815;öppningar ~1.0 m × 2.0 m;1;0
+YV228;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;6,837;0,45;3,03;20,715;18,769;2,815;öppningar ~1.0 m × 2.0 m;1;0
+YV229;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;6,837;0,45;3,03;20,715;18,769;2,815;öppningar ~1.0 m × 2.0 m;1;0
+YV230;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;5,754;0,45;3,03;17,435;15,976;2,396;öppningar ~0.7 m × 2.0 m;1;0
+YV231;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;5,754;0,45;3,03;17,435;15,976;2,396;öppningar ~0.7 m × 2.0 m;1;0
+YV232;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;5,053;0,45;3,03;15,31;14,21;2,131;öppningar ~0.6 m × 2.0 m;1;0
+YV233;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;5,053;0,45;3,03;15,31;14,21;2,131;öppningar ~0.6 m × 2.0 m;1;0
+YV234;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;5,053;0,45;3,03;15,31;14,21;2,131;öppningar ~0.6 m × 2.0 m;1;0
+IV209;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;5,257;0,2;2,76;14,508;14,508;2,902;;1;0
+IV210;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;1,822;0,2;2,76;5,028;5,028;1,006;;1;0
+IV211;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;6,326;0,2;2,76;17,46;17,46;3,492;;1;0
+IV212;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;0,512;0,2;2,76;1,412;1,412;0,282;;1;0
+IV213;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;2,319;0,2;2,76;6,401;6,401;1,28;;1;0
+IV214;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;4,702;0,2;2,76;12,976;12,976;2,595;;1;0
+IV215;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;6,126;0,2;2,76;16,908;16,908;3,382;;1;0
+IV216;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;7,932;0,2;2,76;21,893;21,893;4,379;;1;0
+IV217;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;6,327;0,2;2,76;17,462;17,462;3,492;;1;0
+IV218;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;0,55;0,2;2,76;1,519;1,519;0,304;;1;0
+IV219;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;5,503;0,2;2,76;15,189;15,189;3,038;;1;0
+IV220;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;1,766;0,2;2,76;4,874;4,874;0,975;;1;0
+IV221;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;0,999;0,2;2,76;2,758;2,758;0,552;;1;0
+IV222;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;4,279;0,2;2,76;11,81;11,81;2,362;;1;0
+IV223;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;4,279;0,2;2,76;11,81;11,81;2,362;;1;0
+IV224;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;7,311;0,2;2,76;20,179;20,179;4,036;;1;0
+IV225;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;6,012;0,2;2,76;16,592;16,592;3,318;;1;0
+IV226;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;6,012;0,2;2,76;16,592;16,592;3,318;;1;0
+IV227;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;5,834;0,2;2,76;16,101;16,101;3,22;;1;0
+IV228;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;5,831;0,2;2,76;16,093;16,093;3,219;;1;0
+IV229;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;6,023;0,2;2,76;16,623;16,623;3,325;;1;0
+IV230;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;6,023;0,2;2,76;16,623;16,623;3,325;;1;0
+IV231;Innervägg;Gråvägg 250–340 (kontrollera);Plan 14;Hus 8;34,89;4,33;0,25;2,76;11,95;11,95;2,987;;1;0
+IV232;Innervägg;Gråvägg 250–340 (kontrollera);Plan 14;Hus 8;34,89;4,33;0,25;2,76;11,95;11,95;2,987;;1;0
+BK035;Balkong;Balkongplatta prefab;Plan 14;Hus 8;34,69;4,5;1,59;0,2;7,153;7,153;1,431;utkragande, läst ur plan;1;0
+BK036;Balkong;Balkongplatta prefab;Plan 14;Hus 8;34,69;3,0;1,591;0,2;4,769;4,769;0,954;utkragande, läst ur plan;1;0
+BK037;Balkong;Balkongplatta prefab;Plan 14;Hus 8;34,69;3,0;1,59;0,2;4,761;4,761;0,952;utkragande, läst ur plan;1;0
+BK038;Balkong;Balkongplatta prefab;Plan 14;Hus 8;34,69;2,999;1,591;0,2;4,765;4,765;0,953;utkragande, läst ur plan;1;0
+BK039;Balkong;Balkongplatta prefab;Plan 14;Hus 8;34,69;2,999;1,59;0,2;4,762;4,762;0,952;utkragande, läst ur plan;1;0
+BK040;Balkong;Loggiaplatta/indragen balkong;Plan 14;Hus 8;34,69;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+YV235;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV236;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV237;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV238;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV239;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV240;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV241;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;5,053;0,45;3,03;15,31;11,248;1,687;öppningar ~2.0 m × 2.0 m;1;0
+YV242;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;5,053;0,45;3,03;15,31;11,248;1,687;öppningar ~2.0 m × 2.0 m;1;0
+YV243;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;5,053;0,45;3,03;15,31;11,248;1,687;öppningar ~2.0 m × 2.0 m;1;0
+YV244;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV245;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV246;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV247;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV248;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV249;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV250;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;5,053;0,45;3,03;15,31;13,991;2,099;öppningar ~0.7 m × 2.0 m;1;0
+YV251;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;5,053;0,45;3,03;15,31;13,991;2,099;öppningar ~0.7 m × 2.0 m;1;0
+YV252;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;5,053;0,45;3,03;15,31;13,991;2,099;öppningar ~0.7 m × 2.0 m;1;0
+IV233;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;2,999;0,2;2,76;8,276;8,276;1,655;;1;0
+IV234;Innervägg;Gråvägg 250–340 (kontrollera);Plan 14;Hus 7;34,89;0,622;0,32;2,76;1,717;1,717;0,549;;1;0
+IV235;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;0,716;0,2;2,76;1,976;1,976;0,395;;1;0
+IV236;Innervägg;Gråvägg 250–340 (kontrollera);Plan 14;Hus 7;34,89;0,974;0,33;2,76;2,687;2,687;0,887;;1;0
+IV237;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV238;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;0,55;0,2;2,76;1,519;1,519;0,304;;1;0
+IV239;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,085;0,2;2,76;16,796;16,796;3,359;;1;0
+IV240;Innervägg;Gråvägg 250–340 (kontrollera);Plan 14;Hus 7;34,89;0,531;0,3;2,76;1,466;1,466;0,44;;1;0
+IV241;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV242;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;4,153;0,2;2,76;11,462;11,462;2,292;;1;0
+IV243;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;2,76;0,2;2,76;7,618;7,618;1,524;;1;0
+IV244;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV245;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;3,399;0,2;2,76;9,382;9,382;1,876;;1;0
+IV246;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV247;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,128;0,2;2,76;16,913;16,913;3,383;;1;0
+IV248;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;0,55;0,2;2,76;1,519;1,519;0,304;;1;0
+IV249;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;2,479;0,2;2,76;6,841;6,841;1,368;;1;0
+IV250;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;4,201;0,2;2,76;11,596;11,596;2,319;;1;0
+IV251;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;5,926;0,2;2,76;16,355;16,355;3,271;;1;0
+IV252;Innervägg;Gråvägg 250–340 (kontrollera);Plan 14;Hus 7;34,89;0,959;0,34;2,76;2,646;2,646;0,899;;1;0
+IV253;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;0,902;0,2;2,76;2,489;2,489;0,498;;1;0
+IV254;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,009;0,2;2,76;16,583;16,583;3,317;;1;0
+IV255;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,009;0,2;2,76;16,583;16,583;3,317;;1;0
+IV256;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,009;0,2;2,76;16,583;16,583;3,317;;1;0
+IV257;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,02;0,2;2,76;16,615;16,615;3,323;;1;0
+IV258;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,02;0,2;2,76;16,615;16,615;3,323;;1;0
+IV259;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,02;0,2;2,76;16,615;16,615;3,323;;1;0
+IV260;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;0,531;0,2;2,76;1,466;1,466;0,293;;1;0
+IV261;Innervägg;Gråvägg 250–340 (kontrollera);Plan 14;Hus 7;34,89;6,699;0,25;2,76;18,49;18,49;4,622;;1;0
+IV262;Innervägg;Gråvägg 250–340 (kontrollera);Plan 14;Hus 7;34,89;5,188;0,25;2,76;14,319;14,319;3,58;;1;0
+IV263;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,465;0,2;2,76;17,844;17,844;3,569;;1;0
+IV264;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,465;0,2;2,76;17,844;17,844;3,569;;1;0
+IV265;Innervägg;Gråvägg 250–340 (kontrollera);Plan 14;Hus 7;34,89;0,584;0,28;2,76;1,612;1,612;0,451;;1;0
+BK041;Balkong;Balkongplatta prefab;Plan 14;Hus 7;34,69;2,4;1,59;0,2;3,816;3,816;0,763;utkragande, läst ur plan;1;0
+BK042;Balkong;Balkongplatta prefab;Plan 14;Hus 7;34,69;2,4;1,59;0,2;3,81;3,81;0,762;utkragande, läst ur plan;1;0
+BK043;Balkong;Balkongplatta prefab;Plan 14;Hus 7;34,69;2,4;1,59;0,2;3,81;3,81;0,762;utkragande, läst ur plan;1;0
+BK044;Balkong;Balkongplatta prefab;Plan 14;Hus 7;34,69;2,398;1,59;0,2;3,807;3,807;0,761;utkragande, läst ur plan;1;0
+BK045;Balkong;Balkongplatta prefab;Plan 14;Hus 7;34,69;2,4;1,59;0,2;3,81;3,81;0,762;utkragande, läst ur plan;1;0
+BK046;Balkong;Balkongplatta prefab;Plan 14;Hus 7;34,69;2,4;1,59;0,2;3,816;3,816;0,763;utkragande, läst ur plan;1;0
+BK047;Balkong;Loggiaplatta/indragen balkong;Plan 14;Hus 7;34,69;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+BK048;Balkong;Loggiaplatta/indragen balkong;Plan 14;Hus 7;34,69;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+BK049;Balkong;Loggiaplatta/indragen balkong;Plan 14;Hus 7;34,69;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+YV253;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;6,933;0,45;3,03;21,006;18,933;2,84;öppningar ~1.0 m × 2.0 m;1;0
+YV254;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;6,933;0,45;3,03;21,006;18,933;2,84;öppningar ~1.0 m × 2.0 m;1;0
+YV255;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;6,933;0,45;3,03;21,006;18,933;2,84;öppningar ~1.0 m × 2.0 m;1;0
+YV256;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;5,96;0,45;3,03;18,058;16,822;2,523;öppningar ~0.6 m × 2.0 m;1;0
+YV257;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;5,96;0,45;3,03;18,058;16,822;2,523;öppningar ~0.6 m × 2.0 m;1;0
+YV258;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;5,96;0,45;3,03;18,058;16,822;2,523;öppningar ~0.6 m × 2.0 m;1;0
+YV259;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;5,96;0,45;3,03;18,058;16,822;2,523;öppningar ~0.6 m × 2.0 m;1;0
+YV260;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;5,96;0,45;3,03;18,058;16,822;2,523;öppningar ~0.6 m × 2.0 m;1;0
+YV261;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;5,054;0,45;3,03;15,312;14,339;2,151;öppningar ~0.5 m × 2.0 m;1;0
+YV262;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;5,054;0,45;3,03;15,312;14,339;2,151;öppningar ~0.5 m × 2.0 m;1;0
+YV263;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;5,054;0,45;3,03;15,312;14,339;2,151;öppningar ~0.5 m × 2.0 m;1;0
+YV264;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;6,837;0,45;3,03;20,715;18,769;2,815;öppningar ~1.0 m × 2.0 m;1;0
+YV265;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;6,837;0,45;3,03;20,715;18,769;2,815;öppningar ~1.0 m × 2.0 m;1;0
+YV266;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;6,837;0,45;3,03;20,715;18,769;2,815;öppningar ~1.0 m × 2.0 m;1;0
+YV267;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;5,754;0,45;3,03;17,435;15,976;2,396;öppningar ~0.7 m × 2.0 m;1;0
+YV268;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;5,754;0,45;3,03;17,435;15,976;2,396;öppningar ~0.7 m × 2.0 m;1;0
+YV269;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;5,053;0,45;3,03;15,31;14,21;2,131;öppningar ~0.6 m × 2.0 m;1;0
+YV270;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;5,053;0,45;3,03;15,31;14,21;2,131;öppningar ~0.6 m × 2.0 m;1;0
+YV271;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;5,053;0,45;3,03;15,31;14,21;2,131;öppningar ~0.6 m × 2.0 m;1;0
+IV266;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;5,257;0,2;2,76;14,508;14,508;2,902;;1;0
+IV267;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;1,822;0,2;2,76;5,028;5,028;1,006;;1;0
+IV268;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;6,326;0,2;2,76;17,46;17,46;3,492;;1;0
+IV269;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;0,512;0,2;2,76;1,412;1,412;0,282;;1;0
+IV270;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;2,319;0,2;2,76;6,401;6,401;1,28;;1;0
+IV271;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;4,702;0,2;2,76;12,976;12,976;2,595;;1;0
+IV272;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;6,127;0,2;2,76;16,91;16,91;3,382;;1;0
+IV273;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;7,932;0,2;2,76;21,893;21,893;4,379;;1;0
+IV274;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;6,327;0,2;2,76;17,462;17,462;3,492;;1;0
+IV275;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;0,55;0,2;2,76;1,519;1,519;0,304;;1;0
+IV276;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;5,503;0,2;2,76;15,189;15,189;3,038;;1;0
+IV277;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;1,766;0,2;2,76;4,874;4,874;0,975;;1;0
+IV278;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;0,999;0,2;2,76;2,758;2,758;0,552;;1;0
+IV279;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;5,764;0,2;2,76;15,907;15,907;3,181;;1;0
+IV280;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;5,764;0,2;2,76;15,907;15,907;3,181;;1;0
+IV281;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;5,799;0,2;2,76;16,005;16,005;3,201;;1;0
+IV282;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;6,012;0,2;2,76;16,592;16,592;3,318;;1;0
+IV283;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;6,012;0,2;2,76;16,592;16,592;3,318;;1;0
+IV284;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;5,834;0,2;2,76;16,101;16,101;3,22;;1;0
+IV285;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;5,831;0,2;2,76;16,093;16,093;3,219;;1;0
+IV286;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;6,023;0,2;2,76;16,623;16,623;3,325;;1;0
+IV287;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;6,023;0,2;2,76;16,623;16,623;3,325;;1;0
+IV288;Innervägg;Gråvägg 250–340 (kontrollera);Plan 15;Hus 8;37,92;4,33;0,25;2,76;11,95;11,95;2,987;;1;0
+IV289;Innervägg;Gråvägg 250–340 (kontrollera);Plan 15;Hus 8;37,92;4,33;0,25;2,76;11,95;11,95;2,987;;1;0
+BK050;Balkong;Balkongplatta prefab;Plan 15;Hus 8;37,72;4,5;1,59;0,2;7,153;7,153;1,431;utkragande, läst ur plan;1;0
+BK051;Balkong;Balkongplatta prefab;Plan 15;Hus 8;37,72;3,0;1,591;0,2;4,769;4,769;0,954;utkragande, läst ur plan;1;0
+BK052;Balkong;Balkongplatta prefab;Plan 15;Hus 8;37,72;3,0;1,59;0,2;4,761;4,761;0,952;utkragande, läst ur plan;1;0
+BK053;Balkong;Balkongplatta prefab;Plan 15;Hus 8;37,72;2,999;1,591;0,2;4,765;4,765;0,953;utkragande, läst ur plan;1;0
+BK054;Balkong;Balkongplatta prefab;Plan 15;Hus 8;37,72;2,999;1,59;0,2;4,762;4,762;0,952;utkragande, läst ur plan;1;0
+BK055;Balkong;Loggiaplatta/indragen balkong;Plan 15;Hus 8;37,72;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+YV272;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV273;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV274;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV275;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV276;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV277;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;6,883;0,45;3,03;20,855;18,421;2,763;öppningar ~1.2 m × 2.0 m;1;0
+YV278;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;5,053;0,45;3,03;15,31;11,248;1,687;öppningar ~2.0 m × 2.0 m;1;0
+YV279;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;5,053;0,45;3,03;15,31;11,248;1,687;öppningar ~2.0 m × 2.0 m;1;0
+YV280;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;5,053;0,45;3,03;15,31;11,248;1,687;öppningar ~2.0 m × 2.0 m;1;0
+YV281;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV282;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV283;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV284;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV285;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV286;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;6,883;0,45;3,03;20,855;13,652;2,048;öppningar ~3.6 m × 2.0 m;1;0
+YV287;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;5,053;0,45;3,03;15,31;13,991;2,099;öppningar ~0.7 m × 2.0 m;1;0
+YV288;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;5,053;0,45;3,03;15,31;13,991;2,099;öppningar ~0.7 m × 2.0 m;1;0
+YV289;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;5,053;0,45;3,03;15,31;13,991;2,099;öppningar ~0.7 m × 2.0 m;1;0
+IV290;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;2,999;0,2;2,76;8,276;8,276;1,655;;1;0
+IV291;Innervägg;Gråvägg 250–340 (kontrollera);Plan 15;Hus 7;37,92;0,622;0,32;2,76;1,717;1,717;0,549;;1;0
+IV292;Innervägg;Gråvägg 250–340 (kontrollera);Plan 15;Hus 7;37,92;0,807;0,29;2,76;2,228;2,228;0,646;;1;0
+IV293;Innervägg;Gråvägg 250–340 (kontrollera);Plan 15;Hus 7;37,92;0,651;0,31;2,76;1,797;1,797;0,557;;1;0
+IV294;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;0,706;0,2;2,76;1,948;1,948;0,39;;1;0
+IV295;Innervägg;Gråvägg 250–340 (kontrollera);Plan 15;Hus 7;37,92;0,974;0,33;2,76;2,687;2,687;0,887;;1;0
+IV296;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV297;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;0,55;0,2;2,76;1,519;1,519;0,304;;1;0
+IV298;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,085;0,2;2,76;16,796;16,796;3,359;;1;0
+IV299;Innervägg;Gråvägg 250–340 (kontrollera);Plan 15;Hus 7;37,92;0,531;0,3;2,76;1,466;1,466;0,44;;1;0
+IV300;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV301;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;1,143;0,2;2,76;3,155;3,155;0,631;;1;0
+IV302;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV303;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;4,352;0,2;2,76;12,011;12,011;2,402;;1;0
+IV304;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV305;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,128;0,2;2,76;16,913;16,913;3,383;;1;0
+IV306;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;0,55;0,2;2,76;1,519;1,519;0,304;;1;0
+IV307;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;3,647;0,2;2,76;10,066;10,066;2,013;;1;0
+IV308;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;4,201;0,2;2,76;11,596;11,596;2,319;;1;0
+IV309;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;5,926;0,2;2,76;16,355;16,355;3,271;;1;0
+IV310;Innervägg;Gråvägg 250–340 (kontrollera);Plan 15;Hus 7;37,92;0,959;0,34;2,76;2,646;2,646;0,899;;1;0
+IV311;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;1,685;0,2;2,76;4,65;4,65;0,93;;1;0
+IV312;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,009;0,2;2,76;16,583;16,583;3,317;;1;0
+IV313;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,009;0,2;2,76;16,583;16,583;3,317;;1;0
+IV314;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,009;0,2;2,76;16,583;16,583;3,317;;1;0
+IV315;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,02;0,2;2,76;16,615;16,615;3,323;;1;0
+IV316;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,02;0,2;2,76;16,615;16,615;3,323;;1;0
+IV317;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,02;0,2;2,76;16,615;16,615;3,323;;1;0
+IV318;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;0,531;0,2;2,76;1,466;1,466;0,293;;1;0
+IV319;Innervägg;Gråvägg 250–340 (kontrollera);Plan 15;Hus 7;37,92;6,699;0,25;2,76;18,49;18,49;4,622;;1;0
+IV320;Innervägg;Gråvägg 250–340 (kontrollera);Plan 15;Hus 7;37,92;5,3;0,25;2,76;14,628;14,628;3,657;;1;0
+IV321;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,409;0,2;2,76;17,69;17,69;3,538;;1;0
+IV322;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,409;0,2;2,76;17,69;17,69;3,538;;1;0
+IV323;Innervägg;Gråvägg 250–340 (kontrollera);Plan 15;Hus 7;37,92;0,584;0,28;2,76;1,612;1,612;0,451;;1;0
+BK056;Balkong;Balkongplatta prefab;Plan 15;Hus 7;37,72;2,4;1,59;0,2;3,816;3,816;0,763;utkragande, läst ur plan;1;0
+BK057;Balkong;Balkongplatta prefab;Plan 15;Hus 7;37,72;2,4;1,59;0,2;3,81;3,81;0,762;utkragande, läst ur plan;1;0
+BK058;Balkong;Balkongplatta prefab;Plan 15;Hus 7;37,72;2,4;1,59;0,2;3,81;3,81;0,762;utkragande, läst ur plan;1;0
+BK059;Balkong;Balkongplatta prefab;Plan 15;Hus 7;37,72;2,398;1,59;0,2;3,807;3,807;0,761;utkragande, läst ur plan;1;0
+BK060;Balkong;Balkongplatta prefab;Plan 15;Hus 7;37,72;2,4;1,59;0,2;3,81;3,81;0,762;utkragande, läst ur plan;1;0
+BK061;Balkong;Balkongplatta prefab;Plan 15;Hus 7;37,72;2,4;1,59;0,2;3,816;3,816;0,763;utkragande, läst ur plan;1;0
+BK062;Balkong;Loggiaplatta/indragen balkong;Plan 15;Hus 7;37,72;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+BK063;Balkong;Loggiaplatta/indragen balkong;Plan 15;Hus 7;37,72;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+BK064;Balkong;Loggiaplatta/indragen balkong;Plan 15;Hus 7;37,72;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+YV290;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;6,214;0,45;3,03;18,829;18,829;2,824;öppningar ~0.0 m × 2.0 m;1;0
+YV291;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;6,214;0,45;3,03;18,829;18,829;2,824;öppningar ~0.0 m × 2.0 m;1;0
+YV292;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;6,214;0,45;3,03;18,829;18,829;2,824;öppningar ~0.0 m × 2.0 m;1;0
+YV293;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;6,214;0,45;3,03;18,829;18,829;2,824;öppningar ~0.0 m × 2.0 m;1;0
+YV294;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;6,214;0,45;3,03;18,829;18,829;2,824;öppningar ~0.0 m × 2.0 m;1;0
+YV295;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;6,33;0,45;3,03;19,181;19,181;2,877;öppningar ~0.0 m × 2.0 m;1;0
+YV296;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;6,33;0,45;3,03;19,181;19,181;2,877;öppningar ~0.0 m × 2.0 m;1;0
+YV297;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;6,837;0,45;3,03;20,715;18,769;2,815;öppningar ~1.0 m × 2.0 m;1;0
+YV298;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;6,837;0,45;3,03;20,715;18,769;2,815;öppningar ~1.0 m × 2.0 m;1;0
+YV299;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;6,837;0,45;3,03;20,715;18,769;2,815;öppningar ~1.0 m × 2.0 m;1;0
+YV300;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;4,504;0,45;3,03;13,647;12,189;1,828;öppningar ~0.7 m × 2.0 m;1;0
+YV301;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;4,504;0,45;3,03;13,647;12,189;1,828;öppningar ~0.7 m × 2.0 m;1;0
+YV302;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;5,053;0,45;3,03;15,31;15,31;2,297;öppningar ~0.0 m × 2.0 m;1;0
+YV303;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;5,053;0,45;3,03;15,31;15,31;2,297;öppningar ~0.0 m × 2.0 m;1;0
+YV304;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;5,053;0,45;3,03;15,31;15,31;2,297;öppningar ~0.0 m × 2.0 m;1;0
+YV305;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;4,592;0,45;3,03;13,913;13,913;2,087;öppningar ~0.0 m × 2.0 m;1;0
+YV306;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;1,321;0,45;3,03;4,001;1,36;0,204;öppningar ~1.3 m × 2.0 m;1;0
+YV307;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;4,694;0,45;3,03;14,222;12,764;1,915;öppningar ~0.7 m × 2.0 m;1;0
+YV308;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;4,694;0,45;3,03;14,222;12,764;1,915;öppningar ~0.7 m × 2.0 m;1;0
+IV324;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;3,008;0,2;2,76;8,301;8,301;1,66;;1;0
+IV325;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;3,825;0,2;2,76;10,556;10,556;2,111;;1;0
+IV326;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;0,512;0,2;2,76;1,412;1,412;0,282;;1;0
+IV327;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;2,421;0,2;2,76;6,682;6,682;1,336;;1;0
+IV328;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;0,929;0,2;2,76;2,563;2,563;0,513;;1;0
+IV329;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;3,399;0,2;2,76;9,382;9,382;1,876;;1;0
+IV330;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;1,097;0,2;2,76;3,027;3,027;0,605;;1;0
+IV331;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;3,626;0,2;2,76;10,007;10,007;2,001;;1;0
+IV332;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;6,127;0,2;2,76;16,912;16,912;3,382;;1;0
+IV333;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;5,438;0,2;2,76;15,008;15,008;3,002;;1;0
+IV334;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;6,327;0,2;2,76;17,462;17,462;3,492;;1;0
+IV335;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;0,55;0,2;2,76;1,519;1,519;0,304;;1;0
+IV336;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;0,612;0,2;2,76;1,688;1,688;0,338;;1;0
+IV337;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;1,122;0,2;2,76;3,096;3,096;0,619;;1;0
+IV338;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;2,357;0,2;2,76;6,504;6,504;1,301;;1;0
+IV339;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;1,766;0,2;2,76;4,874;4,874;0,975;;1;0
+IV340;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;0,999;0,2;2,76;2,758;2,758;0,552;;1;0
+IV341;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;7,096;0,2;2,76;19,585;19,585;3,917;;1;0
+IV342;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;7,096;0,2;2,76;19,585;19,585;3,917;;1;0
+IV343;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;6,122;0,2;2,76;16,896;16,896;3,379;;1;0
+IV344;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;4,648;0,2;2,76;12,828;12,828;2,566;;1;0
+IV345;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;4,648;0,2;2,76;12,828;12,828;2,566;;1;0
+IV346;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;1,76;0,2;2,76;4,857;4,857;0,971;;1;0
+IV347;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;3,431;0,2;2,76;9,469;9,469;1,894;;1;0
+IV348;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;5,796;0,2;2,76;15,996;15,996;3,199;;1;0
+IV349;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;4,773;0,2;2,76;13,174;13,174;2,635;;1;0
+IV350;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;4,773;0,2;2,76;13,174;13,174;2,635;;1;0
+IV351;Innervägg;Gråvägg 250–340 (kontrollera);Plan 16;Hus 8;40,95;4,397;0,25;2,76;12,137;12,137;3,034;;1;0
+IV352;Innervägg;Gråvägg 250–340 (kontrollera);Plan 16;Hus 8;40,95;4,397;0,25;2,76;12,137;12,137;3,034;;1;0
+BK065;Balkong;Balkongplatta prefab;Plan 16;Hus 8;40,75;4,5;1,59;0,2;7,112;7,112;1,422;utkragande, läst ur plan;1;0
+BK066;Balkong;Balkongplatta prefab;Plan 16;Hus 8;40,75;3,0;1,59;0,2;4,761;4,761;0,952;utkragande, läst ur plan;1;0
+BK067;Balkong;Balkongplatta prefab;Plan 16;Hus 8;40,75;2,999;1,591;0,2;4,765;4,765;0,953;utkragande, läst ur plan;1;0
+BK068;Balkong;Balkongplatta prefab;Plan 16;Hus 8;40,75;2,999;1,59;0,2;4,763;4,763;0,953;utkragande, läst ur plan;1;0
+BK069;Balkong;Loggiaplatta/indragen balkong;Plan 16;Hus 8;40,75;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+BK070;Balkong;Loggiaplatta/indragen balkong;Plan 16;Hus 8;40,75;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+BK071;Balkong;Loggiaplatta/indragen balkong;Plan 16;Hus 8;40,75;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+BK072;Balkong;Loggiaplatta/indragen balkong;Plan 16;Hus 8;40,75;0,0;0,0;0,2;5,0;5,0;1,0;manuellt räknad i plan (inglasad loggia);1;0
+BJ001;Bjälklag;Plattbärlag 50+350;Plan 10;Podium;21,05;0,0;0,0;0,4;95,774;95,774;38,31;8 st plattbärlag à 2.4 m (uppskattat ur fält mellan bärlinjer);1;8
+BJ002;Bjälklag;Plattbärlag 50+220;Plan 12;Hus 8;28,56;0,0;0,0;0,27;568,387;568,387;153,465;"39 st plattbärlag à 2.4 m (uppskattat ur fält mellan bärlinjer); 62 m² med spann > 8.0 m (överväg HDF eller balkar)";1;39
+BJ003;Bjälklag;Plattbärlag 50+220;Plan 12;Hus 7;28,56;0,0;0,0;0,27;553,474;553,474;149,438;43 st plattbärlag à 2.4 m (uppskattat ur fält mellan bärlinjer);1;43
+BJ004;Bjälklag;Plattbärlag 50+220;Plan 13;Hus 8;31,59;0,0;0,0;0,27;556,763;556,763;150,326;40 st plattbärlag à 2.4 m (uppskattat ur fält mellan bärlinjer);1;40
+BJ005;Bjälklag;Plattbärlag 50+220;Plan 13;Hus 7;31,59;0,0;0,0;0,27;553,235;553,235;149,374;39 st plattbärlag à 2.4 m (uppskattat ur fält mellan bärlinjer);1;39
+BJ006;Bjälklag;Plattbärlag 50+220;Plan 14;Hus 8;34,62;0,0;0,0;0,27;556,763;556,763;150,326;40 st plattbärlag à 2.4 m (uppskattat ur fält mellan bärlinjer);1;40
+BJ007;Bjälklag;Plattbärlag 50+220;Plan 14;Hus 7;34,62;0,0;0,0;0,27;553,235;553,235;149,374;39 st plattbärlag à 2.4 m (uppskattat ur fält mellan bärlinjer);1;39
+BJ008;Bjälklag;Plattbärlag 50+220;Plan 15;Hus 8;37,65;0,0;0,0;0,27;556,763;556,763;150,326;40 st plattbärlag à 2.4 m (uppskattat ur fält mellan bärlinjer);1;40
+BJ009;Bjälklag;Plattbärlag 50+220;Plan 15;Hus 7;37,65;0,0;0,0;0,27;553,235;553,235;149,374;39 st plattbärlag à 2.4 m (uppskattat ur fält mellan bärlinjer);1;39
+BJ010;Bjälklag;Plattbärlag 50+220;Plan 16;Hus 8;40,68;0,0;0,0;0,27;556,523;556,523;150,261;40 st plattbärlag à 2.4 m (uppskattat ur fält mellan bärlinjer);1;40
+BJ011;Bjälklag;Plattbärlag 50+350;Plan 11;Podium;25,4;0,0;0,0;0,4;1623,973;1623,973;649,589;"130 st plattbärlag à 2.4 m (uppskattat ur fält mellan bärlinjer); 370 m² med spann > 8.0 m (överväg HDF eller balkar)";1;130
+BJ012;Bjälklag;Plattbärlag 50+220;Tak Hus 8;Hus 8;43,71;0,0;0,0;0,27;448,637;448,637;121,132;38 st plattbärlag à 2.4 m (uppskattat ur fält mellan bärlinjer);1;38
+BJ013;Bjälklag;Plattbärlag 50+220;Tak Hus 7;Hus 7;40,68;0,0;0,0;0,27;553,215;553,215;149,368;41 st plattbärlag à 2.4 m (uppskattat ur fält mellan bärlinjer);1;41
+BA001;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 8;24,9;5,657;0,4;0,5;0,0;0,0;1,131;"bär innervägg plan 11; max fritt spann 3.2 m";1;0
+BA002;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 8;24,9;5,953;0,4;0,5;0,0;0,0;1,191;"bär innervägg plan 11; max fritt spann 5.6 m";1;0
+BA003;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 8;24,9;1,669;0,4;0,5;0,0;0,0;0,334;"bär innervägg plan 11; max fritt spann 1.3 m";1;0
+BA004;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 8;24,9;2,411;0,4;0,5;0,0;0,0;0,482;"bär innervägg plan 11; max fritt spann 2.0 m";1;0
+BA005;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 8;24,9;6,119;0,4;0,5;0,0;0,0;1,224;"bär innervägg plan 11; max fritt spann 4.3 m";1;0
+BA006;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 8;24,9;3,87;0,4;0,5;0,0;0,0;0,774;"bär innervägg plan 11; max fritt spann 3.5 m";1;0
+BA007;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 8;24,9;5,952;0,4;0,5;0,0;0,0;1,19;"bär innervägg plan 11; max fritt spann 5.6 m";1;0
+BA008;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 8;24,9;5,683;0,4;0,5;0,0;0,0;1,137;"bär innervägg plan 11; max fritt spann 3.8 m";1;0
+BA009;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 8;24,9;1,158;0,4;0,5;0,0;0,0;0,232;"bär innervägg plan 11; max fritt spann 0.8 m";1;0
+BA010;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 8;24,9;1,41;0,4;0,5;0,0;0,0;0,282;"bär innervägg plan 11; max fritt spann 1.0 m";1;0
+BA011;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 8;24,9;3,546;0,4;0,5;0,0;0,0;0,709;"bär innervägg plan 11; max fritt spann 3.1 m";1;0
+BA012;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 8;24,9;2,05;0,4;0,5;0,0;0,0;0,41;"bär innervägg plan 11; max fritt spann 1.6 m";1;0
+BA013;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 8;24,9;5,027;0,4;0,5;0,0;0,0;1,005;"bär innervägg plan 11; max fritt spann 2.0 m";1;0
+BA014;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 8;24,9;8,592;0,4;0,5;0,0;0,0;1,718;"bär innervägg plan 11; max fritt spann 4.0 m";1;0
+BA015;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 8;24,9;2,051;0,4;0,5;0,0;0,0;0,41;"bär innervägg plan 11; max fritt spann 1.7 m";1;0
+BA016;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 8;24,9;5,219;0,4;0,5;0,0;0,0;1,044;"bär innervägg plan 11; max fritt spann 3.5 m";1;0
+BA017;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 8;24,9;1,198;0,4;0,5;0,0;0,0;0,24;"bär innervägg plan 11; max fritt spann 0.8 m";1;0
+BA018;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 8;24,9;5,052;0,4;0,5;0,0;0,0;1,01;"bär innervägg plan 11; max fritt spann 3.0 m";1;0
+BA019;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 8;24,9;5,052;0,4;0,5;0,0;0,0;1,01;"bär innervägg plan 11; max fritt spann 3.0 m";1;0
+BA020;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 8;24,9;8,665;0,4;0,5;0,0;0,0;1,733;"bär innervägg plan 11; max fritt spann 4.0 m";1;0
+BA021;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 7;24,9;1,437;0,4;0,5;0,0;0,0;0,287;"bär innervägg plan 11; max fritt spann 1.0 m";1;0
+BA022;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 7;24,9;3,134;0,4;0,5;0,0;0,0;0,627;"bär innervägg plan 11; max fritt spann 1.6 m";1;0
+BA023;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 7;24,9;1,374;0,4;0,5;0,0;0,0;0,275;"bär innervägg plan 11; max fritt spann 1.0 m";1;0
+BA024;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 7;24,9;5,904;0,4;0,5;0,0;0,0;1,181;"bär innervägg plan 11; max fritt spann 5.5 m";1;0
+BA025;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 7;24,9;6,276;0,4;0,5;0,0;0,0;1,255;"bär innervägg plan 11; max fritt spann 3.9 m";1;0
+BA026;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 7;24,9;2,458;0,4;0,5;0,0;0,0;0,492;"bär innervägg plan 11; max fritt spann 2.1 m";1;0
+BA027;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 7;24,9;1,403;0,4;0,5;0,0;0,0;0,281;"bär innervägg plan 11; max fritt spann 1.0 m";1;0
+BA028;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 7;24,9;2,76;0,4;0,5;0,0;0,0;0,552;"bär innervägg plan 11; max fritt spann 2.4 m";1;0
+BA029;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 7;24,9;6,29;0,4;0,5;0,0;0,0;1,258;"bär innervägg plan 11; max fritt spann 5.9 m";1;0
+BA030;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 7;24,9;2,45;0,4;0,5;0,0;0,0;0,49;"bär innervägg plan 11; max fritt spann 2.1 m";1;0
+BA031;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 7;24,9;5,946;0,4;0,5;0,0;0,0;1,189;"bär innervägg plan 11; max fritt spann 3.9 m";1;0
+BA032;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 7;24,9;1,359;0,4;0,5;0,0;0,0;0,272;"bär innervägg plan 11; max fritt spann 1.0 m";1;0
+BA033;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 7;24,9;1,585;0,4;0,5;0,0;0,0;0,317;"bär innervägg plan 11; max fritt spann 1.2 m";1;0
+BA034;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 7;24,9;1,422;0,4;0,5;0,0;0,0;0,284;"bär innervägg plan 11; max fritt spann 1.0 m";1;0
+BA035;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 7;24,9;9,188;0,4;0,5;0,0;0,0;1,838;"bär innervägg plan 11; max fritt spann 5.6 m";1;0
+BA036;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 7;24,9;9,188;0,4;0,5;0,0;0,0;1,838;"bär innervägg plan 11; max fritt spann 5.6 m";1;0
+BA037;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 7;24,9;4,351;0,4;0,5;0,0;0,0;0,87;"bär innervägg plan 11; max fritt spann 4.0 m";1;0
+BA038;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 7;24,9;5,484;0,4;0,5;0,0;0,0;1,097;"bär innervägg plan 11; max fritt spann 5.1 m";1;0
+BA039;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 7;24,9;1,653;0,4;0,5;0,0;0,0;0,331;"bär innervägg plan 11; max fritt spann 1.3 m";1;0
+BA040;Balk;Överföringsbalk 400x500;Plan 10 (under bjälklag 11);Hus 7;24,9;1,431;0,4;0,5;0,0;0,0;0,286;"bär innervägg plan 11; max fritt spann 1.0 m";1;0
+PE001;Pelare;Betongpelare 500x500;Plan 10;Podium;21,45;0,0;0,498;3,95;0,0;0,0;0,984;ritad i A-plan;1;0
+PE002;Pelare;Betongpelare 470x480;Plan 10;Podium;21,45;0,0;0,474;3,95;0,0;0,0;0,891;ritad i A-plan;1;0
+PE003;Pelare;Betongpelare 470x470;Plan 10;Podium;21,45;0,0;0,474;3,95;0,0;0,0;0,887;ritad i A-plan;1;0
+PE004;Pelare;Betongpelare 470x470;Plan 10;Podium;21,45;0,0;0,474;3,95;0,0;0,0;0,887;ritad i A-plan;1;0
+PE005;Pelare;Betongpelare 470x470;Plan 10;Podium;21,45;0,0;0,474;3,95;0,0;0,0;0,887;ritad i A-plan;1;0
+PE006;Pelare;Betongpelare 440x480;Plan 10;Podium;21,45;0,0;0,44;3,95;0,0;0,0;0,827;ritad i A-plan;1;0
+PE007;Pelare;Betongpelare 440x480;Plan 10;Podium;21,45;0,0;0,44;3,95;0,0;0,0;0,827;ritad i A-plan;1;0
+PE008;Pelare;Betongpelare 440x470;Plan 10;Podium;21,45;0,0;0,44;3,95;0,0;0,0;0,824;ritad i A-plan;1;0
+PE009;Pelare;Betongpelare 440x470;Plan 10;Podium;21,45;0,0;0,44;3,95;0,0;0,0;0,824;ritad i A-plan;1;0
+PE010;Pelare;Betongpelare 300x450;Plan 10;Podium;21,45;0,0;0,301;3,95;0,0;0,0;0,535;ritad i A-plan;1;0
+PE011;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,302;3,95;0,0;0,0;0,362;ritad i A-plan;1;0
+PE012;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,3;3,95;0,0;0,0;0,358;ritad i A-plan;1;0
+PE013;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,3;3,95;0,0;0,0;0,358;ritad i A-plan;1;0
+PE014;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,3;3,95;0,0;0,0;0,358;ritad i A-plan;1;0
+PE015;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,3;3,95;0,0;0,0;0,358;ritad i A-plan;1;0
+PE016;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,301;3,95;0,0;0,0;0,36;ritad i A-plan;1;0
+PE017;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,301;3,95;0,0;0,0;0,36;ritad i A-plan;1;0
+PE018;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,3;3,95;0,0;0,0;0,359;ritad i A-plan;1;0
+PE019;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,301;3,95;0,0;0,0;0,36;ritad i A-plan;1;0
+PE020;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,301;3,95;0,0;0,0;0,36;ritad i A-plan;1;0
+PE021;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,3;3,95;0,0;0,0;0,356;ritad i A-plan;1;0
+PE022;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,3;3,95;0,0;0,0;0,355;ritad i A-plan;1;0
+PE023;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,298;3,95;0,0;0,0;0,355;ritad i A-plan;1;0
+PE024;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,298;3,95;0,0;0,0;0,355;ritad i A-plan;1;0
+PE025;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,3;3,95;0,0;0,0;0,356;ritad i A-plan;1;0
+PE026;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,3;3,95;0,0;0,0;0,356;ritad i A-plan;1;0
+PE027;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,298;3,95;0,0;0,0;0,353;ritad i A-plan;1;0
+PE028;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,298;3,95;0,0;0,0;0,353;ritad i A-plan;1;0
+PE029;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,298;3,95;0,0;0,0;0,353;ritad i A-plan;1;0
+PE030;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,298;3,95;0,0;0,0;0,353;ritad i A-plan;1;0
+PE031;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,298;3,95;0,0;0,0;0,353;ritad i A-plan;1;0
+PE032;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,298;3,95;0,0;0,0;0,353;ritad i A-plan;1;0
+PE033;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,298;3,95;0,0;0,0;0,353;ritad i A-plan;1;0
+PE034;Pelare;Betongpelare 300x300;Plan 10;Podium;21,45;0,0;0,298;3,95;0,0;0,0;0,353;ritad i A-plan;1;0
+PE035;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0
+PE036;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0
+PE037;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0
+PE038;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0
+PE039;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0
+PE040;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0
+PE041;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0
+PE042;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0
+PE043;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0
+PE044;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0
+PE045;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0
+PE046;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0
+PE047;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0
+PE048;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0
+PE049;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0
+PE050;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0
+PE051;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0
+PE052;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0
+PE053;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0
+PE054;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0
+PE055;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0
+PE056;Pelare;Betongpelare 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände/mellanstöd utan stöd i A-plan;1;0

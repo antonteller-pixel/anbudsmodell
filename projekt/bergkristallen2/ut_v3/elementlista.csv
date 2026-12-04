@@ -1,0 +1,1378 @@
+id;kategori;typ;plan;byggnad;z;langd;bredd;hojd;area;area_netto;volym;anm;antal;plattor_st
+YV001;Yttervägg;Källarvägg betong (platsgjuten/massivelement);Plan 09;Podium;18,8;6,504;0,25;2,65;17,235;17,235;4,309;0 öppningar, 0.0 m²;1;0
+YV002;Yttervägg;Källarvägg betong (platsgjuten/massivelement);Plan 09;Podium;18,8;7,475;0,25;2,65;19,808;19,808;4,952;0 öppningar, 0.0 m²;1;0
+YV003;Yttervägg;Källarvägg betong (platsgjuten/massivelement);Plan 09;Podium;18,8;7,475;0,25;2,65;19,808;19,808;4,952;0 öppningar, 0.0 m²;1;0
+YV004;Yttervägg;Källarvägg betong (platsgjuten/massivelement);Plan 09;Podium;18,8;8,715;0,25;2,65;23,094;23,094;5,774;0 öppningar, 0.0 m² + hörnstycke;1;0
+YV006;Yttervägg;Källarvägg betong (platsgjuten/massivelement);Plan 09;Podium;18,8;6,763;0,25;2,65;17,921;17,921;4,48;0 öppningar, 0.0 m²;1;0
+YV007;Yttervägg;Källarvägg betong (platsgjuten/massivelement);Plan 09;Podium;18,8;6,763;0,25;2,65;17,921;17,921;4,48;0 öppningar, 0.0 m²;1;0
+YV008;Yttervägg;Källarvägg betong (platsgjuten/massivelement);Plan 09;Podium;18,8;6,763;0,25;2,65;17,921;17,921;4,48;0 öppningar, 0.0 m²;1;0
+YV009;Yttervägg;Helsandwich;Plan 10;Podium;21,45;8,399;0,4;4,35;36,534;23,093;9,237;2 öppningar, 13.4 m²;1;0
+YV010;Yttervägg;Helsandwich;Plan 10;Podium;21,45;10,505;0,4;4,35;45,699;25,727;10,291;3 öppningar, 14.0 m² + hörnstycke + hörnstycke;1;0
+YV013;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,211;0,4;4,35;22,667;16,755;6,702;1 öppningar, 5.9 m²;1;0
+YV014;Yttervägg;Helsandwich;Plan 10;Podium;21,45;10,073;0,4;4,35;43,818;29,872;11,949;1 öppningar, 5.1 m² + hörnstycke + hörnstycke + hörnstycke + hörnstycke;1;0
+YV019;Yttervägg;Helsandwich;Plan 10;Podium;21,45;12,76;0,4;4,35;55,504;37,506;15,002;1 öppningar, 6.8 m² + hörnstycke + hörnstycke + hörnstycke + hörnstycke + hörnstycke;1;0
+YV025;Yttervägg;Helsandwich;Plan 10;Podium;21,45;6,18;0,4;4,35;26,883;19,722;7,889;2 öppningar, 7.2 m²;1;0
+YV026;Yttervägg;Helsandwich;Plan 10;Podium;21,45;6,18;0,4;4,35;26,883;18,845;7,538;2 öppningar, 8.0 m²;1;0
+YV027;Yttervägg;Helsandwich;Plan 10;Podium;21,45;7,579;0,4;4,35;32,971;20,596;8,238;2 öppningar, 12.4 m²;1;0
+YV028;Yttervägg;Helsandwich;Plan 10;Podium;21,45;7,579;0,4;4,35;32,971;23,957;9,583;3 öppningar, 9.0 m²;1;0
+YV029;Yttervägg;Helsandwich;Plan 10;Podium;21,45;7,174;0,4;4,35;31,208;19,45;7,78;2 öppningar, 11.8 m²;1;0
+YV030;Yttervägg;Helsandwich;Plan 10;Podium;21,45;11,178;0,4;4,35;48,625;24,183;9,673;2 öppningar, 13.2 m² + hörnstycke + hörnstycke + hörnstycke + hörnstycke;1;0
+YV035;Yttervägg;Helsandwich;Plan 10;Podium;21,45;2,829;0,4;4,35;12,306;12,306;4,922;0 öppningar, 0.0 m²;1;0
+YV036;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,862;0,4;4,35;25,5;15,459;6,183;1 öppningar, 10.0 m²;1;0
+YV037;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,862;0,4;4,35;25,5;16,284;6,514;2 öppningar, 9.2 m²;1;0
+YV038;Yttervägg;Helsandwich;Plan 10;Podium;21,45;7,354;0,4;4,35;31,989;24,273;9,709;2 öppningar, 5.9 m² + hörnstycke;1;0
+YV040;Yttervägg;Helsandwich;Plan 10;Podium;21,45;7,081;0,4;4,35;30,801;24,924;9,97;1 öppningar, 4.2 m² + hörnstycke + hörnstycke + hörnstycke;1;0
+YV044;Yttervägg;Helsandwich;Plan 10;Podium;21,45;7,507;0,4;4,35;32,658;27,62;11,048;1 öppningar, 5.0 m²;1;0
+YV045;Yttervägg;Helsandwich;Plan 10;Podium;21,45;11,942;0,4;4,35;51,947;43,039;17,215;3 öppningar, 8.9 m² + hörnstycke + hörnstycke + hörnstycke;1;0
+YV049;Yttervägg;Helsandwich;Plan 10;Podium;21,45;7,868;0,4;4,35;34,227;34,227;13,691;0 öppningar, 0.0 m²;1;0
+YV050;Yttervägg;Helsandwich;Plan 10;Podium;21,45;8,697;0,4;4,35;37,834;37,834;15,133;0 öppningar, 0.0 m² + hörnstycke;1;0
+YV052;Yttervägg;Helsandwich;Plan 10;Podium;21,45;2,599;0,4;4,35;11,308;11,308;4,523;0 öppningar, 0.0 m²;1;0
+YV053;Yttervägg;Helsandwich;Plan 10;Podium;21,45;7,795;0,4;4,35;33,91;33,91;13,564;0 öppningar, 0.0 m² + hörnstycke;1;0
+YV055;Yttervägg;Helsandwich;Plan 10;Podium;21,45;2,72;0,4;4,35;11,832;9,037;3,615;1 öppningar, 2.8 m² + hörnstycke;1;0
+YV057;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,218;0,4;4,35;22,697;22,697;9,079;0 öppningar, 0.0 m²;1;0
+YV058;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,218;0,4;4,35;22,697;22,697;9,079;0 öppningar, 0.0 m²;1;0
+YV059;Yttervägg;Helsandwich;Plan 10;Podium;21,45;7,036;0,4;4,35;30,606;30,606;12,242;0 öppningar, 0.0 m²;1;0
+YV060;Yttervägg;Helsandwich;Plan 10;Podium;21,45;4,507;0,4;4,35;19,605;12,206;4,882;1 öppningar, 5.2 m² + hörnstycke;1;0
+YV062;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,126;0,4;4,35;22,296;14,808;5,923;2 öppningar, 7.5 m²;1;0
+YV063;Yttervägg;Helsandwich;Plan 10;Podium;21,45;14,701;0,4;4,35;63,951;39,103;15,641;2 öppningar, 7.6 m² + hörnstycke + hörnstycke + hörnstycke + hörnstycke + hörnstycke + hörnstycke;1;0
+YV070;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,555;0,4;4,35;24,164;24,164;9,665;0 öppningar, 0.0 m²;1;0
+YV071;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,555;0,4;4,35;24,164;17,888;7,155;2 öppningar, 6.3 m²;1;0
+YV072;Yttervägg;Helsandwich;Plan 10;Podium;21,45;5,749;0,4;4,35;25,009;13,664;5,466;2 öppningar, 11.3 m²;1;0
+YV073;Yttervägg;Helsandwich;Plan 10;Podium;21,45;7,876;0,4;4,35;34,259;19,342;7,737;2 öppningar, 9.0 m² + hörnstycke + hörnstycke;1;0
+IV001;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;7,898;0,2;3,95;31,196;31,196;6,239;;1;0
+IV002;Innervägg;Gråvägg 150;Plan 10;Podium;21,45;3,282;0,15;3,95;12,964;12,964;1,945;;1;0
+IV003;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,447;0,2;3,95;17,567;17,567;3,513;;1;0
+IV004;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;2,881;0,2;3,95;11,381;11,381;2,276;;1;0
+IV005;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;5,341;0,2;3,95;21,099;18,999;3,8;1 dörröppningar;1;0
+IV006;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;5,341;0,2;3,95;21,099;21,099;4,22;;1;0
+IV007;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;5,183;0,2;3,95;20,473;20,473;4,095;;1;0
+IV008;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;5,183;0,2;3,95;20,473;20,473;4,095;;1;0
+IV009;Innervägg;Gråvägg 150;Plan 10;Podium;21,45;3,632;0,15;3,95;14,347;14,347;2,152;;1;0
+IV010;Innervägg;Gråvägg 150;Plan 10;Podium;21,45;5,055;0,15;3,95;19,966;17,866;2,68;1 dörröppningar;1;0
+IV011;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;5,055;0,2;3,95;19,966;19,966;3,993;;1;0
+IV012;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;2,826;0,2;3,95;11,162;11,162;2,232;;1;0
+IV013;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;6,14;0,2;3,95;24,255;24,255;4,851;;1;0
+IV014;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,278;0,2;3,95;16,897;16,897;3,379;;1;0
+IV015;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,278;0,2;3,95;16,897;16,897;3,379;;1;0
+IV016;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,555;0,2;3,95;17,993;17,993;3,599;;1;0
+IV017;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,555;0,2;3,95;17,993;15,893;3,179;1 dörröppningar;1;0
+IV018;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,472;0,2;3,95;17,666;17,666;3,533;;1;0
+IV019;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;2,0;0,2;3,95;7,899;7,899;1,58;;1;0
+IV020;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;6,615;0,2;3,95;26,129;24,029;4,806;1 dörröppningar;1;0
+IV021;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;6,615;0,2;3,95;26,129;24,029;4,806;1 dörröppningar;1;0
+IV022;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,54;0,2;3,95;17,933;17,933;3,587;;1;0
+IV023;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;5,303;0,2;3,95;20,947;20,947;4,189;;1;0
+IV024;Innervägg;Gråvägg 150;Plan 10;Podium;21,45;2,918;0,15;3,95;11,524;11,524;1,729;;1;0
+IV025;Innervägg;Gråvägg 150;Plan 10;Podium;21,45;2,0;0,15;3,95;7,901;7,901;1,185;;1;0
+IV026;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;7,893;0,2;3,95;31,178;31,178;6,236;;1;0
+IV027;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;7,893;0,2;3,95;31,178;31,178;6,236;;1;0
+IV028;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,659;0,2;3,95;18,402;18,402;3,68;;1;0
+IV029;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,852;0,2;3,95;19,167;19,167;3,833;;1;0
+IV030;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,852;0,2;3,95;19,167;19,167;3,833;;1;0
+IV031;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,514;0,2;3,95;17,829;17,829;3,566;;1;0
+IV032;Innervägg;Gråvägg 200;Plan 10;Podium;21,45;4,514;0,2;3,95;17,829;17,829;3,566;;1;0
+YV076;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;1,6;0,45;3,03;4,848;2,548;0,382;1 öppningar, 2.3 m²;1;0
+YV077;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;3,499;0,45;3,03;10,601;8,098;1,215;1 öppningar, 2.5 m²;1;0
+YV078;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;4,054;0,45;3,03;12,284;9,778;1,467;1 öppningar, 2.5 m²;1;0
+YV079;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;6,357;0,45;3,03;19,262;13,036;1,955;3 öppningar, 6.2 m²;1;0
+YV080;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;6,357;0,45;3,03;19,262;11,589;1,738;4 öppningar, 7.7 m²;1;0
+YV081;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;6,357;0,45;3,03;19,262;12,825;1,924;3 öppningar, 6.4 m²;1;0
+YV082;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;6,58;0,45;3,03;19,938;14,924;2,239;2 öppningar, 5.0 m²;1;0
+YV083;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;6,677;0,45;3,03;20,232;17,732;2,66;1 öppningar, 2.5 m²;1;0
+YV084;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;1,801;0,45;3,03;5,457;3,793;0,569;1 öppningar, 1.7 m²;1;0
+YV085;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;6,683;0,45;3,03;20,249;17,743;2,661;1 öppningar, 2.5 m²;1;0
+YV086;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;6,03;0,45;3,03;18,27;13,257;1,989;2 öppningar, 5.0 m²;1;0
+YV087;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;6,03;0,45;3,03;18,27;13,256;1,988;2 öppningar, 5.0 m²;1;0
+YV088;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;4,225;0,45;3,03;12,803;9,152;1,373;2 öppningar, 3.7 m²;1;0
+YV089;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;4,225;0,45;3,03;12,803;8,938;1,341;2 öppningar, 3.9 m²;1;0
+YV090;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;5,754;0,45;3,03;17,435;12,422;1,863;2 öppningar, 5.0 m²;1;0
+YV091;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;5,754;0,45;3,03;17,435;12,426;1,864;2 öppningar, 5.0 m²;1;0
+YV092;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;6,68;0,45;3,03;20,24;17,734;2,66;1 öppningar, 2.5 m²;1;0
+YV093;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;4,24;0,45;3,03;12,846;9,7;1,455;2 öppningar, 3.1 m²;1;0
+YV094;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;4,24;0,45;3,03;12,846;7,073;1,061;2 öppningar, 5.8 m²;1;0
+YV095;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;6,766;0,45;3,03;20,501;14,084;2,113;2 öppningar, 6.4 m²;1;0
+YV096;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;2,739;0,45;3,03;8,298;5,942;0,891;1 öppningar, 2.4 m² + hörnstycke;1;0
+YV098;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;1,6;0,45;3,03;4,848;2,548;0,382;1 öppningar, 2.3 m²;1;0
+YV099;Yttervägg;Halvsandwich;Plan 11;Hus 8;25,8;7,799;0,45;3,03;23,632;23,632;3,545;0 öppningar, 0.0 m²;1;0
+IV033;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;5,257;0,2;2,76;14,508;14,508;2,902;;1;0
+IV034;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;6,326;0,2;2,76;17,459;17,459;3,492;;1;0
+IV035;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;3,011;0,2;2,76;8,309;8,309;1,662;;1;0
+IV036;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;1,269;0,2;2,76;3,502;3,502;0,7;;1;0
+IV037;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;4,702;0,2;2,76;12,976;12,976;2,595;;1;0
+IV038;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;6,127;0,2;2,76;16,91;16,91;3,382;;1;0
+IV039;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;3,701;0,2;2,76;10,216;10,216;2,043;;1;0
+IV040;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;6,327;0,24;2,76;17,462;17,462;4,191;;1;0
+IV041;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;5,503;0,2;2,76;15,189;13,089;2,618;1 dörröppningar;1;0
+IV042;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;0,999;0,2;2,76;2,758;2,758;0,552;;1;0
+IV043;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;1,26;0,2;2,76;3,479;3,479;0,696;;1;0
+IV044;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;7,406;0,2;2,76;20,44;18,34;3,668;1 dörröppningar;1;0
+IV045;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;7,311;0,2;2,76;20,179;20,179;4,036;;1;0
+IV046;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;6,115;0,2;2,76;16,876;14,776;2,955;1 dörröppningar;1;0
+IV047;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;4,655;0,2;2,76;12,849;12,849;2,57;;1;0
+IV048;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;4,655;0,2;2,76;12,849;10,749;2,15;1 dörröppningar;1;0
+IV049;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;7,15;0,2;2,76;19,733;19,733;3,947;;1;0
+IV050;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;5,831;0,2;2,76;16,093;16,093;3,219;;1;0
+IV051;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;6,023;0,2;2,76;16,623;16,623;3,325;;1;0
+IV052;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;6,023;0,2;2,76;16,623;14,523;2,905;1 dörröppningar;1;0
+IV053;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;4,23;0,2;2,76;11,675;11,675;2,335;;1;0
+IV054;Innervägg;Gråvägg 200;Plan 11;Hus 8;25,8;4,23;0,2;2,76;11,675;9,575;1,915;1 dörröppningar;1;0
+BK001;Balkong;Balkongplatta 180 (loggia);Plan 11;Hus 8;25,62;7,8;1,68;0,18;12,195;12,195;2,195;indragen balkong, detekterad i plan;1;0
+BK002;Balkong;Balkongplatta 180 (loggia);Plan 11;Hus 8;25,62;1,86;1,78;0,18;2,875;2,875;0,518;indragen balkong, detekterad i plan;1;0
+YV100;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;6,591;0,45;3,03;19,97;14,957;2,244;2 öppningar, 5.0 m²;1;0
+YV101;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;7,071;0,45;3,03;21,425;16,413;2,462;2 öppningar, 5.0 m²;1;0
+YV102;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;6,862;0,45;3,03;20,791;14,11;2,117;3 öppningar, 6.7 m²;1;0
+YV103;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;7,027;0,45;3,03;21,293;16,28;2,442;2 öppningar, 5.0 m²;1;0
+YV104;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;7,027;0,45;3,03;21,293;13,913;2,087;3 öppningar, 7.4 m²;1;0
+YV105;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;6,72;0,45;3,03;20,36;15,348;2,302;2 öppningar, 5.0 m²;1;0
+YV106;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;4,24;0,45;3,03;12,846;10,343;1,551;1 öppningar, 2.5 m²;1;0
+YV107;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;4,24;0,45;3,03;12,846;10,34;1,551;1 öppningar, 2.5 m²;1;0
+YV108;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;6,68;0,45;3,03;20,24;13,824;2,074;2 öppningar, 6.4 m²;1;0
+YV109;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;4,824;0,45;3,03;14,617;8,248;1,237;2 öppningar, 6.4 m²;1;0
+YV110;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;4,824;0,45;3,03;14,617;12,111;1,817;1 öppningar, 2.5 m²;1;0
+YV111;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;8,107;0,45;3,03;24,565;17,878;2,682;3 öppningar, 6.7 m²;1;0
+YV112;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;2,792;0,45;3,03;8,461;5,625;0,844;2 öppningar, 2.8 m²;1;0
+YV113;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;1,835;0,45;3,03;5,561;5,561;0,834;0 öppningar, 0.0 m²;1;0
+YV114;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;2,792;0,45;3,03;8,461;5,625;0,844;2 öppningar, 2.8 m²;1;0
+YV115;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;7,908;0,45;3,03;23,962;17,268;2,59;3 öppningar, 6.7 m²;1;0
+YV116;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;4,925;0,45;3,03;14,922;12,416;1,862;1 öppningar, 2.5 m²;1;0
+YV117;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;4,925;0,45;3,03;14,922;8,506;1,276;2 öppningar, 6.4 m²;1;0
+YV118;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;6,68;0,45;3,03;20,24;13,824;2,074;2 öppningar, 6.4 m²;1;0
+YV119;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;4,24;0,45;3,03;12,846;10,34;1,551;1 öppningar, 2.5 m²;1;0
+YV120;Yttervägg;Halvsandwich;Plan 11;Hus 7;25,8;4,24;0,45;3,03;12,846;10,343;1,551;1 öppningar, 2.5 m²;1;0
+IV055;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;2,378;0,2;2,76;6,564;6,564;1,313;;1;0
+IV056;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;2,734;0,2;2,76;7,545;7,545;1,509;;1;0
+IV057;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV058;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV059;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV060;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;2,811;0,2;2,76;7,758;7,758;1,552;;1;0
+IV061;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;3,01;0,22;2,76;8,307;8,307;1,828;;1;0
+IV062;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV063;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;1,003;0,2;2,76;2,769;2,769;0,554;;1;0
+IV064;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;2,951;0,2;2,76;8,144;8,144;1,629;;1;0
+IV065;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;2,36;0,2;2,76;6,514;6,514;1,303;;1;0
+IV066;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;6,128;0,2;2,76;16,913;16,913;3,383;;1;0
+IV067;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV068;Innervägg;Gråvägg 150;Plan 11;Hus 7;25,8;4,201;0,15;2,76;11,596;11,596;1,739;;1;0
+IV069;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;2,298;0,2;2,76;6,341;6,341;1,268;;1;0
+IV070;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;6,027;0,2;2,76;16,635;16,635;3,327;;1;0
+IV071;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;5,725;0,2;2,76;15,8;15,8;3,16;;1;0
+IV072;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;1,685;0,2;2,76;4,65;4,65;0,93;;1;0
+IV073;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;4,648;0,2;2,76;12,829;12,829;2,566;;1;0
+IV074;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;4,648;0,2;2,76;12,829;10,729;2,146;1 dörröppningar;1;0
+IV075;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;5,006;0,2;2,76;13,816;13,816;2,763;;1;0
+IV076;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;6,02;0,2;2,76;16,615;14,515;2,903;1 dörröppningar;1;0
+IV077;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;6,02;0,2;2,76;16,615;14,515;2,903;1 dörröppningar;1;0
+IV078;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;6,02;0,2;2,76;16,615;16,615;3,323;;1;0
+IV079;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;5,956;0,2;2,76;16,439;12,239;2,448;2 dörröppningar;1;0
+IV080;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;5,956;0,2;2,76;16,439;14,339;2,868;1 dörröppningar;1;0
+IV081;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;5,546;0,2;2,76;15,306;13,206;2,641;1 dörröppningar;1;0
+IV082;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;1,253;0,2;2,76;3,458;3,458;0,692;;1;0
+IV083;Innervägg;Gråvägg 200;Plan 11;Hus 7;25,8;0,885;0,2;2,76;2,442;2,442;0,488;;1;0
+IV084;Innervägg;Gråvägg 150;Plan 11;Hus 7;25,8;1,171;0,15;2,76;3,231;3,231;0,485;;1;0
+IV085;Innervägg;Gråvägg 250+ (kontrollera);Plan 11;Hus 7;25,8;0,974;0,33;2,76;2,687;2,687;0,887;;1;0
+IV086;Innervägg;Gråvägg 250+ (kontrollera);Plan 11;Hus 7;25,8;0,959;0,34;2,76;2,646;2,646;0,899;;1;0
+BK003;Balkong;Balkongplatta 180 (loggia);Plan 11;Hus 7;25,62;1,86;1,78;0,18;2,875;2,875;0,518;indragen balkong, detekterad i plan;1;0
+BK004;Balkong;Balkongplatta 180 (loggia);Plan 11;Hus 7;25,62;1,86;1,78;0,18;2,875;2,875;0,518;indragen balkong, detekterad i plan;1;0
+YV121;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;6,761;0,45;3,03;20,487;14,091;2,114;2 öppningar, 6.4 m²;1;0
+YV122;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;7,018;0,45;3,03;21,265;14,689;2,203;3 öppningar, 6.6 m²;1;0
+YV123;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;7,018;0,45;3,03;21,265;13,433;2,015;3 öppningar, 7.8 m²;1;0
+YV124;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;4,053;0,45;3,03;12,281;9,776;1,466;1 öppningar, 2.5 m²;1;0
+YV125;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;5,778;0,45;3,03;17,506;12,495;1,874;2 öppningar, 5.0 m²;1;0
+YV126;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;5,778;0,45;3,03;17,506;9,948;1,492;3 öppningar, 7.6 m²;1;0
+YV127;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;7,517;0,45;3,03;22,778;15,258;2,289;3 öppningar, 7.5 m²;1;0
+YV128;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;6,674;0,45;3,03;20,221;15,206;2,281;2 öppningar, 5.0 m²;1;0
+YV129;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;4,24;0,45;3,03;12,848;9,4;1,41;1 öppningar, 3.4 m²;1;0
+YV130;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;4,24;0,45;3,03;12,848;10,341;1,551;1 öppningar, 2.5 m²;1;0
+YV131;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;6,68;0,45;3,03;20,241;17,735;2,66;1 öppningar, 2.5 m²;1;0
+YV132;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;6,03;0,45;3,03;18,27;12,312;1,847;2 öppningar, 6.0 m²;1;0
+YV133;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;6,03;0,45;3,03;18,27;13,256;1,988;2 öppningar, 5.0 m²;1;0
+YV134;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;4,225;0,45;3,03;12,803;8,72;1,308;2 öppningar, 4.1 m²;1;0
+YV135;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;4,225;0,45;3,03;12,803;8,426;1,264;2 öppningar, 4.4 m²;1;0
+YV136;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;5,754;0,45;3,03;17,435;12,422;1,863;2 öppningar, 5.0 m²;1;0
+YV137;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;5,754;0,45;3,03;17,435;11,482;1,722;2 öppningar, 6.0 m²;1;0
+YV138;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;6,68;0,45;3,03;20,24;17,734;2,66;1 öppningar, 2.5 m²;1;0
+YV139;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;4,24;0,45;3,03;12,846;9,7;1,455;2 öppningar, 3.1 m²;1;0
+YV140;Yttervägg;Halvsandwich;Plan 12;Hus 8;28,83;4,24;0,45;3,03;12,846;7,093;1,064;2 öppningar, 5.8 m²;1;0
+IV087;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;5,257;0,2;2,76;14,508;14,508;2,902;;1;0
+IV088;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;1,822;0,2;2,76;5,028;5,028;1,006;;1;0
+IV089;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;6,326;0,2;2,76;17,46;17,46;3,492;;1;0
+IV090;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;2,319;0,2;2,76;6,401;6,401;1,28;;1;0
+IV091;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;4,702;0,2;2,76;12,976;12,976;2,595;;1;0
+IV092;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;6,126;0,2;2,76;16,908;16,908;3,382;;1;0
+IV093;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;7,932;0,2;2,76;21,893;19,793;3,959;1 dörröppningar;1;0
+IV094;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;6,327;0,24;2,76;17,462;17,462;4,191;;1;0
+IV095;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;5,503;0,2;2,76;15,189;13,089;2,618;1 dörröppningar;1;0
+IV096;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;1,766;0,2;2,76;4,874;4,874;0,975;;1;0
+IV097;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;0,999;0,2;2,76;2,758;2,758;0,552;;1;0
+IV098;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;4,279;0,2;2,76;11,81;11,81;2,362;;1;0
+IV099;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;4,279;0,2;2,76;11,81;9,71;1,942;1 dörröppningar;1;0
+IV100;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;7,311;0,2;2,76;20,179;20,179;4,036;;1;0
+IV101;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;6,012;0,2;2,76;16,592;16,592;3,318;;1;0
+IV102;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;6,012;0,2;2,76;16,592;14,492;2,898;1 dörröppningar;1;0
+IV103;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;5,834;0,2;2,76;16,101;16,101;3,22;;1;0
+IV104;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;5,831;0,2;2,76;16,093;16,093;3,219;;1;0
+IV105;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;6,023;0,2;2,76;16,623;16,623;3,325;;1;0
+IV106;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;6,023;0,2;2,76;16,623;14,523;2,905;1 dörröppningar;1;0
+IV107;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;4,23;0,2;2,76;11,675;11,675;2,335;;1;0
+IV108;Innervägg;Gråvägg 200;Plan 12;Hus 8;28,83;4,23;0,2;2,76;11,675;9,575;1,915;1 dörröppningar;1;0
+BK005;Balkong;Balkongplatta 180 (utkragande);Plan 12;Hus 8;28,65;4,5;1,59;0,18;7,153;7,153;1,288;läst ur plan;1;0
+BK006;Balkong;Balkongplatta 180 (utkragande);Plan 12;Hus 8;28,65;3,0;1,591;0,18;4,769;4,769;0,858;läst ur plan;1;0
+BK007;Balkong;Balkongplatta 180 (utkragande);Plan 12;Hus 8;28,65;3,0;1,59;0,18;4,761;4,761;0,857;läst ur plan;1;0
+BK008;Balkong;Balkongplatta 180 (utkragande);Plan 12;Hus 8;28,65;2,999;1,591;0,18;4,765;4,765;0,858;läst ur plan;1;0
+BK009;Balkong;Balkongplatta 180 (utkragande);Plan 12;Hus 8;28,65;2,999;1,59;0,18;4,762;4,762;0,857;läst ur plan;1;0
+BK010;Balkong;Balkongplatta 180 (loggia);Plan 12;Hus 8;28,65;1,86;1,78;0,18;2,875;2,875;0,518;indragen balkong, detekterad i plan;1;0
+YV141;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;6,591;0,45;3,03;19,97;14,012;2,102;2 öppningar, 6.0 m²;1;0
+YV142;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;7,071;0,45;3,03;21,425;15,467;2,32;2 öppningar, 6.0 m²;1;0
+YV143;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;6,912;0,45;3,03;20,943;18,437;2,766;1 öppningar, 2.5 m²;1;0
+YV144;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;5,543;0,45;3,03;16,795;10,837;1,626;2 öppningar, 6.0 m²;1;0
+YV145;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;7,59;0,45;3,03;22,999;15,61;2,342;3 öppningar, 7.4 m²;1;0
+YV146;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;7,59;0,45;3,03;22,999;15,969;2,395;3 öppningar, 7.0 m²;1;0
+YV147;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;4,24;0,45;3,03;12,846;10,343;1,551;1 öppningar, 2.5 m²;1;0
+YV148;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;4,24;0,45;3,03;12,846;10,34;1,551;1 öppningar, 2.5 m²;1;0
+YV149;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;6,68;0,45;3,03;20,24;13,824;2,074;2 öppningar, 6.4 m²;1;0
+YV150;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;4,825;0,45;3,03;14,619;8,248;1,237;2 öppningar, 6.4 m²;1;0
+YV151;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;4,825;0,45;3,03;14,619;12,113;1,817;1 öppningar, 2.5 m²;1;0
+YV152;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;7,266;0,45;3,03;22,016;17,011;2,552;2 öppningar, 5.0 m²;1;0
+YV153;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;7,266;0,45;3,03;22,016;17,895;2,684;2 öppningar, 4.1 m²;1;0
+YV154;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;7,266;0,45;3,03;22,016;16,395;2,459;3 öppningar, 5.6 m²;1;0
+YV155;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;4,925;0,45;3,03;14,922;12,416;1,862;1 öppningar, 2.5 m²;1;0
+YV156;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;4,925;0,45;3,03;14,922;8,506;1,276;2 öppningar, 6.4 m²;1;0
+YV157;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;6,68;0,45;3,03;20,24;13,824;2,074;2 öppningar, 6.4 m²;1;0
+YV158;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;4,24;0,45;3,03;12,846;10,34;1,551;1 öppningar, 2.5 m²;1;0
+YV159;Yttervägg;Halvsandwich;Plan 12;Hus 7;28,83;4,24;0,45;3,03;12,846;10,343;1,551;1 öppningar, 2.5 m²;1;0
+IV109;Innervägg;Gråvägg 150;Plan 12;Hus 7;28,83;2,999;0,15;2,76;8,276;8,276;1,241;;1;0
+IV110;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV111;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,085;0,2;2,76;16,796;16,796;3,359;;1;0
+IV112;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV113;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;4,153;0,2;2,76;11,462;9,362;1,872;1 dörröppningar;1;0
+IV114;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;2,76;0,22;2,76;7,618;7,618;1,676;;1;0
+IV115;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV116;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;3,399;0,2;2,76;9,382;9,382;1,876;;1;0
+IV117;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV118;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,128;0,2;2,76;16,913;16,913;3,383;;1;0
+IV119;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;2,479;0,2;2,76;6,841;6,841;1,368;;1;0
+IV120;Innervägg;Gråvägg 150;Plan 12;Hus 7;28,83;4,201;0,15;2,76;11,596;11,596;1,739;;1;0
+IV121;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;5,926;0,2;2,76;16,355;16,355;3,271;;1;0
+IV122;Innervägg;Gråvägg 150;Plan 12;Hus 7;28,83;0,902;0,15;2,76;2,489;2,489;0,373;;1;0
+IV123;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,009;0,2;2,76;16,583;16,583;3,317;;1;0
+IV124;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,009;0,2;2,76;16,583;14,483;2,897;1 dörröppningar;1;0
+IV125;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,009;0,2;2,76;16,583;14,483;2,897;1 dörröppningar;1;0
+IV126;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,02;0,2;2,76;16,615;14,515;2,903;1 dörröppningar;1;0
+IV127;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,02;0,2;2,76;16,615;14,515;2,903;1 dörröppningar;1;0
+IV128;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,02;0,2;2,76;16,615;16,615;3,323;;1;0
+IV129;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,699;0,2;2,76;18,49;14,29;2,858;2 dörröppningar;1;0
+IV130;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,373;0,2;2,76;17,588;17,588;3,518;;1;0
+IV131;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,373;0,2;2,76;17,588;15,488;3,098;1 dörröppningar;1;0
+IV132;Innervägg;Gråvägg 200;Plan 12;Hus 7;28,83;6,373;0,2;2,76;17,588;15,488;3,098;1 dörröppningar;1;0
+IV133;Innervägg;Gråvägg 250+ (kontrollera);Plan 12;Hus 7;28,83;0,974;0,33;2,76;2,687;2,687;0,887;;1;0
+IV134;Innervägg;Gråvägg 250+ (kontrollera);Plan 12;Hus 7;28,83;0,959;0,34;2,76;2,646;2,646;0,899;;1;0
+BK011;Balkong;Balkongplatta 180 (utkragande);Plan 12;Hus 7;28,65;2,4;1,59;0,18;3,816;3,816;0,687;läst ur plan;1;0
+BK012;Balkong;Balkongplatta 180 (utkragande);Plan 12;Hus 7;28,65;2,4;1,59;0,18;3,81;3,81;0,686;läst ur plan;1;0
+BK013;Balkong;Balkongplatta 180 (utkragande);Plan 12;Hus 7;28,65;2,4;1,59;0,18;3,81;3,81;0,686;läst ur plan;1;0
+BK014;Balkong;Balkongplatta 180 (utkragande);Plan 12;Hus 7;28,65;2,398;1,59;0,18;3,807;3,807;0,685;läst ur plan;1;0
+BK015;Balkong;Balkongplatta 180 (utkragande);Plan 12;Hus 7;28,65;2,4;1,59;0,18;3,81;3,81;0,686;läst ur plan;1;0
+BK016;Balkong;Balkongplatta 180 (utkragande);Plan 12;Hus 7;28,65;2,4;1,59;0,18;3,816;3,816;0,687;läst ur plan;1;0
+BK017;Balkong;Balkongplatta 180 (loggia);Plan 12;Hus 7;28,65;3,78;1,97;0,18;6,511;6,511;1,172;indragen balkong, detekterad i plan;1;0
+BK018;Balkong;Balkongplatta 180 (loggia);Plan 12;Hus 7;28,65;1,88;1,78;0,18;2,905;2,905;0,523;indragen balkong, detekterad i plan;1;0
+BK019;Balkong;Balkongplatta 180 (loggia);Plan 12;Hus 7;28,65;1,86;1,78;0,18;2,883;2,883;0,519;indragen balkong, detekterad i plan;1;0
+YV160;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;6,761;0,45;3,03;20,487;14,091;2,114;2 öppningar, 6.4 m²;1;0
+YV161;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;7,018;0,45;3,03;21,265;14,689;2,203;3 öppningar, 6.6 m²;1;0
+YV162;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;7,018;0,45;3,03;21,265;13,433;2,015;3 öppningar, 7.8 m²;1;0
+YV163;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;4,053;0,45;3,03;12,281;9,776;1,466;1 öppningar, 2.5 m²;1;0
+YV164;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;5,778;0,45;3,03;17,506;12,495;1,874;2 öppningar, 5.0 m²;1;0
+YV165;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;5,778;0,45;3,03;17,506;9,948;1,492;3 öppningar, 7.6 m²;1;0
+YV166;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;7,517;0,45;3,03;22,778;15,258;2,289;3 öppningar, 7.5 m²;1;0
+YV167;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;6,674;0,45;3,03;20,221;15,206;2,281;2 öppningar, 5.0 m²;1;0
+YV168;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;4,24;0,45;3,03;12,848;9,4;1,41;1 öppningar, 3.4 m²;1;0
+YV169;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;4,24;0,45;3,03;12,848;10,341;1,551;1 öppningar, 2.5 m²;1;0
+YV170;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;6,68;0,45;3,03;20,241;17,735;2,66;1 öppningar, 2.5 m²;1;0
+YV171;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;6,03;0,45;3,03;18,27;12,312;1,847;2 öppningar, 6.0 m²;1;0
+YV172;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;6,03;0,45;3,03;18,27;13,256;1,988;2 öppningar, 5.0 m²;1;0
+YV173;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;4,225;0,45;3,03;12,803;8,72;1,308;2 öppningar, 4.1 m²;1;0
+YV174;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;4,225;0,45;3,03;12,803;8,426;1,264;2 öppningar, 4.4 m²;1;0
+YV175;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;5,754;0,45;3,03;17,435;12,422;1,863;2 öppningar, 5.0 m²;1;0
+YV176;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;5,754;0,45;3,03;17,435;11,482;1,722;2 öppningar, 6.0 m²;1;0
+YV177;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;6,68;0,45;3,03;20,24;17,734;2,66;1 öppningar, 2.5 m²;1;0
+YV178;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;4,24;0,45;3,03;12,846;9,7;1,455;2 öppningar, 3.1 m²;1;0
+YV179;Yttervägg;Halvsandwich;Plan 13;Hus 8;31,86;4,24;0,45;3,03;12,846;7,093;1,064;2 öppningar, 5.8 m²;1;0
+IV135;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;5,257;0,2;2,76;14,508;14,508;2,902;;1;0
+IV136;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;1,822;0,2;2,76;5,028;5,028;1,006;;1;0
+IV137;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;6,326;0,2;2,76;17,46;17,46;3,492;;1;0
+IV138;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;2,319;0,2;2,76;6,401;6,401;1,28;;1;0
+IV139;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;4,702;0,2;2,76;12,976;12,976;2,595;;1;0
+IV140;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;6,126;0,2;2,76;16,908;16,908;3,382;;1;0
+IV141;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;7,932;0,2;2,76;21,893;19,793;3,959;1 dörröppningar;1;0
+IV142;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;6,327;0,24;2,76;17,462;17,462;4,191;;1;0
+IV143;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;5,503;0,2;2,76;15,189;13,089;2,618;1 dörröppningar;1;0
+IV144;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;1,766;0,2;2,76;4,874;4,874;0,975;;1;0
+IV145;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;0,999;0,2;2,76;2,758;2,758;0,552;;1;0
+IV146;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;4,279;0,2;2,76;11,81;11,81;2,362;;1;0
+IV147;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;4,279;0,2;2,76;11,81;9,71;1,942;1 dörröppningar;1;0
+IV148;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;7,311;0,2;2,76;20,179;20,179;4,036;;1;0
+IV149;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;6,012;0,2;2,76;16,592;16,592;3,318;;1;0
+IV150;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;6,012;0,2;2,76;16,592;14,492;2,898;1 dörröppningar;1;0
+IV151;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;5,834;0,2;2,76;16,101;16,101;3,22;;1;0
+IV152;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;5,831;0,2;2,76;16,093;16,093;3,219;;1;0
+IV153;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;6,023;0,2;2,76;16,623;16,623;3,325;;1;0
+IV154;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;6,023;0,2;2,76;16,623;14,523;2,905;1 dörröppningar;1;0
+IV155;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;4,23;0,2;2,76;11,675;11,675;2,335;;1;0
+IV156;Innervägg;Gråvägg 200;Plan 13;Hus 8;31,86;4,23;0,2;2,76;11,675;9,575;1,915;1 dörröppningar;1;0
+BK020;Balkong;Balkongplatta 180 (utkragande);Plan 13;Hus 8;31,68;4,5;1,59;0,18;7,153;7,153;1,288;läst ur plan;1;0
+BK021;Balkong;Balkongplatta 180 (utkragande);Plan 13;Hus 8;31,68;3,0;1,591;0,18;4,769;4,769;0,858;läst ur plan;1;0
+BK022;Balkong;Balkongplatta 180 (utkragande);Plan 13;Hus 8;31,68;3,0;1,59;0,18;4,761;4,761;0,857;läst ur plan;1;0
+BK023;Balkong;Balkongplatta 180 (utkragande);Plan 13;Hus 8;31,68;2,999;1,591;0,18;4,765;4,765;0,858;läst ur plan;1;0
+BK024;Balkong;Balkongplatta 180 (utkragande);Plan 13;Hus 8;31,68;2,999;1,59;0,18;4,762;4,762;0,857;läst ur plan;1;0
+BK025;Balkong;Balkongplatta 180 (loggia);Plan 13;Hus 8;31,68;1,86;1,78;0,18;2,875;2,875;0,518;indragen balkong, detekterad i plan;1;0
+YV180;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;6,591;0,45;3,03;19,97;14,012;2,102;2 öppningar, 6.0 m²;1;0
+YV181;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;7,071;0,45;3,03;21,425;15,467;2,32;2 öppningar, 6.0 m²;1;0
+YV182;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;6,912;0,45;3,03;20,943;18,437;2,766;1 öppningar, 2.5 m²;1;0
+YV183;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;5,543;0,45;3,03;16,795;10,837;1,626;2 öppningar, 6.0 m²;1;0
+YV184;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;7,59;0,45;3,03;22,999;15,61;2,342;3 öppningar, 7.4 m²;1;0
+YV185;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;7,59;0,45;3,03;22,999;15,969;2,395;3 öppningar, 7.0 m²;1;0
+YV186;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;4,24;0,45;3,03;12,846;10,343;1,551;1 öppningar, 2.5 m²;1;0
+YV187;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;4,24;0,45;3,03;12,846;10,34;1,551;1 öppningar, 2.5 m²;1;0
+YV188;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;6,68;0,45;3,03;20,24;13,824;2,074;2 öppningar, 6.4 m²;1;0
+YV189;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;4,825;0,45;3,03;14,619;8,248;1,237;2 öppningar, 6.4 m²;1;0
+YV190;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;4,825;0,45;3,03;14,619;12,113;1,817;1 öppningar, 2.5 m²;1;0
+YV191;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;7,266;0,45;3,03;22,016;17,011;2,552;2 öppningar, 5.0 m²;1;0
+YV192;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;7,266;0,45;3,03;22,016;17,895;2,684;2 öppningar, 4.1 m²;1;0
+YV193;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;7,266;0,45;3,03;22,016;16,395;2,459;3 öppningar, 5.6 m²;1;0
+YV194;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;4,925;0,45;3,03;14,922;12,416;1,862;1 öppningar, 2.5 m²;1;0
+YV195;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;4,925;0,45;3,03;14,922;8,506;1,276;2 öppningar, 6.4 m²;1;0
+YV196;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;6,68;0,45;3,03;20,24;13,824;2,074;2 öppningar, 6.4 m²;1;0
+YV197;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;4,24;0,45;3,03;12,846;10,34;1,551;1 öppningar, 2.5 m²;1;0
+YV198;Yttervägg;Halvsandwich;Plan 13;Hus 7;31,86;4,24;0,45;3,03;12,846;10,343;1,551;1 öppningar, 2.5 m²;1;0
+IV157;Innervägg;Gråvägg 150;Plan 13;Hus 7;31,86;2,999;0,15;2,76;8,276;8,276;1,241;;1;0
+IV158;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV159;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,085;0,2;2,76;16,796;16,796;3,359;;1;0
+IV160;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV161;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;4,153;0,2;2,76;11,462;9,362;1,872;1 dörröppningar;1;0
+IV162;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;2,76;0,22;2,76;7,618;7,618;1,676;;1;0
+IV163;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV164;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;3,399;0,2;2,76;9,382;9,382;1,876;;1;0
+IV165;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV166;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,128;0,2;2,76;16,913;16,913;3,383;;1;0
+IV167;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;2,479;0,2;2,76;6,841;6,841;1,368;;1;0
+IV168;Innervägg;Gråvägg 150;Plan 13;Hus 7;31,86;4,201;0,15;2,76;11,596;11,596;1,739;;1;0
+IV169;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;5,926;0,2;2,76;16,355;16,355;3,271;;1;0
+IV170;Innervägg;Gråvägg 150;Plan 13;Hus 7;31,86;0,902;0,15;2,76;2,489;2,489;0,373;;1;0
+IV171;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,009;0,2;2,76;16,583;16,583;3,317;;1;0
+IV172;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,009;0,2;2,76;16,583;14,483;2,897;1 dörröppningar;1;0
+IV173;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,009;0,2;2,76;16,583;14,483;2,897;1 dörröppningar;1;0
+IV174;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,02;0,2;2,76;16,615;14,515;2,903;1 dörröppningar;1;0
+IV175;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,02;0,2;2,76;16,615;14,515;2,903;1 dörröppningar;1;0
+IV176;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,02;0,2;2,76;16,615;16,615;3,323;;1;0
+IV177;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,699;0,2;2,76;18,49;14,29;2,858;2 dörröppningar;1;0
+IV178;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,373;0,2;2,76;17,588;17,588;3,518;;1;0
+IV179;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,373;0,2;2,76;17,588;15,488;3,098;1 dörröppningar;1;0
+IV180;Innervägg;Gråvägg 200;Plan 13;Hus 7;31,86;6,373;0,2;2,76;17,588;15,488;3,098;1 dörröppningar;1;0
+IV181;Innervägg;Gråvägg 250+ (kontrollera);Plan 13;Hus 7;31,86;0,974;0,33;2,76;2,687;2,687;0,887;;1;0
+IV182;Innervägg;Gråvägg 250+ (kontrollera);Plan 13;Hus 7;31,86;0,959;0,34;2,76;2,646;2,646;0,899;;1;0
+BK026;Balkong;Balkongplatta 180 (utkragande);Plan 13;Hus 7;31,68;2,4;1,59;0,18;3,816;3,816;0,687;läst ur plan;1;0
+BK027;Balkong;Balkongplatta 180 (utkragande);Plan 13;Hus 7;31,68;2,4;1,59;0,18;3,81;3,81;0,686;läst ur plan;1;0
+BK028;Balkong;Balkongplatta 180 (utkragande);Plan 13;Hus 7;31,68;2,4;1,59;0,18;3,81;3,81;0,686;läst ur plan;1;0
+BK029;Balkong;Balkongplatta 180 (utkragande);Plan 13;Hus 7;31,68;2,398;1,59;0,18;3,807;3,807;0,685;läst ur plan;1;0
+BK030;Balkong;Balkongplatta 180 (utkragande);Plan 13;Hus 7;31,68;2,4;1,59;0,18;3,81;3,81;0,686;läst ur plan;1;0
+BK031;Balkong;Balkongplatta 180 (utkragande);Plan 13;Hus 7;31,68;2,4;1,59;0,18;3,816;3,816;0,687;läst ur plan;1;0
+BK032;Balkong;Balkongplatta 180 (loggia);Plan 13;Hus 7;31,68;3,78;1,97;0,18;6,511;6,511;1,172;indragen balkong, detekterad i plan;1;0
+BK033;Balkong;Balkongplatta 180 (loggia);Plan 13;Hus 7;31,68;1,88;1,78;0,18;2,905;2,905;0,523;indragen balkong, detekterad i plan;1;0
+BK034;Balkong;Balkongplatta 180 (loggia);Plan 13;Hus 7;31,68;1,86;1,78;0,18;2,883;2,883;0,519;indragen balkong, detekterad i plan;1;0
+YV199;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;6,761;0,45;3,03;20,487;14,091;2,114;2 öppningar, 6.4 m²;1;0
+YV200;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;7,018;0,45;3,03;21,265;14,689;2,203;3 öppningar, 6.6 m²;1;0
+YV201;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;7,018;0,45;3,03;21,265;13,433;2,015;3 öppningar, 7.8 m²;1;0
+YV202;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;4,053;0,45;3,03;12,281;9,776;1,466;1 öppningar, 2.5 m²;1;0
+YV203;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;5,778;0,45;3,03;17,506;12,495;1,874;2 öppningar, 5.0 m²;1;0
+YV204;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;5,778;0,45;3,03;17,506;9,948;1,492;3 öppningar, 7.6 m²;1;0
+YV205;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;7,517;0,45;3,03;22,778;15,258;2,289;3 öppningar, 7.5 m²;1;0
+YV206;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;6,674;0,45;3,03;20,221;15,206;2,281;2 öppningar, 5.0 m²;1;0
+YV207;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;4,24;0,45;3,03;12,848;9,4;1,41;1 öppningar, 3.4 m²;1;0
+YV208;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;4,24;0,45;3,03;12,848;10,341;1,551;1 öppningar, 2.5 m²;1;0
+YV209;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;6,68;0,45;3,03;20,241;17,735;2,66;1 öppningar, 2.5 m²;1;0
+YV210;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;6,03;0,45;3,03;18,27;12,312;1,847;2 öppningar, 6.0 m²;1;0
+YV211;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;6,03;0,45;3,03;18,27;13,256;1,988;2 öppningar, 5.0 m²;1;0
+YV212;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;4,225;0,45;3,03;12,803;8,72;1,308;2 öppningar, 4.1 m²;1;0
+YV213;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;4,225;0,45;3,03;12,803;8,426;1,264;2 öppningar, 4.4 m²;1;0
+YV214;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;5,754;0,45;3,03;17,435;12,422;1,863;2 öppningar, 5.0 m²;1;0
+YV215;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;5,754;0,45;3,03;17,435;11,482;1,722;2 öppningar, 6.0 m²;1;0
+YV216;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;6,68;0,45;3,03;20,24;17,734;2,66;1 öppningar, 2.5 m²;1;0
+YV217;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;4,24;0,45;3,03;12,846;9,7;1,455;2 öppningar, 3.1 m²;1;0
+YV218;Yttervägg;Halvsandwich;Plan 14;Hus 8;34,89;4,24;0,45;3,03;12,846;7,093;1,064;2 öppningar, 5.8 m²;1;0
+IV183;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;5,257;0,2;2,76;14,508;14,508;2,902;;1;0
+IV184;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;1,822;0,2;2,76;5,028;5,028;1,006;;1;0
+IV185;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;6,326;0,2;2,76;17,46;17,46;3,492;;1;0
+IV186;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;2,319;0,2;2,76;6,401;6,401;1,28;;1;0
+IV187;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;4,702;0,2;2,76;12,976;12,976;2,595;;1;0
+IV188;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;6,126;0,2;2,76;16,908;16,908;3,382;;1;0
+IV189;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;7,932;0,2;2,76;21,893;19,793;3,959;1 dörröppningar;1;0
+IV190;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;6,327;0,24;2,76;17,462;17,462;4,191;;1;0
+IV191;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;5,503;0,2;2,76;15,189;13,089;2,618;1 dörröppningar;1;0
+IV192;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;1,766;0,2;2,76;4,874;4,874;0,975;;1;0
+IV193;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;0,999;0,2;2,76;2,758;2,758;0,552;;1;0
+IV194;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;4,279;0,2;2,76;11,81;11,81;2,362;;1;0
+IV195;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;4,279;0,2;2,76;11,81;9,71;1,942;1 dörröppningar;1;0
+IV196;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;7,311;0,2;2,76;20,179;20,179;4,036;;1;0
+IV197;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;6,012;0,2;2,76;16,592;16,592;3,318;;1;0
+IV198;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;6,012;0,2;2,76;16,592;14,492;2,898;1 dörröppningar;1;0
+IV199;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;5,834;0,2;2,76;16,101;16,101;3,22;;1;0
+IV200;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;5,831;0,2;2,76;16,093;16,093;3,219;;1;0
+IV201;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;6,023;0,2;2,76;16,623;16,623;3,325;;1;0
+IV202;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;6,023;0,2;2,76;16,623;14,523;2,905;1 dörröppningar;1;0
+IV203;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;4,23;0,2;2,76;11,675;11,675;2,335;;1;0
+IV204;Innervägg;Gråvägg 200;Plan 14;Hus 8;34,89;4,23;0,2;2,76;11,675;9,575;1,915;1 dörröppningar;1;0
+BK035;Balkong;Balkongplatta 180 (utkragande);Plan 14;Hus 8;34,71;4,5;1,59;0,18;7,153;7,153;1,288;läst ur plan;1;0
+BK036;Balkong;Balkongplatta 180 (utkragande);Plan 14;Hus 8;34,71;3,0;1,591;0,18;4,769;4,769;0,858;läst ur plan;1;0
+BK037;Balkong;Balkongplatta 180 (utkragande);Plan 14;Hus 8;34,71;3,0;1,59;0,18;4,761;4,761;0,857;läst ur plan;1;0
+BK038;Balkong;Balkongplatta 180 (utkragande);Plan 14;Hus 8;34,71;2,999;1,591;0,18;4,765;4,765;0,858;läst ur plan;1;0
+BK039;Balkong;Balkongplatta 180 (utkragande);Plan 14;Hus 8;34,71;2,999;1,59;0,18;4,762;4,762;0,857;läst ur plan;1;0
+BK040;Balkong;Balkongplatta 180 (loggia);Plan 14;Hus 8;34,71;1,86;1,78;0,18;2,875;2,875;0,518;indragen balkong, detekterad i plan;1;0
+YV219;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;6,591;0,45;3,03;19,97;14,012;2,102;2 öppningar, 6.0 m²;1;0
+YV220;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;7,071;0,45;3,03;21,425;15,467;2,32;2 öppningar, 6.0 m²;1;0
+YV221;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;6,912;0,45;3,03;20,943;18,437;2,766;1 öppningar, 2.5 m²;1;0
+YV222;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;5,543;0,45;3,03;16,795;10,837;1,626;2 öppningar, 6.0 m²;1;0
+YV223;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;7,59;0,45;3,03;22,999;15,61;2,342;3 öppningar, 7.4 m²;1;0
+YV224;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;7,59;0,45;3,03;22,999;15,969;2,395;3 öppningar, 7.0 m²;1;0
+YV225;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;4,24;0,45;3,03;12,846;10,343;1,551;1 öppningar, 2.5 m²;1;0
+YV226;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;4,24;0,45;3,03;12,846;10,34;1,551;1 öppningar, 2.5 m²;1;0
+YV227;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;6,68;0,45;3,03;20,24;13,824;2,074;2 öppningar, 6.4 m²;1;0
+YV228;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;4,825;0,45;3,03;14,619;8,248;1,237;2 öppningar, 6.4 m²;1;0
+YV229;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;4,825;0,45;3,03;14,619;12,113;1,817;1 öppningar, 2.5 m²;1;0
+YV230;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;7,266;0,45;3,03;22,016;17,011;2,552;2 öppningar, 5.0 m²;1;0
+YV231;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;7,266;0,45;3,03;22,016;17,895;2,684;2 öppningar, 4.1 m²;1;0
+YV232;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;7,266;0,45;3,03;22,016;16,395;2,459;3 öppningar, 5.6 m²;1;0
+YV233;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;4,925;0,45;3,03;14,922;12,416;1,862;1 öppningar, 2.5 m²;1;0
+YV234;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;4,925;0,45;3,03;14,922;8,506;1,276;2 öppningar, 6.4 m²;1;0
+YV235;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;6,68;0,45;3,03;20,24;13,824;2,074;2 öppningar, 6.4 m²;1;0
+YV236;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;4,24;0,45;3,03;12,846;10,34;1,551;1 öppningar, 2.5 m²;1;0
+YV237;Yttervägg;Halvsandwich;Plan 14;Hus 7;34,89;4,24;0,45;3,03;12,846;10,343;1,551;1 öppningar, 2.5 m²;1;0
+IV205;Innervägg;Gråvägg 150;Plan 14;Hus 7;34,89;2,999;0,15;2,76;8,276;8,276;1,241;;1;0
+IV206;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV207;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,085;0,2;2,76;16,796;16,796;3,359;;1;0
+IV208;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV209;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;4,153;0,2;2,76;11,462;9,362;1,872;1 dörröppningar;1;0
+IV210;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;2,76;0,22;2,76;7,618;7,618;1,676;;1;0
+IV211;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV212;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;3,399;0,2;2,76;9,382;9,382;1,876;;1;0
+IV213;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV214;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,128;0,2;2,76;16,913;16,913;3,383;;1;0
+IV215;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;2,479;0,2;2,76;6,841;6,841;1,368;;1;0
+IV216;Innervägg;Gråvägg 150;Plan 14;Hus 7;34,89;4,201;0,15;2,76;11,596;11,596;1,739;;1;0
+IV217;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;5,926;0,2;2,76;16,355;16,355;3,271;;1;0
+IV218;Innervägg;Gråvägg 150;Plan 14;Hus 7;34,89;0,902;0,15;2,76;2,489;2,489;0,373;;1;0
+IV219;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,009;0,2;2,76;16,583;16,583;3,317;;1;0
+IV220;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,009;0,2;2,76;16,583;14,483;2,897;1 dörröppningar;1;0
+IV221;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,009;0,2;2,76;16,583;14,483;2,897;1 dörröppningar;1;0
+IV222;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,02;0,2;2,76;16,615;14,515;2,903;1 dörröppningar;1;0
+IV223;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,02;0,2;2,76;16,615;14,515;2,903;1 dörröppningar;1;0
+IV224;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,02;0,2;2,76;16,615;16,615;3,323;;1;0
+IV225;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,699;0,2;2,76;18,49;14,29;2,858;2 dörröppningar;1;0
+IV226;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,373;0,2;2,76;17,588;17,588;3,518;;1;0
+IV227;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,373;0,2;2,76;17,588;15,488;3,098;1 dörröppningar;1;0
+IV228;Innervägg;Gråvägg 200;Plan 14;Hus 7;34,89;6,373;0,2;2,76;17,588;15,488;3,098;1 dörröppningar;1;0
+IV229;Innervägg;Gråvägg 250+ (kontrollera);Plan 14;Hus 7;34,89;0,974;0,33;2,76;2,687;2,687;0,887;;1;0
+IV230;Innervägg;Gråvägg 250+ (kontrollera);Plan 14;Hus 7;34,89;0,959;0,34;2,76;2,646;2,646;0,899;;1;0
+BK041;Balkong;Balkongplatta 180 (utkragande);Plan 14;Hus 7;34,71;2,4;1,59;0,18;3,816;3,816;0,687;läst ur plan;1;0
+BK042;Balkong;Balkongplatta 180 (utkragande);Plan 14;Hus 7;34,71;2,4;1,59;0,18;3,81;3,81;0,686;läst ur plan;1;0
+BK043;Balkong;Balkongplatta 180 (utkragande);Plan 14;Hus 7;34,71;2,4;1,59;0,18;3,81;3,81;0,686;läst ur plan;1;0
+BK044;Balkong;Balkongplatta 180 (utkragande);Plan 14;Hus 7;34,71;2,398;1,59;0,18;3,807;3,807;0,685;läst ur plan;1;0
+BK045;Balkong;Balkongplatta 180 (utkragande);Plan 14;Hus 7;34,71;2,4;1,59;0,18;3,81;3,81;0,686;läst ur plan;1;0
+BK046;Balkong;Balkongplatta 180 (utkragande);Plan 14;Hus 7;34,71;2,4;1,59;0,18;3,816;3,816;0,687;läst ur plan;1;0
+BK047;Balkong;Balkongplatta 180 (loggia);Plan 14;Hus 7;34,71;3,78;1,97;0,18;6,511;6,511;1,172;indragen balkong, detekterad i plan;1;0
+BK048;Balkong;Balkongplatta 180 (loggia);Plan 14;Hus 7;34,71;1,88;1,78;0,18;2,905;2,905;0,523;indragen balkong, detekterad i plan;1;0
+BK049;Balkong;Balkongplatta 180 (loggia);Plan 14;Hus 7;34,71;1,86;1,78;0,18;2,883;2,883;0,519;indragen balkong, detekterad i plan;1;0
+YV238;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;6,761;0,45;3,03;20,487;14,091;2,114;2 öppningar, 6.4 m²;1;0
+YV239;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;7,018;0,45;3,03;21,265;14,689;2,203;3 öppningar, 6.6 m²;1;0
+YV240;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;7,018;0,45;3,03;21,265;13,433;2,015;3 öppningar, 7.8 m²;1;0
+YV241;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;4,053;0,45;3,03;12,281;9,776;1,466;1 öppningar, 2.5 m²;1;0
+YV242;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;5,778;0,45;3,03;17,506;12,495;1,874;2 öppningar, 5.0 m²;1;0
+YV243;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;5,778;0,45;3,03;17,506;9,948;1,492;3 öppningar, 7.6 m²;1;0
+YV244;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;7,517;0,45;3,03;22,778;15,258;2,289;3 öppningar, 7.5 m²;1;0
+YV245;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;6,674;0,45;3,03;20,221;15,206;2,281;2 öppningar, 5.0 m²;1;0
+YV246;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;4,24;0,45;3,03;12,848;9,4;1,41;1 öppningar, 3.4 m²;1;0
+YV247;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;4,24;0,45;3,03;12,848;10,341;1,551;1 öppningar, 2.5 m²;1;0
+YV248;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;6,68;0,45;3,03;20,241;17,735;2,66;1 öppningar, 2.5 m²;1;0
+YV249;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;6,03;0,45;3,03;18,27;12,312;1,847;2 öppningar, 6.0 m²;1;0
+YV250;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;6,03;0,45;3,03;18,27;13,255;1,988;2 öppningar, 5.0 m²;1;0
+YV251;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;4,225;0,45;3,03;12,803;8,721;1,308;2 öppningar, 4.1 m²;1;0
+YV252;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;4,225;0,45;3,03;12,803;8,426;1,264;2 öppningar, 4.4 m²;1;0
+YV253;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;5,754;0,45;3,03;17,435;12,422;1,863;2 öppningar, 5.0 m²;1;0
+YV254;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;5,754;0,45;3,03;17,435;11,482;1,722;2 öppningar, 6.0 m²;1;0
+YV255;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;6,68;0,45;3,03;20,24;17,734;2,66;1 öppningar, 2.5 m²;1;0
+YV256;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;4,24;0,45;3,03;12,846;9,7;1,455;2 öppningar, 3.1 m²;1;0
+YV257;Yttervägg;Halvsandwich;Plan 15;Hus 8;37,92;4,24;0,45;3,03;12,846;7,093;1,064;2 öppningar, 5.8 m²;1;0
+IV231;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;5,257;0,2;2,76;14,508;14,508;2,902;;1;0
+IV232;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;1,822;0,2;2,76;5,028;5,028;1,006;;1;0
+IV233;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;6,326;0,2;2,76;17,46;17,46;3,492;;1;0
+IV234;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;2,319;0,2;2,76;6,401;6,401;1,28;;1;0
+IV235;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;4,702;0,2;2,76;12,976;12,976;2,595;;1;0
+IV236;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;6,127;0,2;2,76;16,91;16,91;3,382;;1;0
+IV237;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;7,932;0,2;2,76;21,893;19,793;3,959;1 dörröppningar;1;0
+IV238;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;6,327;0,24;2,76;17,462;17,462;4,191;;1;0
+IV239;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;5,503;0,2;2,76;15,189;13,089;2,618;1 dörröppningar;1;0
+IV240;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;1,766;0,2;2,76;4,874;4,874;0,975;;1;0
+IV241;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;0,999;0,2;2,76;2,758;2,758;0,552;;1;0
+IV242;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;5,764;0,2;2,76;15,907;13,807;2,761;1 dörröppningar;1;0
+IV243;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;5,764;0,2;2,76;15,907;15,907;3,181;;1;0
+IV244;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;5,799;0,2;2,76;16,005;16,005;3,201;;1;0
+IV245;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;6,012;0,2;2,76;16,592;16,592;3,318;;1;0
+IV246;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;6,012;0,2;2,76;16,592;14,492;2,898;1 dörröppningar;1;0
+IV247;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;5,834;0,2;2,76;16,101;16,101;3,22;;1;0
+IV248;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;5,831;0,2;2,76;16,093;16,093;3,219;;1;0
+IV249;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;6,023;0,2;2,76;16,623;16,623;3,325;;1;0
+IV250;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;6,023;0,2;2,76;16,623;14,523;2,905;1 dörröppningar;1;0
+IV251;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;4,23;0,2;2,76;11,675;11,675;2,335;;1;0
+IV252;Innervägg;Gråvägg 200;Plan 15;Hus 8;37,92;4,23;0,2;2,76;11,675;9,575;1,915;1 dörröppningar;1;0
+BK050;Balkong;Balkongplatta 180 (utkragande);Plan 15;Hus 8;37,74;4,5;1,59;0,18;7,153;7,153;1,288;läst ur plan;1;0
+BK051;Balkong;Balkongplatta 180 (utkragande);Plan 15;Hus 8;37,74;3,0;1,591;0,18;4,769;4,769;0,858;läst ur plan;1;0
+BK052;Balkong;Balkongplatta 180 (utkragande);Plan 15;Hus 8;37,74;3,0;1,59;0,18;4,761;4,761;0,857;läst ur plan;1;0
+BK053;Balkong;Balkongplatta 180 (utkragande);Plan 15;Hus 8;37,74;2,999;1,591;0,18;4,765;4,765;0,858;läst ur plan;1;0
+BK054;Balkong;Balkongplatta 180 (utkragande);Plan 15;Hus 8;37,74;2,999;1,59;0,18;4,762;4,762;0,857;läst ur plan;1;0
+BK055;Balkong;Balkongplatta 180 (loggia);Plan 15;Hus 8;37,74;1,86;1,78;0,18;2,875;2,875;0,518;indragen balkong, detekterad i plan;1;0
+YV258;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;6,591;0,45;3,03;19,97;14,012;2,102;2 öppningar, 6.0 m²;1;0
+YV259;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;7,071;0,45;3,03;21,425;15,467;2,32;2 öppningar, 6.0 m²;1;0
+YV260;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;6,912;0,45;3,03;20,943;18,437;2,766;1 öppningar, 2.5 m²;1;0
+YV261;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;5,543;0,45;3,03;16,795;10,837;1,626;2 öppningar, 6.0 m²;1;0
+YV262;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;4,331;0,45;3,03;13,123;10,62;1,593;1 öppningar, 2.5 m²;1;0
+YV263;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;4,331;0,45;3,03;13,123;7,807;1,171;2 öppningar, 5.3 m²;1;0
+YV264;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;6,519;0,45;3,03;19,753;13,795;2,069;2 öppningar, 6.0 m²;1;0
+YV265;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;4,24;0,45;3,03;12,846;10,343;1,551;1 öppningar, 2.5 m²;1;0
+YV266;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;4,24;0,45;3,03;12,846;10,34;1,551;1 öppningar, 2.5 m²;1;0
+YV267;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;6,68;0,45;3,03;20,24;13,824;2,074;2 öppningar, 6.4 m²;1;0
+YV268;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;4,825;0,45;3,03;14,619;8,248;1,237;2 öppningar, 6.4 m²;1;0
+YV269;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;4,825;0,45;3,03;14,619;12,113;1,817;1 öppningar, 2.5 m²;1;0
+YV270;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;7,266;0,45;3,03;22,016;17,011;2,552;2 öppningar, 5.0 m²;1;0
+YV271;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;7,266;0,45;3,03;22,016;17,895;2,684;2 öppningar, 4.1 m²;1;0
+YV272;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;7,266;0,45;3,03;22,016;16,395;2,459;3 öppningar, 5.6 m²;1;0
+YV273;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;4,925;0,45;3,03;14,922;12,416;1,862;1 öppningar, 2.5 m²;1;0
+YV274;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;4,925;0,45;3,03;14,922;8,506;1,276;2 öppningar, 6.4 m²;1;0
+YV275;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;6,68;0,45;3,03;20,24;13,824;2,074;2 öppningar, 6.4 m²;1;0
+YV276;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;4,24;0,45;3,03;12,846;10,34;1,551;1 öppningar, 2.5 m²;1;0
+YV277;Yttervägg;Halvsandwich;Plan 15;Hus 7;37,92;4,24;0,45;3,03;12,846;10,343;1,551;1 öppningar, 2.5 m²;1;0
+IV253;Innervägg;Gråvägg 150;Plan 15;Hus 7;37,92;2,999;0,15;2,76;8,276;8,276;1,241;;1;0
+IV254;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV255;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,085;0,2;2,76;16,796;16,796;3,359;;1;0
+IV256;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV257;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;1,143;0,22;2,76;3,155;3,155;0,694;;1;0
+IV258;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV259;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;4,352;0,2;2,76;12,011;12,011;2,402;;1;0
+IV260;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,126;0,2;2,76;16,907;16,907;3,381;;1;0
+IV261;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,128;0,2;2,76;16,913;16,913;3,383;;1;0
+IV262;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;3,647;0,2;2,76;10,066;10,066;2,013;;1;0
+IV263;Innervägg;Gråvägg 150;Plan 15;Hus 7;37,92;4,201;0,15;2,76;11,596;11,596;1,739;;1;0
+IV264;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;5,926;0,2;2,76;16,355;16,355;3,271;;1;0
+IV265;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;1,685;0,2;2,76;4,65;4,65;0,93;;1;0
+IV266;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,009;0,2;2,76;16,583;16,583;3,317;;1;0
+IV267;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,009;0,2;2,76;16,583;14,483;2,897;1 dörröppningar;1;0
+IV268;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,009;0,2;2,76;16,583;14,483;2,897;1 dörröppningar;1;0
+IV269;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,02;0,2;2,76;16,615;16,615;3,323;;1;0
+IV270;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,02;0,2;2,76;16,615;14,515;2,903;1 dörröppningar;1;0
+IV271;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,02;0,2;2,76;16,615;16,615;3,323;;1;0
+IV272;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,699;0,2;2,76;18,49;14,29;2,858;2 dörröppningar;1;0
+IV273;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,373;0,2;2,76;17,588;17,588;3,518;;1;0
+IV274;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,373;0,2;2,76;17,588;15,488;3,098;1 dörröppningar;1;0
+IV275;Innervägg;Gråvägg 200;Plan 15;Hus 7;37,92;6,373;0,2;2,76;17,588;15,488;3,098;1 dörröppningar;1;0
+IV276;Innervägg;Gråvägg 250+ (kontrollera);Plan 15;Hus 7;37,92;0,807;0,29;2,76;2,228;2,228;0,646;;1;0
+IV277;Innervägg;Gråvägg 250+ (kontrollera);Plan 15;Hus 7;37,92;0,974;0,33;2,76;2,687;2,687;0,887;;1;0
+IV278;Innervägg;Gråvägg 250+ (kontrollera);Plan 15;Hus 7;37,92;0,959;0,34;2,76;2,646;2,646;0,899;;1;0
+BK056;Balkong;Balkongplatta 180 (utkragande);Plan 15;Hus 7;37,74;2,4;1,59;0,18;3,816;3,816;0,687;läst ur plan;1;0
+BK057;Balkong;Balkongplatta 180 (utkragande);Plan 15;Hus 7;37,74;2,4;1,59;0,18;3,81;3,81;0,686;läst ur plan;1;0
+BK058;Balkong;Balkongplatta 180 (utkragande);Plan 15;Hus 7;37,74;2,4;1,59;0,18;3,81;3,81;0,686;läst ur plan;1;0
+BK059;Balkong;Balkongplatta 180 (utkragande);Plan 15;Hus 7;37,74;2,398;1,59;0,18;3,807;3,807;0,685;läst ur plan;1;0
+BK060;Balkong;Balkongplatta 180 (utkragande);Plan 15;Hus 7;37,74;2,4;1,59;0,18;3,81;3,81;0,686;läst ur plan;1;0
+BK061;Balkong;Balkongplatta 180 (utkragande);Plan 15;Hus 7;37,74;2,4;1,59;0,18;3,816;3,816;0,687;läst ur plan;1;0
+BK062;Balkong;Balkongplatta 180 (loggia);Plan 15;Hus 7;37,74;3,78;1,97;0,18;6,511;6,511;1,172;indragen balkong, detekterad i plan;1;0
+BK063;Balkong;Balkongplatta 180 (loggia);Plan 15;Hus 7;37,74;1,88;1,78;0,18;2,905;2,905;0,523;indragen balkong, detekterad i plan;1;0
+BK064;Balkong;Balkongplatta 180 (loggia);Plan 15;Hus 7;37,74;1,86;1,78;0,18;2,883;2,883;0,519;indragen balkong, detekterad i plan;1;0
+YV278;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;5,324;0,45;3,03;16,132;13,625;2,044;1 öppningar, 2.5 m²;1;0
+YV279;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;4,751;0,45;3,03;14,397;9,9;1,485;2 öppningar, 4.5 m²;1;0
+YV280;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;4,751;0,45;3,03;14,397;11,376;1,706;2 öppningar, 3.0 m²;1;0
+YV281;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;4,785;0,45;3,03;14,497;9,484;1,423;2 öppningar, 5.0 m²;1;0
+YV282;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;4,785;0,45;3,03;14,497;11,99;1,798;1 öppningar, 2.5 m²;1;0
+YV283;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;6,675;0,45;3,03;20,226;17,721;2,658;1 öppningar, 2.5 m²;1;0
+YV284;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;5,98;0,45;3,03;18,12;15,613;2,342;1 öppningar, 2.5 m²;1;0
+YV285;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;6,68;0,45;3,03;20,241;17,736;2,66;1 öppningar, 2.5 m²;1;0
+YV286;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;6,03;0,45;3,03;18,27;12,312;1,847;2 öppningar, 6.0 m²;1;0
+YV287;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;6,03;0,45;3,03;18,27;13,255;1,988;2 öppningar, 5.0 m²;1;0
+YV288;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;4,225;0,45;3,03;12,803;8,721;1,308;2 öppningar, 4.1 m²;1;0
+YV289;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;4,225;0,45;3,03;12,803;8,426;1,264;2 öppningar, 4.4 m²;1;0
+YV290;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;4,504;0,45;3,03;13,647;9,31;1,397;2 öppningar, 4.3 m²;1;0
+YV291;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;4,504;0,45;3,03;13,647;9,27;1,391;2 öppningar, 4.4 m²;1;0
+YV292;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;6,68;0,45;3,03;20,24;17,737;2,661;1 öppningar, 2.5 m²;1;0
+YV293;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;4,24;0,45;3,03;12,846;9,7;1,455;2 öppningar, 3.1 m²;1;0
+YV294;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;4,24;0,45;3,03;12,846;10,983;1,647;1 öppningar, 1.9 m²;1;0
+YV295;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;4,262;0,45;3,03;12,913;10,407;1,561;1 öppningar, 2.5 m²;1;0
+YV296;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;5,617;0,45;3,03;17,018;12,006;1,801;2 öppningar, 5.0 m²;1;0
+YV297;Yttervägg;Halvsandwich;Plan 16;Hus 8;40,95;5,617;0,45;3,03;17,018;10,125;1,519;2 öppningar, 6.9 m²;1;0
+IV279;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;3,008;0,2;2,76;8,301;8,301;1,66;;1;0
+IV280;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;3,825;0,2;2,76;10,556;10,556;2,111;;1;0
+IV281;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;2,421;0,2;2,76;6,682;6,682;1,336;;1;0
+IV282;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;0,929;0,2;2,76;2,563;2,563;0,513;;1;0
+IV283;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;3,399;0,2;2,76;9,382;9,382;1,876;;1;0
+IV284;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;1,097;0,2;2,76;3,027;3,027;0,605;;1;0
+IV285;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;3,626;0,2;2,76;10,007;10,007;2,001;;1;0
+IV286;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;6,127;0,2;2,76;16,912;16,912;3,382;;1;0
+IV287;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;5,438;0,2;2,76;15,008;12,908;2,582;1 dörröppningar;1;0
+IV288;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;6,327;0,24;2,76;17,462;17,462;4,191;;1;0
+IV289;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;1,122;0,2;2,76;3,096;3,096;0,619;;1;0
+IV290;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;2,357;0,2;2,76;6,504;6,504;1,301;;1;0
+IV291;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;1,766;0,2;2,76;4,874;4,874;0,975;;1;0
+IV292;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;0,999;0,2;2,76;2,758;2,758;0,552;;1;0
+IV293;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;7,096;0,2;2,76;19,585;17,485;3,497;1 dörröppningar;1;0
+IV294;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;7,096;0,2;2,76;19,585;17,485;3,497;1 dörröppningar;1;0
+IV295;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;6,122;0,2;2,76;16,896;16,896;3,379;;1;0
+IV296;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;4,648;0,2;2,76;12,828;12,828;2,566;;1;0
+IV297;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;4,648;0,2;2,76;12,828;10,728;2,146;1 dörröppningar;1;0
+IV298;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;1,76;0,2;2,76;4,857;4,857;0,971;;1;0
+IV299;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;3,431;0,2;2,76;9,469;9,469;1,894;;1;0
+IV300;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;5,796;0,2;2,76;15,996;15,996;3,199;;1;0
+IV301;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;4,773;0,2;2,76;13,174;13,174;2,635;;1;0
+IV302;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;4,773;0,2;2,76;13,174;11,074;2,215;1 dörröppningar;1;0
+IV303;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;4,397;0,2;2,76;12,137;12,137;2,427;;1;0
+IV304;Innervägg;Gråvägg 200;Plan 16;Hus 8;40,95;4,397;0,2;2,76;12,137;10,037;2,007;1 dörröppningar;1;0
+BK065;Balkong;Balkongplatta 180 (utkragande);Plan 16;Hus 8;40,77;4,5;1,59;0,18;7,112;7,112;1,28;läst ur plan;1;0
+BK066;Balkong;Balkongplatta 180 (utkragande);Plan 16;Hus 8;40,77;3,0;1,59;0,18;4,761;4,761;0,857;läst ur plan;1;0
+BK067;Balkong;Balkongplatta 180 (utkragande);Plan 16;Hus 8;40,77;2,999;1,591;0,18;4,765;4,765;0,858;läst ur plan;1;0
+BK068;Balkong;Balkongplatta 180 (utkragande);Plan 16;Hus 8;40,77;2,999;1,59;0,18;4,763;4,763;0,857;läst ur plan;1;0
+PB001;Plattbärlag;Plattbärlag 50 b=2400;Plan 10;Podium;21,05;5,304;2,4;0,05;12,73;12,73;0,636;"standard b=2.40; spann 5.3 m";1;1
+PB002;Plattbärlag;Plattbärlag 50 b=2400;Plan 10;Podium;21,05;5,304;2,4;0,05;12,73;12,73;0,636;"standard b=2.40; spann 5.3 m";1;1
+PB003;Plattbärlag;Plattbärlag 50 b=2400;Plan 10;Podium;21,05;5,304;2,4;0,05;12,73;12,73;0,636;"standard b=2.40; spann 5.3 m";1;1
+PB004;Plattbärlag;Plattbärlag 50 b=2400;Plan 10;Podium;21,05;5,304;2,4;0,05;12,73;12,73;0,636;"standard b=2.40; spann 5.3 m";1;1
+PB005;Plattbärlag;Plattbärlag 50 b=2400;Plan 10;Podium;21,05;5,304;2,4;0,05;12,73;12,73;0,636;"standard b=2.40; spann 5.3 m";1;1
+PB006;Plattbärlag;Plattbärlag 50 b=2400;Plan 10;Podium;21,05;5,304;2,4;0,05;12,685;12,685;0,634;"standard b=2.40; spann 5.3 m";1;1
+PB007;Plattbärlag;Plattbärlag 50 b=2400;Plan 10;Podium;21,05;5,005;2,4;0,05;9,132;9,132;0,457;"standard b=2.40; spann 5.0 m";1;1
+PB008;Plattbärlag;Plattbärlag 50 passbit;Plan 10;Podium;21,05;2,605;2,288;0,05;3,342;3,342;0,167;"passbit b=2.29; spann 2.6 m";1;1
+BJ001;Pågjutning;Pågjutning 350;Plan 10;Podium;21,1;0,0;0,0;0,35;95,774;95,774;33,521;"nettoarea innanför ytterväggar; PB";1;0
+PB009;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;4,328;2,4;0,05;6,464;6,464;0,323;"standard b=2.40; spann 4.3 m";1;1
+PB010;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,552;2,4;0,05;11,856;11,856;0,593;"standard b=2.40; spann 5.6 m";1;1
+PB011;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;6,784;2,4;0,05;14,822;14,822;0,741;"standard b=2.40; spann 6.8 m";1;1
+PB012;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;0,979;0,979;0,05;0,936;0,936;0,047;"passbit b=0.98; spann 1.0 m";1;1
+PB013;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;7,481;2,4;0,05;17,838;17,838;0,892;"standard b=2.40; spann 7.5 m";1;1
+PB014;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;7,481;2,4;0,05;17,815;17,815;0,891;"standard b=2.40; spann 7.5 m";1;1
+PB015;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,881;2,4;0,05;13,993;13,993;0,7;"standard b=2.40; spann 5.9 m";1;1
+PB016;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;5,781;0,651;0,05;3,761;3,761;0,188;"passbit b=0.65; spann 5.8 m";1;1
+PB017;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;3,374;2,4;0,05;5,35;5,35;0,267;"standard b=2.40; spann 3.4 m";1;1
+PB018;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;4,1;2,4;0,05;8,352;8,352;0,418;"standard b=2.40; spann 4.1 m";1;1
+PB019;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,961;2,4;0,05;14,306;14,306;0,715;"standard b=2.40; spann 6.0 m";1;1
+PB020;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,961;2,4;0,05;14,306;14,306;0,715;"standard b=2.40; spann 6.0 m";1;1
+PB021;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,961;2,4;0,05;14,306;14,306;0,715;"standard b=2.40; spann 6.0 m";1;1
+PB022;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;5,961;0,48;0,05;2,859;2,859;0,143;"passbit b=0.48; spann 6.0 m";1;1
+PB023;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB024;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB025;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,881;2,4;0,05;14,107;14,107;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB026;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,881;2,4;0,05;14,038;14,038;0,702;"standard b=2.40; spann 5.9 m";1;1
+PB027;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;5,881;2,199;0,05;12,929;12,929;0,646;"passbit b=2.20; spann 5.9 m";1;1
+PB028;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,881;2,4;0,05;14,11;14,11;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB029;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,881;2,4;0,05;14,03;14,03;0,701;"standard b=2.40; spann 5.9 m";1;1
+PB030;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB031;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;7,686;2,4;0,05;16,44;16,44;0,822;"standard b=2.40; spann 7.7 m";1;1
+PB032;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;4,481;0,971;0,05;4,335;4,335;0,217;"passbit b=0.97; spann 4.5 m";1;1
+PB033;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;1,005;0,895;0,05;0,991;0,991;0,05;"passbit b=0.90; spann 1.0 m";1;1
+PB034;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,88;2,399;0,05;13,808;13,808;0,69;"standard b=2.40; spann 5.9 m";1;1
+PB035;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,877;2,4;0,05;14,022;14,022;0,701;"standard b=2.40; spann 5.9 m";1;1
+PB036;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,88;2,4;0,05;14,111;14,111;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB037;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,811;2,4;0,05;13,789;13,789;0,689;"standard b=2.40; spann 5.8 m";1;1
+PB038;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;7,68;2,4;0,05;14,674;14,674;0,734;"standard b=2.40; spann 7.7 m";1;1
+PB039;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,881;2,4;0,05;13,729;13,729;0,686;"standard b=2.40; spann 5.9 m";1;1
+PB040;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;13,961;2,4;0,05;33,479;33,479;1,674;"standard b=2.40; spann 14.0 m";1;1
+PB041;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;13,96;2,4;0,05;28,892;28,892;1,445;"standard b=2.40; spann 14.0 m";1;1
+PB042;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;7,68;2,4;0,05;18,431;18,431;0,922;"standard b=2.40; spann 7.7 m";1;1
+PB043;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;7,68;1,244;0,05;8,341;8,341;0,417;"passbit b=1.24; spann 7.7 m";1;1
+PB044;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,879;2,4;0,05;14,104;14,104;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB045;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,879;2,4;0,05;14,11;14,11;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB046;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 8;28,56;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB047;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 8;28,56;5,879;1,902;0,05;11,183;11,183;0,559;"passbit b=1.90; spann 5.9 m";1;1
+BJ002;Pågjutning;Pågjutning 220;Plan 12;Hus 8;28,61;0,0;0,0;0,22;568,387;568,387;125,045;"nettoarea innanför ytterväggar; PB";1;0
+PB048;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;1,875;1,875;0,05;2,742;2,742;0,137;"passbit b=1.87; spann 1.9 m";1;1
+PB049;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;1,875;1,875;0,05;3,811;3,811;0,191;"passbit b=1.87; spann 1.9 m";1;1
+PB050;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;7,68;2,4;0,05;16,147;16,147;0,807;"standard b=2.40; spann 7.7 m";1;1
+PB051;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;7,68;2,4;0,05;16,434;16,434;0,822;"standard b=2.40; spann 7.7 m";1;1
+PB052;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;7,68;2,4;0,05;17,733;17,733;0,887;"standard b=2.40; spann 7.7 m";1;1
+PB053;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;7,68;2,4;0,05;15,018;15,018;0,751;"standard b=2.40; spann 7.7 m";1;1
+PB054;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,879;2,4;0,05;14,029;14,029;0,701;"standard b=2.40; spann 5.9 m";1;1
+PB055;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;5,879;1,806;0,05;10,617;10,617;0,531;"passbit b=1.81; spann 5.9 m";1;1
+PB056;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;1,8;1,8;0,05;4,321;4,321;0,216;"passbit b=1.80; spann 1.8 m";1;1
+PB057;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;2,001;2,001;0,05;4,19;4,19;0,209;"passbit b=2.00; spann 2.0 m";1;1
+PB058;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,88;2,4;0,05;12,613;12,613;0,631;"standard b=2.40; spann 5.9 m";1;1
+PB059;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB060;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;7,68;2,4;0,05;17,605;17,605;0,88;"standard b=2.40; spann 7.7 m";1;1
+PB061;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;7,68;1,381;0,05;8,636;8,636;0,432;"passbit b=1.38; spann 7.7 m";1;1
+PB062;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB063;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,88;2,4;0,05;14,035;14,035;0,702;"standard b=2.40; spann 5.9 m";1;1
+PB064;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,88;2,4;0,05;14,105;14,105;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB065;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;5,88;1,849;0,05;10,873;10,873;0,544;"passbit b=1.85; spann 5.9 m";1;1
+PB066;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;6,162;2,4;0,05;14,484;14,484;0,724;"standard b=2.40; spann 6.2 m";1;1
+PB067;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,961;2,4;0,05;13,717;13,717;0,686;"standard b=2.40; spann 6.0 m";1;1
+PB068;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,918;2,4;0,05;14,107;14,107;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB069;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;5,838;0,48;0,05;2,718;2,718;0,136;"passbit b=0.48; spann 5.8 m";1;1
+PB070;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,879;2,4;0,05;13,929;13,929;0,696;"standard b=2.40; spann 5.9 m";1;1
+PB071;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,879;2,4;0,05;13,634;13,634;0,682;"standard b=2.40; spann 5.9 m";1;1
+PB072;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;5,879;1,699;0,05;9,989;9,989;0,499;"passbit b=1.70; spann 5.9 m";1;1
+PB073;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,879;2,4;0,05;14,034;14,034;0,702;"standard b=2.40; spann 5.9 m";1;1
+PB074;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,878;2,4;0,05;13,879;13,879;0,694;"standard b=2.40; spann 5.9 m";1;1
+PB075;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;3,363;1,619;0,05;5,255;5,255;0,263;"passbit b=1.62; spann 3.4 m";1;1
+PB076;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;1,599;1,599;0,05;2,696;2,696;0,135;"passbit b=1.60; spann 1.6 m";1;1
+PB077;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;1,652;1,652;0,05;2,759;2,759;0,138;"passbit b=1.65; spann 1.7 m";1;1
+PB078;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,773;2,4;0,05;6,248;6,248;0,312;"standard b=2.40; spann 5.8 m";1;1
+PB079;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,88;2,4;0,05;14,107;14,107;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB080;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB081;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB082;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;5,88;0,565;0,05;3,324;3,324;0,166;"passbit b=0.57; spann 5.9 m";1;1
+PB083;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,918;2,4;0,05;13,954;13,954;0,698;"standard b=2.40; spann 5.9 m";1;1
+PB084;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,72;2,4;0,05;13,727;13,727;0,686;"standard b=2.40; spann 5.7 m";1;1
+PB085;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,72;2,4;0,05;13,727;13,727;0,686;"standard b=2.40; spann 5.7 m";1;1
+PB086;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;5,72;0,48;0,05;2,665;2,665;0,133;"passbit b=0.48; spann 5.7 m";1;1
+PB087;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB088;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB089;Plattbärlag;Plattbärlag 50 b=2400;Plan 12;Hus 7;28,56;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB090;Plattbärlag;Plattbärlag 50 passbit;Plan 12;Hus 7;28,56;5,88;1,648;0,05;9,691;9,691;0,485;"passbit b=1.65; spann 5.9 m";1;1
+BJ003;Pågjutning;Pågjutning 220;Plan 12;Hus 7;28,61;0,0;0,0;0,22;553,474;553,474;121,764;"nettoarea innanför ytterväggar; PB";1;0
+PB091;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;4,329;2,4;0,05;6,464;6,464;0,323;"standard b=2.40; spann 4.3 m";1;1
+PB092;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,552;2,4;0,05;11,856;11,856;0,593;"standard b=2.40; spann 5.6 m";1;1
+PB093;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,881;2,4;0,05;14,007;14,007;0,7;"standard b=2.40; spann 5.9 m";1;1
+PB094;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB095;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB096;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,881;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB097;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;5,881;0,651;0,05;3,827;3,827;0,191;"passbit b=0.65; spann 5.9 m";1;1
+PB098;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,88;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB099;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,88;2,4;0,05;14,112;14,112;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB100;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,881;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB101;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;7,646;2,4;0,05;14,346;14,346;0,717;"standard b=2.40; spann 7.6 m";1;1
+PB102;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;4,341;2,4;0,05;9,545;9,545;0,477;"standard b=2.40; spann 4.3 m";1;1
+PB103;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;4,258;2,4;0,05;8,876;8,876;0,444;"standard b=2.40; spann 4.3 m";1;1
+PB104;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;1,813;0,708;0,05;0,653;0,653;0,033;"passbit b=0.71; spann 1.8 m";1;1
+PB105;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,961;2,4;0,05;14,306;14,306;0,715;"standard b=2.40; spann 6.0 m";1;1
+PB106;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,961;2,4;0,05;14,306;14,306;0,715;"standard b=2.40; spann 6.0 m";1;1
+PB107;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,961;2,4;0,05;14,306;14,306;0,715;"standard b=2.40; spann 6.0 m";1;1
+PB108;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;5,961;0,48;0,05;2,859;2,859;0,143;"passbit b=0.48; spann 6.0 m";1;1
+PB109;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,881;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB110;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB111;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB112;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB113;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;5,881;2,199;0,05;12,843;12,843;0,642;"passbit b=2.20; spann 5.9 m";1;1
+PB114;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,88;2,4;0,05;14,112;14,112;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB115;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,881;2,4;0,05;14,112;14,112;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB116;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,881;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB117;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;5,86;1,97;0,05;9,26;9,26;0,463;"passbit b=1.97; spann 5.9 m";1;1
+PB118;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,879;2,4;0,05;14,104;14,104;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB119;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,879;2,4;0,05;14,11;14,11;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB120;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB121;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;5,879;1,902;0,05;11,183;11,183;0,559;"passbit b=1.90; spann 5.9 m";1;1
+PB122;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,875;2,4;0,05;14,098;14,098;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB123;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,875;2,4;0,05;14,099;14,099;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB124;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,874;2,4;0,05;14,097;14,097;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB125;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;5,874;0,48;0,05;2,822;2,822;0,141;"passbit b=0.48; spann 5.9 m";1;1
+PB126;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,881;2,4;0,05;14,112;14,112;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB127;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,881;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB128;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;5,88;2,4;0,05;14,11;14,11;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB129;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 8;31,59;7,68;2,4;0,05;18,317;18,317;0,916;"standard b=2.40; spann 7.7 m";1;1
+PB130;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 8;31,59;7,68;1,86;0,05;13,069;13,069;0,653;"passbit b=1.86; spann 7.7 m";1;1
+BJ004;Pågjutning;Pågjutning 220;Plan 13;Hus 8;31,64;0,0;0,0;0,22;556,763;556,763;122,488;"nettoarea innanför ytterväggar; PB";1;0
+PB131;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;6,162;2,4;0,05;14,484;14,484;0,724;"standard b=2.40; spann 6.2 m";1;1
+PB132;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,961;2,4;0,05;13,717;13,717;0,686;"standard b=2.40; spann 6.0 m";1;1
+PB133;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,918;2,4;0,05;14,107;14,107;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB134;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,838;0,48;0,05;2,797;2,797;0,14;"passbit b=0.48; spann 5.8 m";1;1
+PB135;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB136;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB137;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,879;1,699;0,05;9,989;9,989;0,499;"passbit b=1.70; spann 5.9 m";1;1
+PB138;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB139;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB140;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB141;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,88;1,849;0,05;10,873;10,873;0,544;"passbit b=1.85; spann 5.9 m";1;1
+PB142;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;7,68;2,4;0,05;16,129;16,129;0,806;"standard b=2.40; spann 7.7 m";1;1
+PB143;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,879;2,4;0,05;13,879;13,879;0,694;"standard b=2.40; spann 5.9 m";1;1
+PB144;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,857;1,913;0,05;11,163;11,163;0,558;"passbit b=1.91; spann 5.9 m";1;1
+PB145;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;1,8;1,8;0,05;4,321;4,321;0,216;"passbit b=1.80; spann 1.8 m";1;1
+PB146;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;3,906;2,059;0,05;7,171;7,171;0,359;"passbit b=2.06; spann 3.9 m";1;1
+PB147;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,342;2,4;0,05;12,724;12,724;0,636;"standard b=2.40; spann 5.3 m";1;1
+PB148;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,261;2,4;0,05;12,528;12,528;0,626;"standard b=2.40; spann 5.3 m";1;1
+PB149;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,179;1,079;0,05;5,567;5,567;0,278;"passbit b=1.08; spann 5.2 m";1;1
+PB150;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB151;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB152;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB153;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;7,68;2,4;0,05;15,495;15,495;0,775;"standard b=2.40; spann 7.7 m";1;1
+PB154;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;7,68;2,4;0,05;18,432;18,432;0,922;"standard b=2.40; spann 7.7 m";1;1
+PB155;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;7,68;2,178;0,05;16,724;16,724;0,836;"passbit b=2.18; spann 7.7 m";1;1
+PB156;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB157;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB158;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB159;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,88;1,648;0,05;9,691;9,691;0,485;"passbit b=1.65; spann 5.9 m";1;1
+PB160;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB161;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB162;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB163;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,88;2,4;0,05;10,909;10,909;0,545;"standard b=2.40; spann 5.9 m";1;1
+PB164;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;2,87;2,4;0,05;6,855;6,855;0,343;"standard b=2.40; spann 2.9 m";1;1
+PB165;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;1,57;1,57;0,05;2,285;2,285;0,114;"passbit b=1.57; spann 1.6 m";1;1
+PB166;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,88;2,4;0,05;9,877;9,877;0,494;"standard b=2.40; spann 5.9 m";1;1
+PB167;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB168;Plattbärlag;Plattbärlag 50 b=2400;Plan 13;Hus 7;31,59;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB169;Plattbärlag;Plattbärlag 50 passbit;Plan 13;Hus 7;31,59;5,88;1,963;0,05;11,323;11,323;0,566;"passbit b=1.96; spann 5.9 m";1;1
+BJ005;Pågjutning;Pågjutning 220;Plan 13;Hus 7;31,64;0,0;0,0;0,22;553,235;553,235;121,712;"nettoarea innanför ytterväggar; PB";1;0
+PB170;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;4,329;2,4;0,05;6,464;6,464;0,323;"standard b=2.40; spann 4.3 m";1;1
+PB171;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,552;2,4;0,05;11,856;11,856;0,593;"standard b=2.40; spann 5.6 m";1;1
+PB172;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,881;2,4;0,05;14,007;14,007;0,7;"standard b=2.40; spann 5.9 m";1;1
+PB173;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB174;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB175;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,881;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB176;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;5,881;0,651;0,05;3,827;3,827;0,191;"passbit b=0.65; spann 5.9 m";1;1
+PB177;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,88;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB178;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,88;2,4;0,05;14,112;14,112;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB179;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,881;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB180;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;7,646;2,4;0,05;14,346;14,346;0,717;"standard b=2.40; spann 7.6 m";1;1
+PB181;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;4,341;2,4;0,05;9,545;9,545;0,477;"standard b=2.40; spann 4.3 m";1;1
+PB182;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;4,258;2,4;0,05;8,876;8,876;0,444;"standard b=2.40; spann 4.3 m";1;1
+PB183;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;1,813;0,708;0,05;0,653;0,653;0,033;"passbit b=0.71; spann 1.8 m";1;1
+PB184;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,961;2,4;0,05;14,306;14,306;0,715;"standard b=2.40; spann 6.0 m";1;1
+PB185;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,961;2,4;0,05;14,306;14,306;0,715;"standard b=2.40; spann 6.0 m";1;1
+PB186;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,961;2,4;0,05;14,306;14,306;0,715;"standard b=2.40; spann 6.0 m";1;1
+PB187;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;5,961;0,48;0,05;2,859;2,859;0,143;"passbit b=0.48; spann 6.0 m";1;1
+PB188;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,881;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB189;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB190;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB191;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB192;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;5,881;2,199;0,05;12,843;12,843;0,642;"passbit b=2.20; spann 5.9 m";1;1
+PB193;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,88;2,4;0,05;14,112;14,112;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB194;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,881;2,4;0,05;14,112;14,112;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB195;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,881;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB196;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;5,86;1,97;0,05;9,26;9,26;0,463;"passbit b=1.97; spann 5.9 m";1;1
+PB197;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,879;2,4;0,05;14,104;14,104;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB198;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,879;2,4;0,05;14,11;14,11;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB199;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB200;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;5,879;1,902;0,05;11,183;11,183;0,559;"passbit b=1.90; spann 5.9 m";1;1
+PB201;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,875;2,4;0,05;14,098;14,098;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB202;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,875;2,4;0,05;14,099;14,099;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB203;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,874;2,4;0,05;14,097;14,097;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB204;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;5,874;0,48;0,05;2,822;2,822;0,141;"passbit b=0.48; spann 5.9 m";1;1
+PB205;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,881;2,4;0,05;14,112;14,112;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB206;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,881;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB207;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;5,88;2,4;0,05;14,11;14,11;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB208;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 8;34,62;7,68;2,4;0,05;18,317;18,317;0,916;"standard b=2.40; spann 7.7 m";1;1
+PB209;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 8;34,62;7,68;1,86;0,05;13,069;13,069;0,653;"passbit b=1.86; spann 7.7 m";1;1
+BJ006;Pågjutning;Pågjutning 220;Plan 14;Hus 8;34,67;0,0;0,0;0,22;556,763;556,763;122,488;"nettoarea innanför ytterväggar; PB";1;0
+PB210;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;6,162;2,4;0,05;14,484;14,484;0,724;"standard b=2.40; spann 6.2 m";1;1
+PB211;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,961;2,4;0,05;13,717;13,717;0,686;"standard b=2.40; spann 6.0 m";1;1
+PB212;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,918;2,4;0,05;14,107;14,107;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB213;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,838;0,48;0,05;2,797;2,797;0,14;"passbit b=0.48; spann 5.8 m";1;1
+PB214;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB215;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB216;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,879;1,699;0,05;9,989;9,989;0,499;"passbit b=1.70; spann 5.9 m";1;1
+PB217;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB218;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB219;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB220;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,88;1,849;0,05;10,873;10,873;0,544;"passbit b=1.85; spann 5.9 m";1;1
+PB221;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;7,68;2,4;0,05;16,129;16,129;0,806;"standard b=2.40; spann 7.7 m";1;1
+PB222;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,879;2,4;0,05;13,879;13,879;0,694;"standard b=2.40; spann 5.9 m";1;1
+PB223;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,857;1,913;0,05;11,163;11,163;0,558;"passbit b=1.91; spann 5.9 m";1;1
+PB224;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;1,8;1,8;0,05;4,321;4,321;0,216;"passbit b=1.80; spann 1.8 m";1;1
+PB225;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;3,906;2,059;0,05;7,171;7,171;0,359;"passbit b=2.06; spann 3.9 m";1;1
+PB226;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,342;2,4;0,05;12,724;12,724;0,636;"standard b=2.40; spann 5.3 m";1;1
+PB227;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,261;2,4;0,05;12,528;12,528;0,626;"standard b=2.40; spann 5.3 m";1;1
+PB228;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,179;1,079;0,05;5,567;5,567;0,278;"passbit b=1.08; spann 5.2 m";1;1
+PB229;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB230;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB231;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB232;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;7,68;2,4;0,05;15,495;15,495;0,775;"standard b=2.40; spann 7.7 m";1;1
+PB233;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;7,68;2,4;0,05;18,432;18,432;0,922;"standard b=2.40; spann 7.7 m";1;1
+PB234;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;7,68;2,178;0,05;16,724;16,724;0,836;"passbit b=2.18; spann 7.7 m";1;1
+PB235;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB236;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB237;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB238;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,88;1,648;0,05;9,691;9,691;0,485;"passbit b=1.65; spann 5.9 m";1;1
+PB239;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB240;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB241;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB242;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,88;2,4;0,05;10,909;10,909;0,545;"standard b=2.40; spann 5.9 m";1;1
+PB243;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;2,87;2,4;0,05;6,855;6,855;0,343;"standard b=2.40; spann 2.9 m";1;1
+PB244;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;1,57;1,57;0,05;2,285;2,285;0,114;"passbit b=1.57; spann 1.6 m";1;1
+PB245;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,88;2,4;0,05;9,877;9,877;0,494;"standard b=2.40; spann 5.9 m";1;1
+PB246;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB247;Plattbärlag;Plattbärlag 50 b=2400;Plan 14;Hus 7;34,62;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB248;Plattbärlag;Plattbärlag 50 passbit;Plan 14;Hus 7;34,62;5,88;1,963;0,05;11,323;11,323;0,566;"passbit b=1.96; spann 5.9 m";1;1
+BJ007;Pågjutning;Pågjutning 220;Plan 14;Hus 7;34,67;0,0;0,0;0,22;553,235;553,235;121,712;"nettoarea innanför ytterväggar; PB";1;0
+PB249;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;4,329;2,4;0,05;6,464;6,464;0,323;"standard b=2.40; spann 4.3 m";1;1
+PB250;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,552;2,4;0,05;11,856;11,856;0,593;"standard b=2.40; spann 5.6 m";1;1
+PB251;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,881;2,4;0,05;14,007;14,007;0,7;"standard b=2.40; spann 5.9 m";1;1
+PB252;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB253;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB254;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,881;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB255;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;5,881;0,651;0,05;3,827;3,827;0,191;"passbit b=0.65; spann 5.9 m";1;1
+PB256;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,88;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB257;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,88;2,4;0,05;14,112;14,112;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB258;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,881;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB259;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;7,646;2,4;0,05;14,346;14,346;0,717;"standard b=2.40; spann 7.6 m";1;1
+PB260;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;4,341;2,4;0,05;9,545;9,545;0,477;"standard b=2.40; spann 4.3 m";1;1
+PB261;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;4,258;2,4;0,05;8,876;8,876;0,444;"standard b=2.40; spann 4.3 m";1;1
+PB262;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;1,813;0,708;0,05;0,653;0,653;0,033;"passbit b=0.71; spann 1.8 m";1;1
+PB263;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,961;2,4;0,05;14,306;14,306;0,715;"standard b=2.40; spann 6.0 m";1;1
+PB264;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,961;2,4;0,05;14,306;14,306;0,715;"standard b=2.40; spann 6.0 m";1;1
+PB265;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,961;2,4;0,05;14,306;14,306;0,715;"standard b=2.40; spann 6.0 m";1;1
+PB266;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;5,961;0,48;0,05;2,859;2,859;0,143;"passbit b=0.48; spann 6.0 m";1;1
+PB267;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,881;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB268;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB269;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB270;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB271;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;5,881;2,199;0,05;12,843;12,843;0,642;"passbit b=2.20; spann 5.9 m";1;1
+PB272;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,88;2,4;0,05;14,112;14,112;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB273;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,881;2,4;0,05;14,112;14,112;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB274;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,881;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB275;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;5,86;1,97;0,05;9,26;9,26;0,463;"passbit b=1.97; spann 5.9 m";1;1
+PB276;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,879;2,4;0,05;14,104;14,104;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB277;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,879;2,4;0,05;14,11;14,11;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB278;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB279;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;5,879;1,902;0,05;11,183;11,183;0,559;"passbit b=1.90; spann 5.9 m";1;1
+PB280;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,875;2,4;0,05;14,098;14,098;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB281;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,875;2,4;0,05;14,099;14,099;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB282;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,874;2,4;0,05;14,097;14,097;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB283;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;5,874;0,48;0,05;2,822;2,822;0,141;"passbit b=0.48; spann 5.9 m";1;1
+PB284;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,881;2,4;0,05;14,112;14,112;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB285;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,881;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB286;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;5,88;2,4;0,05;14,11;14,11;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB287;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 8;37,65;7,68;2,4;0,05;18,317;18,317;0,916;"standard b=2.40; spann 7.7 m";1;1
+PB288;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 8;37,65;7,68;1,86;0,05;13,069;13,069;0,653;"passbit b=1.86; spann 7.7 m";1;1
+BJ008;Pågjutning;Pågjutning 220;Plan 15;Hus 8;37,7;0,0;0,0;0,22;556,763;556,763;122,488;"nettoarea innanför ytterväggar; PB";1;0
+PB289;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;6,162;2,4;0,05;14,484;14,484;0,724;"standard b=2.40; spann 6.2 m";1;1
+PB290;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,961;2,4;0,05;13,717;13,717;0,686;"standard b=2.40; spann 6.0 m";1;1
+PB291;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,918;2,4;0,05;14,107;14,107;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB292;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,838;0,48;0,05;2,797;2,797;0,14;"passbit b=0.48; spann 5.8 m";1;1
+PB293;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB294;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB295;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,879;1,699;0,05;9,989;9,989;0,499;"passbit b=1.70; spann 5.9 m";1;1
+PB296;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB297;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB298;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB299;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,88;1,849;0,05;10,873;10,873;0,544;"passbit b=1.85; spann 5.9 m";1;1
+PB300;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;7,68;2,4;0,05;16,129;16,129;0,806;"standard b=2.40; spann 7.7 m";1;1
+PB301;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,879;2,4;0,05;13,879;13,879;0,694;"standard b=2.40; spann 5.9 m";1;1
+PB302;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,857;1,913;0,05;11,163;11,163;0,558;"passbit b=1.91; spann 5.9 m";1;1
+PB303;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;1,8;1,8;0,05;4,321;4,321;0,216;"passbit b=1.80; spann 1.8 m";1;1
+PB304;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;3,906;2,059;0,05;7,171;7,171;0,359;"passbit b=2.06; spann 3.9 m";1;1
+PB305;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,342;2,4;0,05;12,724;12,724;0,636;"standard b=2.40; spann 5.3 m";1;1
+PB306;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,261;2,4;0,05;12,528;12,528;0,626;"standard b=2.40; spann 5.3 m";1;1
+PB307;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,179;1,079;0,05;5,567;5,567;0,278;"passbit b=1.08; spann 5.2 m";1;1
+PB308;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB309;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB310;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB311;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;7,68;2,4;0,05;15,495;15,495;0,775;"standard b=2.40; spann 7.7 m";1;1
+PB312;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;7,68;2,4;0,05;18,432;18,432;0,922;"standard b=2.40; spann 7.7 m";1;1
+PB313;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;7,68;2,178;0,05;16,724;16,724;0,836;"passbit b=2.18; spann 7.7 m";1;1
+PB314;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB315;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB316;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB317;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,88;1,648;0,05;9,691;9,691;0,485;"passbit b=1.65; spann 5.9 m";1;1
+PB318;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB319;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB320;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB321;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,88;2,4;0,05;10,909;10,909;0,545;"standard b=2.40; spann 5.9 m";1;1
+PB322;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;2,87;2,4;0,05;6,855;6,855;0,343;"standard b=2.40; spann 2.9 m";1;1
+PB323;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;1,57;1,57;0,05;2,285;2,285;0,114;"passbit b=1.57; spann 1.6 m";1;1
+PB324;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,88;2,4;0,05;9,877;9,877;0,494;"standard b=2.40; spann 5.9 m";1;1
+PB325;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB326;Plattbärlag;Plattbärlag 50 b=2400;Plan 15;Hus 7;37,65;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB327;Plattbärlag;Plattbärlag 50 passbit;Plan 15;Hus 7;37,65;5,88;1,963;0,05;11,323;11,323;0,566;"passbit b=1.96; spann 5.9 m";1;1
+BJ009;Pågjutning;Pågjutning 220;Plan 15;Hus 7;37,7;0,0;0,0;0,22;553,235;553,235;121,712;"nettoarea innanför ytterväggar; PB";1;0
+PB328;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;4,329;2,4;0,05;6,464;6,464;0,323;"standard b=2.40; spann 4.3 m";1;1
+PB329;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,552;2,4;0,05;11,856;11,856;0,593;"standard b=2.40; spann 5.6 m";1;1
+PB330;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,881;2,4;0,05;14,007;14,007;0,7;"standard b=2.40; spann 5.9 m";1;1
+PB331;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB332;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB333;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,881;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB334;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;5,881;0,651;0,05;3,827;3,827;0,191;"passbit b=0.65; spann 5.9 m";1;1
+PB335;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;7,679;2,4;0,05;17,213;17,213;0,861;"standard b=2.40; spann 7.7 m";1;1
+PB336;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;7,68;2,4;0,05;14,78;14,78;0,739;"standard b=2.40; spann 7.7 m";1;1
+PB337;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB338;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;7,646;2,4;0,05;14,437;14,437;0,722;"standard b=2.40; spann 7.6 m";1;1
+PB339;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;4,348;2,4;0,05;9,42;9,42;0,471;"standard b=2.40; spann 4.3 m";1;1
+PB340;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;4,265;2,4;0,05;9,316;9,316;0,466;"standard b=2.40; spann 4.3 m";1;1
+PB341;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;2,306;0,908;0,05;1,065;1,065;0,053;"passbit b=0.91; spann 2.3 m";1;1
+PB342;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,961;2,4;0,05;14,306;14,306;0,715;"standard b=2.40; spann 6.0 m";1;1
+PB343;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,961;2,4;0,05;14,306;14,306;0,715;"standard b=2.40; spann 6.0 m";1;1
+PB344;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,961;2,4;0,05;14,306;14,306;0,715;"standard b=2.40; spann 6.0 m";1;1
+PB345;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;5,961;0,48;0,05;2,859;2,859;0,143;"passbit b=0.48; spann 6.0 m";1;1
+PB346;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,881;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB347;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB348;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB349;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB350;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;5,881;2,199;0,05;12,843;12,843;0,642;"passbit b=2.20; spann 5.9 m";1;1
+PB351;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,881;2,4;0,05;14,112;14,112;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB352;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,881;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB353;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,88;2,4;0,05;14,11;14,11;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB354;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,881;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB355;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;5,88;1,66;0,05;9,76;9,76;0,488;"passbit b=1.66; spann 5.9 m";1;1
+PB356;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,879;2,4;0,05;14,104;14,104;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB357;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,879;2,4;0,05;14,11;14,11;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB358;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB359;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;5,879;1,902;0,05;11,183;11,183;0,559;"passbit b=1.90; spann 5.9 m";1;1
+PB360;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,88;2,4;0,05;14,112;14,112;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB361;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,881;2,4;0,05;14,112;14,112;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB362;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,881;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB363;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;5,86;1,97;0,05;9,26;9,26;0,463;"passbit b=1.97; spann 5.9 m";1;1
+PB364;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,875;2,4;0,05;14,098;14,098;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB365;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,875;2,4;0,05;14,099;14,099;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB366;Plattbärlag;Plattbärlag 50 b=2400;Plan 16;Hus 8;40,68;5,874;2,4;0,05;14,097;14,097;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB367;Plattbärlag;Plattbärlag 50 passbit;Plan 16;Hus 8;40,68;5,874;0,48;0,05;2,822;2,822;0,141;"passbit b=0.48; spann 5.9 m";1;1
+BJ010;Pågjutning;Pågjutning 220;Plan 16;Hus 8;40,73;0,0;0,0;0,22;556,523;556,523;122,435;"nettoarea innanför ytterväggar; PB";1;0
+PB368;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;4,239;2,4;0,05;10,15;10,15;0,508;"standard b=2.40; spann 4.2 m";1;1
+PB369;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;4,211;2,4;0,05;10,053;10,053;0,503;"standard b=2.40; spann 4.2 m";1;1
+PB370;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;4,167;1,131;0,05;4,607;4,607;0,23;"passbit b=1.13; spann 4.2 m";1;1
+PB371;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;1,941;1,941;0,05;4,655;4,655;0,233;"passbit b=1.94; spann 1.9 m";1;1
+PB372;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;1,94;1,688;0,05;3,274;3,274;0,164;"passbit b=1.69; spann 1.9 m";1;1
+PB373;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;2,503;2,4;0,05;3,768;3,768;0,188;"standard b=2.40; spann 2.5 m";1;1
+PB374;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;2,44;0,695;0,05;1,681;1,681;0,084;"passbit b=0.69; spann 2.4 m";1;1
+PB375;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;1,366;1,366;0,05;2,948;2,948;0,147;"passbit b=1.37; spann 1.4 m";1;1
+PB376;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;2,256;2,256;0,05;3,821;3,821;0,191;"passbit b=2.26; spann 2.3 m";1;1
+PB377;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;2,753;0,524;0,05;1,313;1,313;0,066;"passbit b=0.52; spann 2.8 m";1;1
+PB378;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;3,127;2,4;0,05;7,415;7,415;0,371;"standard b=2.40; spann 3.1 m";1;1
+PB379;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;3,127;1,04;0,05;3,161;3,161;0,158;"passbit b=1.04; spann 3.1 m";1;1
+PB380;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;5,839;2,4;0,05;13,439;13,439;0,672;"standard b=2.40; spann 5.8 m";1;1
+PB381;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;6,904;2,4;0,05;13,828;13,828;0,691;"standard b=2.40; spann 6.9 m";1;1
+PB382;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;6,363;2,4;0,05;10,851;10,851;0,543;"standard b=2.40; spann 6.4 m";1;1
+PB383;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;7,703;2,4;0,05;12,699;12,699;0,635;"standard b=2.40; spann 7.7 m";1;1
+PB384;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;7,678;2,4;0,05;16,541;16,541;0,827;"standard b=2.40; spann 7.7 m";1;1
+PB385;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;3,333;0,959;0,05;1,833;1,833;0,092;"passbit b=0.96; spann 3.3 m";1;1
+PB386;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;2,219;2,219;0,05;4,543;4,543;0,227;"passbit b=2.22; spann 2.2 m";1;1
+PB387;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;2,266;2,266;0,05;5,382;5,382;0,269;"passbit b=2.27; spann 2.3 m";1;1
+PB388;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;2,286;1,265;0,05;2,392;2,392;0,12;"passbit b=1.26; spann 2.3 m";1;1
+PB389;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;2,681;2,4;0,05;4,521;4,521;0,226;"standard b=2.40; spann 2.7 m";1;1
+PB390;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;2,511;1,813;0,05;4,474;4,474;0,224;"passbit b=1.81; spann 2.5 m";1;1
+PB391;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;2,535;2,4;0,05;4,124;4,124;0,206;"standard b=2.40; spann 2.5 m";1;1
+PB392;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;2,427;0,572;0,05;1,195;1,195;0,06;"passbit b=0.57; spann 2.4 m";1;1
+PB393;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;3,088;2,359;0,05;5,034;5,034;0,252;"standard b=2.36; spann 3.1 m";1;1
+PB394;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;1,908;0,265;0,05;0,44;0,44;0,022;"passbit b=0.27; spann 1.9 m";1;1
+PB395;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;2,2;2,2;0,05;5,278;5,278;0,264;"passbit b=2.20; spann 2.2 m";1;1
+PB396;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;2,2;2,2;0,05;5,28;5,28;0,264;"passbit b=2.20; spann 2.2 m";1;1
+PB397;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;2,201;1,333;0,05;2,868;2,868;0,143;"passbit b=1.33; spann 2.2 m";1;1
+PB398;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;2,68;2,4;0,05;4,505;4,505;0,225;"standard b=2.40; spann 2.7 m";1;1
+PB399;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;2,507;1,751;0,05;4,232;4,232;0,212;"passbit b=1.75; spann 2.5 m";1;1
+PB400;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;2,512;2,4;0,05;5,05;5,05;0,253;"standard b=2.40; spann 2.5 m";1;1
+PB401;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;3,229;2,4;0,05;5,501;5,501;0,275;"standard b=2.40; spann 3.2 m";1;1
+PB402;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;3,487;2,4;0,05;7,891;7,891;0,395;"standard b=2.40; spann 3.5 m";1;1
+PB403;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;3,297;1,033;0,05;3,32;3,32;0,166;"passbit b=1.03; spann 3.3 m";1;1
+PB404;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;3,376;2,4;0,05;7,977;7,977;0,399;"standard b=2.40; spann 3.4 m";1;1
+PB405;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;5,961;2,4;0,05;11,384;11,384;0,569;"standard b=2.40; spann 6.0 m";1;1
+PB406;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;5,958;2,4;0,05;14,219;14,219;0,711;"standard b=2.40; spann 6.0 m";1;1
+PB407;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;5,916;0,479;0,05;2,7;2,7;0,135;"passbit b=0.48; spann 5.9 m";1;1
+PB408;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;2,108;2,108;0,05;5,057;5,057;0,253;"passbit b=2.11; spann 2.1 m";1;1
+PB409;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;2,108;0,661;0,05;1,394;1,394;0,07;"passbit b=0.66; spann 2.1 m";1;1
+PB410;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;4,331;2,4;0,05;6,527;6,527;0,326;"standard b=2.40; spann 4.3 m";1;1
+PB411;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;5,569;2,4;0,05;11,885;11,885;0,594;"standard b=2.40; spann 5.6 m";1;1
+PB412;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;5,863;2,4;0,05;13,86;13,86;0,693;"standard b=2.40; spann 5.9 m";1;1
+PB413;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;5,879;2,4;0,05;14,048;14,048;0,702;"standard b=2.40; spann 5.9 m";1;1
+PB414;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;5,884;2,4;0,05;14,019;14,019;0,701;"standard b=2.40; spann 5.9 m";1;1
+PB415;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;5,871;2,4;0,05;14,037;14,037;0,702;"standard b=2.40; spann 5.9 m";1;1
+PB416;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;5,88;0,616;0,05;3,613;3,613;0,181;"passbit b=0.62; spann 5.9 m";1;1
+PB417;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;1,185;1,14;0,05;1,073;1,073;0,054;"passbit b=1.14; spann 1.2 m";1;1
+PB418;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;2,268;2,268;0,05;4,27;4,27;0,214;"passbit b=2.27; spann 2.3 m";1;1
+PB419;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;1,651;0,603;0,05;0,502;0,502;0,025;"passbit b=0.60; spann 1.7 m";1;1
+PB420;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;1,484;1,484;0,05;1,516;1,516;0,076;"passbit b=1.48; spann 1.5 m";1;1
+PB421;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;4,673;2,4;0,05;7,51;7,51;0,376;"standard b=2.40; spann 4.7 m";1;1
+PB422;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;1,37;1,19;0,05;1,644;1,644;0,082;"passbit b=1.19; spann 1.4 m";1;1
+PB423;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;3,709;2,4;0,05;7,471;7,471;0,374;"standard b=2.40; spann 3.7 m";1;1
+PB424;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;2,015;1,957;0,05;4,524;4,524;0,226;"passbit b=1.96; spann 2.0 m";1;1
+PB425;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;2,028;1,681;0,05;2,813;2,813;0,141;"passbit b=1.68; spann 2.0 m";1;1
+PB426;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;1,709;1,709;0,05;4,102;4,102;0,205;"passbit b=1.71; spann 1.7 m";1;1
+PB427;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;1,802;1,802;0,05;4,164;4,164;0,208;"passbit b=1.80; spann 1.8 m";1;1
+PB428;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;1,805;1,805;0,05;4,325;4,325;0,216;"passbit b=1.80; spann 1.8 m";1;1
+PB429;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;1,805;1,802;0,05;4,263;4,263;0,213;"passbit b=1.80; spann 1.8 m";1;1
+PB430;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;2,039;1,985;0,05;4,206;4,206;0,21;"passbit b=1.99; spann 2.0 m";1;1
+PB431;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;2,237;0,715;0,05;1,349;1,349;0,067;"passbit b=0.72; spann 2.2 m";1;1
+PB432;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;5,57;2,4;0,05;13,137;13,137;0,657;"standard b=2.40; spann 5.6 m";1;1
+PB433;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 8;25,4;5,519;2,4;0,05;10,027;10,027;0,501;"standard b=2.40; spann 5.5 m";1;1
+PB434;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;1,3;1,082;0,05;1,156;1,156;0,058;"passbit b=1.08; spann 1.3 m";1;1
+PB435;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;0,76;0,761;0,05;0,53;0,53;0,027;"passbit b=0.76; spann 0.8 m";1;1
+PB436;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;1,823;1,695;0,05;3,332;3,332;0,167;"passbit b=1.69; spann 1.8 m";1;1
+PB437;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 8;25,4;1,35;1,167;0,05;1,961;1,961;0,098;"passbit b=1.17; spann 1.4 m";1;1
+BJ011;Pågjutning;Pågjutning 350;Plan 11;Hus 8;25,45;0,0;0,0;0,35;566,393;566,393;198,238;"nettoarea innanför ytterväggar; PB";1;0
+PB438;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;4,118;2,4;0,05;9,37;9,37;0,468;"standard b=2.40; spann 4.1 m";1;1
+PB439;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;4,07;2,4;0,05;9,678;9,678;0,484;"standard b=2.40; spann 4.1 m";1;1
+PB440;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;4,018;1,329;0,05;4,628;4,628;0,231;"passbit b=1.33; spann 4.0 m";1;1
+PB441;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;1,059;1,054;0,05;0,617;0,617;0,031;"passbit b=1.05; spann 1.1 m";1;1
+PB442;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;2,611;2,4;0,05;4,743;4,743;0,237;"standard b=2.40; spann 2.6 m";1;1
+PB443;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;5,148;2,4;0,05;10,932;10,932;0,547;"standard b=2.40; spann 5.1 m";1;1
+PB444;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;5,812;2,4;0,05;12,544;12,544;0,627;"standard b=2.40; spann 5.8 m";1;1
+PB445;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;4,325;1,324;0,05;5,413;5,413;0,271;"passbit b=1.32; spann 4.3 m";1;1
+PB446;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;4,294;2,4;0,05;9,007;9,007;0,45;"standard b=2.40; spann 4.3 m";1;1
+PB447;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;4,194;2,4;0,05;8,979;8,979;0,449;"standard b=2.40; spann 4.2 m";1;1
+PB448;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;0,742;0,742;0,05;0,906;0,906;0,045;"passbit b=0.74; spann 0.7 m";1;1
+PB449;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;0,646;0,646;0,05;0,671;0,671;0,034;"passbit b=0.65; spann 0.6 m";1;1
+PB450;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;2,131;1,659;0,05;2,75;2,75;0,137;"passbit b=1.66; spann 2.1 m";1;1
+PB451;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;1,915;1,479;0,05;1,643;1,643;0,082;"passbit b=1.48; spann 1.9 m";1;1
+PB452;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;2,4;1,619;0,05;2,724;2,724;0,136;"passbit b=1.62; spann 2.4 m";1;1
+PB453;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;3,182;1,83;0,05;4,544;4,544;0,227;"passbit b=1.83; spann 3.2 m";1;1
+PB454;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;7,93;2,4;0,05;17,376;17,376;0,869;"standard b=2.40; spann 7.9 m";1;1
+PB455;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;7,93;2,4;0,05;16,776;16,776;0,839;"standard b=2.40; spann 7.9 m";1;1
+PB456;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;7,93;2,4;0,05;18,607;18,607;0,93;"standard b=2.40; spann 7.9 m";1;1
+PB457;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;7,93;2,4;0,05;15,343;15,343;0,767;"standard b=2.40; spann 7.9 m";1;1
+PB458;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;6,129;2,4;0,05;14,647;14,647;0,732;"standard b=2.40; spann 6.1 m";1;1
+PB459;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;6,128;1,446;0,05;8,303;8,303;0,415;"passbit b=1.45; spann 6.1 m";1;1
+PB460;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;5,88;2,4;0,05;13,931;13,931;0,697;"standard b=2.40; spann 5.9 m";1;1
+PB461;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;5,88;2,4;0,05;14,087;14,087;0,704;"standard b=2.40; spann 5.9 m";1;1
+PB462;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;5,879;2,4;0,05;14,018;14,018;0,701;"standard b=2.40; spann 5.9 m";1;1
+PB463;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;5,87;1,648;0,05;9,65;9,65;0,482;"passbit b=1.65; spann 5.9 m";1;1
+PB464;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;5,881;2,4;0,05;14,074;14,074;0,704;"standard b=2.40; spann 5.9 m";1;1
+PB465;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;5,881;2,4;0,05;14,056;14,056;0,703;"standard b=2.40; spann 5.9 m";1;1
+PB466;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;5,881;2,4;0,05;13,98;13,98;0,699;"standard b=2.40; spann 5.9 m";1;1
+PB467;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;5,84;1,265;0,05;7,303;7,303;0,365;"passbit b=1.27; spann 5.8 m";1;1
+PB468;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;1,7;1,7;0,05;3,935;3,935;0,197;"passbit b=1.70; spann 1.7 m";1;1
+PB469;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;1,6;1,455;0,05;2,328;2,328;0,116;"passbit b=1.46; spann 1.6 m";1;1
+PB470;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;5,523;2,4;0,05;12,815;12,815;0,641;"standard b=2.40; spann 5.5 m";1;1
+PB471;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;5,486;2,4;0,05;12,99;12,99;0,649;"standard b=2.40; spann 5.5 m";1;1
+PB472;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;5,468;1,487;0,05;7,633;7,633;0,382;"passbit b=1.49; spann 5.5 m";1;1
+PB473;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;1,694;1,694;0,05;3,971;3,971;0,199;"passbit b=1.69; spann 1.7 m";1;1
+PB474;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;1,615;0,251;0,05;0,404;0,404;0,02;"passbit b=0.25; spann 1.6 m";1;1
+PB475;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;5,772;2,4;0,05;13,707;13,707;0,685;"standard b=2.40; spann 5.8 m";1;1
+PB476;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;5,719;2,4;0,05;13,674;13,674;0,684;"standard b=2.40; spann 5.7 m";1;1
+PB477;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;5,719;2,4;0,05;13,689;13,689;0,684;"standard b=2.40; spann 5.7 m";1;1
+PB478;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;5,682;0,73;0,05;3,958;3,958;0,198;"passbit b=0.73; spann 5.7 m";1;1
+PB479;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;6,039;2,4;0,05;10,177;10,177;0,509;"standard b=2.40; spann 6.0 m";1;1
+PB480;Plattbärlag;Plattbärlag 50 b=2400;Plan 11;Hus 7;25,4;4,296;2,4;0,05;9,873;9,873;0,494;"standard b=2.40; spann 4.3 m";1;1
+PB481;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;1,508;1,478;0,05;1,892;1,892;0,095;"passbit b=1.48; spann 1.5 m";1;1
+PB482;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;4,201;1,656;0,05;6,529;6,529;0,326;"passbit b=1.66; spann 4.2 m";1;1
+PB483;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;1,681;1,681;0,05;4,005;4,005;0,2;"passbit b=1.68; spann 1.7 m";1;1
+PB484;Plattbärlag;Plattbärlag 50 passbit;Plan 11;Hus 7;25,4;1,681;1,488;0,05;2,495;2,495;0,125;"passbit b=1.49; spann 1.7 m";1;1
+BJ012;Pågjutning;Pågjutning 350;Plan 11;Hus 7;25,45;0,0;0,0;0,35;547,691;547,691;191,692;"nettoarea innanför ytterväggar; PB";1;0
+HD001;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;4,058;1,2;0,32;4,364;4,364;1,397;"standard b=1.20; spann 4.1 m";1;1
+HD002;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;3,919;1,2;0,32;3,744;3,744;1,198;"standard b=1.20; spann 3.9 m";1;1
+HD003;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;2,701;1,2;0,32;2,492;2,492;0,797;"standard b=1.20; spann 2.7 m";1;1
+HD004;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;1,452;1,2;0,32;0,994;0,994;0,318;"standard b=1.20; spann 1.5 m";1;1
+HD005;HDF;HDF 320 passbit;Plan 11;Gård;25,43;1,2;0,828;0,32;0,698;0,698;0,223;"passbit b=0.83; spann 1.2 m";1;1
+HD006;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;3,045;1,2;0,32;2,62;2,62;0,838;"standard b=1.20; spann 3.0 m";1;1
+HD007;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;4,245;1,2;0,32;3,974;3,974;1,272;"standard b=1.20; spann 4.2 m";1;1
+HD008;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;4,687;1,2;0,32;4,896;4,896;1,567;"standard b=1.20; spann 4.7 m";1;1
+HD009;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;3,929;1,2;0,32;3,729;3,729;1,193;"standard b=1.20; spann 3.9 m";1;1
+HD010;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;2,064;1,2;0,32;1,749;1,749;0,56;"standard b=1.20; spann 2.1 m";1;1
+HD011;HDF;HDF 320 passbit;Plan 11;Gård;25,43;0,93;0,93;0,32;0,647;0,647;0,207;"passbit b=0.93; spann 0.9 m";1;1
+HD012;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;1,536;1,2;0,32;1,48;1,48;0,474;"standard b=1.20; spann 1.5 m";1;1
+HD013;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;2,143;1,2;0,32;2,207;2,207;0,706;"standard b=1.20; spann 2.1 m";1;1
+HD014;HDF;HDF 320 passbit;Plan 11;Gård;25,43;2,453;0,611;0,32;1,323;1,323;0,423;"passbit b=0.61; spann 2.5 m";1;1
+HD015;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;2,066;1,2;0,32;2,161;2,161;0,691;"standard b=1.20; spann 2.1 m";1;1
+HD016;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;2,502;1,2;0,32;2,69;2,69;0,861;"standard b=1.20; spann 2.5 m";1;1
+HD017;HDF;HDF 320 passbit;Plan 11;Gård;25,43;2,775;0,889;0,32;2,195;2,195;0,702;"passbit b=0.89; spann 2.8 m";1;1
+HD018;HDF;HDF 320 passbit;Plan 11;Gård;25,43;2,391;1,086;0,32;1,433;1,433;0,459;"passbit b=1.09; spann 2.4 m";1;1
+HD019;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;4,749;1,2;0,32;4,298;4,298;1,375;"standard b=1.20; spann 4.7 m";1;1
+HD020;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;7,064;1,2;0,32;7,064;7,064;2,26;"standard b=1.20; spann 7.1 m";1;1
+HD021;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;9,457;1,2;0,32;9,93;9,93;3,178;"standard b=1.20; spann 9.5 m";1;1
+HD022;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;11,814;1,2;0,32;12,757;12,757;4,082;"standard b=1.20; spann 11.8 m";1;1
+HD023;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;14,131;1,2;0,32;15,563;15,563;4,98;"standard b=1.20; spann 14.1 m";1;1
+HD024;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;16,523;1,2;0,32;18,39;18,39;5,885;"standard b=1.20; spann 16.5 m";1;1
+HD025;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;18,892;1,2;0,32;21,241;21,241;6,797;"standard b=1.20; spann 18.9 m";1;1
+HD026;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;21,195;1,2;0,32;24,028;24,028;7,689;"standard b=1.20; spann 21.2 m";1;1
+HD027;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;21,679;1,2;0,32;25,713;25,713;8,228;"standard b=1.20; spann 21.7 m";1;1
+HD028;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;21,22;1,2;0,32;25,033;25,033;8,01;"standard b=1.20; spann 21.2 m";1;1
+HD029;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;20,615;1,2;0,32;21,079;21,079;6,745;"standard b=1.20; spann 20.6 m";1;1
+HD030;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;7,796;1,2;0,32;7,84;7,84;2,509;"standard b=1.20; spann 7.8 m";1;1
+HD031;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;8,943;1,2;0,32;10,314;10,314;3,301;"standard b=1.20; spann 8.9 m";1;1
+HD032;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;8,644;1,2;0,32;10,042;10,042;3,214;"standard b=1.20; spann 8.6 m";1;1
+HD033;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;8,14;1,2;0,32;9,386;9,386;3,003;"standard b=1.20; spann 8.1 m";1;1
+HD034;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;7,613;1,2;0,32;8,737;8,737;2,796;"standard b=1.20; spann 7.6 m";1;1
+HD035;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;6,993;1,2;0,32;8,06;8,06;2,579;"standard b=1.20; spann 7.0 m";1;1
+HD036;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;6,441;1,2;0,32;7,398;7,398;2,367;"standard b=1.20; spann 6.4 m";1;1
+HD037;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;5,884;1,2;0,32;6,695;6,695;2,142;"standard b=1.20; spann 5.9 m";1;1
+HD038;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;7,42;1,2;0,32;7,483;7,483;2,395;"standard b=1.20; spann 7.4 m";1;1
+HD039;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;9,775;1,2;0,32;10,317;10,317;3,302;"standard b=1.20; spann 9.8 m";1;1
+HD040;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;11,895;1,2;0,32;13,127;13,127;4,201;"standard b=1.20; spann 11.9 m";1;1
+HD041;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;12,286;1,2;0,32;14,509;14,509;4,643;"standard b=1.20; spann 12.3 m";1;1
+HD042;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;12,492;1,2;0,32;14,837;14,837;4,748;"standard b=1.20; spann 12.5 m";1;1
+HD043;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;12,238;1,2;0,32;14,249;14,249;4,56;"standard b=1.20; spann 12.2 m";1;1
+HD044;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;11,591;1,2;0,32;13,54;13,54;4,333;"standard b=1.20; spann 11.6 m";1;1
+HD045;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;10,976;1,2;0,32;12,761;12,761;4,083;"standard b=1.20; spann 11.0 m";1;1
+HD046;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;10,323;1,2;0,32;12,065;12,065;3,861;"standard b=1.20; spann 10.3 m";1;1
+HD047;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;9,752;1,2;0,32;9,889;9,889;3,164;"standard b=1.20; spann 9.8 m";1;1
+HD048;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;6,743;1,2;0,32;6,345;6,345;2,03;"standard b=1.20; spann 6.7 m";1;1
+HD049;HDF;HDF 320 b=1200;Plan 11;Gård;25,43;3,822;1,2;0,32;2,802;2,802;0,897;"standard b=1.20; spann 3.8 m";1;1
+BJ013;Pågjutning;Pågjutning 50;Plan 11;Gård;25,75;0,0;0,0;0,05;502,119;502,119;25,106;"nettoarea innanför ytterväggar; HDF";1;0
+PB485;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,464;2,4;0,05;7,064;7,064;0,353;"standard b=2.40; spann 5.5 m";1;1
+PB486;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,89;2,4;0,05;13,955;13,955;0,698;"standard b=2.40; spann 5.9 m";1;1
+PB487;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,897;2,4;0,05;14,134;14,134;0,707;"standard b=2.40; spann 5.9 m";1;1
+PB488;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,881;2,4;0,05;14,114;14,114;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB489;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,881;2,4;0,05;14,012;14,012;0,701;"standard b=2.40; spann 5.9 m";1;1
+PB490;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;5,781;0,825;0,05;4,766;4,766;0,238;"passbit b=0.82; spann 5.8 m";1;1
+PB491;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;3,381;2,4;0,05;8,113;8,113;0,406;"standard b=2.40; spann 3.4 m";1;1
+PB492;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;3,381;2,4;0,05;8,111;8,111;0,406;"standard b=2.40; spann 3.4 m";1;1
+PB493;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;3,38;2,4;0,05;8,111;8,111;0,406;"standard b=2.40; spann 3.4 m";1;1
+PB494;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;3,379;1,904;0,05;6,432;6,432;0,322;"passbit b=1.90; spann 3.4 m";1;1
+PB495;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;4,412;2,4;0,05;9,222;9,222;0,461;"standard b=2.40; spann 4.4 m";1;1
+PB496;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;4,412;2,4;0,05;10,444;10,444;0,522;"standard b=2.40; spann 4.4 m";1;1
+PB497;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;3,793;1,651;0,05;2,997;2,997;0,15;"passbit b=1.65; spann 3.8 m";1;1
+PB498;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;3,461;2,4;0,05;8,301;8,301;0,415;"standard b=2.40; spann 3.5 m";1;1
+PB499;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;3,461;2,4;0,05;8,211;8,211;0,411;"standard b=2.40; spann 3.5 m";1;1
+PB500;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;3,461;2,4;0,05;8,306;8,306;0,415;"standard b=2.40; spann 3.5 m";1;1
+PB501;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;3,461;0,48;0,05;1,66;1,66;0,083;"passbit b=0.48; spann 3.5 m";1;1
+PB502;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,881;2,4;0,05;14,063;14,063;0,703;"standard b=2.40; spann 5.9 m";1;1
+PB503;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,872;2,4;0,05;13,982;13,982;0,699;"standard b=2.40; spann 5.9 m";1;1
+PB504;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,881;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB505;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,881;2,4;0,05;13,016;13,016;0,651;"standard b=2.40; spann 5.9 m";1;1
+PB506;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;2,771;1,119;0,05;1,55;1,55;0,078;"passbit b=1.12; spann 2.8 m";1;1
+PB507;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,179;2,4;0,05;9,261;9,261;0,463;"standard b=2.40; spann 5.2 m";1;1
+PB508;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,179;2,4;0,05;12,43;12,43;0,622;"standard b=2.40; spann 5.2 m";1;1
+PB509;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,276;2,4;0,05;12,435;12,435;0,622;"standard b=2.40; spann 5.3 m";1;1
+PB510;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;5,272;2,169;0,05;10,561;10,561;0,528;"passbit b=2.17; spann 5.3 m";1;1
+PB511;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,876;2,4;0,05;14,006;14,006;0,7;"standard b=2.40; spann 5.9 m";1;1
+PB512;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,881;2,4;0,05;14,016;14,016;0,701;"standard b=2.40; spann 5.9 m";1;1
+PB513;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,88;2,4;0,05;14,11;14,11;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB514;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,88;2,4;0,05;14,111;14,111;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB515;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;5,879;1,66;0,05;9,762;9,762;0,488;"passbit b=1.66; spann 5.9 m";1;1
+PB516;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,18;2,4;0,05;12,432;12,432;0,622;"standard b=2.40; spann 5.2 m";1;1
+PB517;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,18;2,4;0,05;12,433;12,433;0,622;"standard b=2.40; spann 5.2 m";1;1
+PB518;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;5,18;1,077;0,05;5,574;5,574;0,279;"passbit b=1.08; spann 5.2 m";1;1
+PB519;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB520;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,88;2,4;0,05;14,034;14,034;0,702;"standard b=2.40; spann 5.9 m";1;1
+PB521;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 8;Hus 8;43,71;5,807;2,4;0,05;13,838;13,838;0,692;"standard b=2.40; spann 5.8 m";1;1
+PB522;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 8;Hus 8;43,71;5,725;1,172;0,05;6,675;6,675;0,334;"passbit b=1.17; spann 5.7 m";1;1
+BJ014;Pågjutning;Pågjutning 220;Tak Hus 8;Hus 8;43,76;0,0;0,0;0,22;448,637;448,637;98,7;"nettoarea innanför ytterväggar; PB";1;0
+PB523;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;6,162;2,4;0,05;14,484;14,484;0,724;"standard b=2.40; spann 6.2 m";1;1
+PB524;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,961;2,4;0,05;13,717;13,717;0,686;"standard b=2.40; spann 6.0 m";1;1
+PB525;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,918;2,4;0,05;14,107;14,107;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB526;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;5,838;0,48;0,05;2,797;2,797;0,14;"passbit b=0.48; spann 5.8 m";1;1
+PB527;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB528;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB529;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;5,879;1,699;0,05;9,989;9,989;0,499;"passbit b=1.70; spann 5.9 m";1;1
+PB530;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB531;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB532;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB533;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;5,88;1,849;0,05;10,873;10,873;0,544;"passbit b=1.85; spann 5.9 m";1;1
+PB534;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,68;2,4;0,05;16,129;16,129;0,806;"standard b=2.40; spann 7.7 m";1;1
+PB535;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,879;2,4;0,05;13,879;13,879;0,694;"standard b=2.40; spann 5.9 m";1;1
+PB536;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;5,857;1,913;0,05;11,163;11,163;0,558;"passbit b=1.91; spann 5.9 m";1;1
+PB537;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,88;2,4;0,05;13,895;13,895;0,695;"standard b=2.40; spann 5.9 m";1;1
+PB538;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB539;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB540;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,68;2,4;0,05;12,594;12,594;0,63;"standard b=2.40; spann 7.7 m";1;1
+PB541;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;6,13;2,4;0,05;12,804;12,804;0,64;"standard b=2.40; spann 6.1 m";1;1
+PB542;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;5,877;0,434;0,05;2,535;2,535;0,127;"passbit b=0.43; spann 5.9 m";1;1
+PB543;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,342;2,4;0,05;12,724;12,724;0,636;"standard b=2.40; spann 5.3 m";1;1
+PB544;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,261;2,4;0,05;12,528;12,528;0,626;"standard b=2.40; spann 5.3 m";1;1
+PB545;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;5,179;1,079;0,05;5,567;5,567;0,278;"passbit b=1.08; spann 5.2 m";1;1
+PB546;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB547;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB548;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,879;2,4;0,05;14,109;14,109;0,705;"standard b=2.40; spann 5.9 m";1;1
+PB549;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,68;2,4;0,05;15,087;15,087;0,754;"standard b=2.40; spann 7.7 m";1;1
+PB550;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;7,68;2,4;0,05;18,432;18,432;0,922;"standard b=2.40; spann 7.7 m";1;1
+PB551;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;7,68;2,178;0,05;16,724;16,724;0,836;"passbit b=2.18; spann 7.7 m";1;1
+PB552;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB553;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB554;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB555;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;5,88;1,648;0,05;9,691;9,691;0,485;"passbit b=1.65; spann 5.9 m";1;1
+PB556;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;1,258;1,258;0,05;2,456;2,456;0,123;"passbit b=1.26; spann 1.3 m";1;1
+PB557;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,88;2,4;0,05;9,233;9,233;0,462;"standard b=2.40; spann 5.9 m";1;1
+PB558;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB559;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB560;Plattbärlag;Plattbärlag 50 b=2400;Tak Hus 7;Hus 7;40,68;5,88;2,4;0,05;14,113;14,113;0,706;"standard b=2.40; spann 5.9 m";1;1
+PB561;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;1,727;1,727;0,05;3,869;3,869;0,193;"passbit b=1.73; spann 1.7 m";1;1
+PB562;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;1,727;1,727;0,05;2,853;2,853;0,143;"passbit b=1.73; spann 1.7 m";1;1
+PB563;Plattbärlag;Plattbärlag 50 passbit;Tak Hus 7;Hus 7;40,68;0,895;0,895;0,05;0,839;0,839;0,042;"passbit b=0.90; spann 0.9 m";1;1
+BJ015;Pågjutning;Pågjutning 220;Tak Hus 7;Hus 7;40,73;0,0;0,0;0,22;553,215;553,215;121,707;"nettoarea innanför ytterväggar; PB";1;0
+RB001;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 8;24,4;7,173;0,5;1,0;0,0;0,0;3,586;huvudbärlinje under yttervägg plan 11, spann 6.9 m;1;0
+RB002;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 8;24,4;7,173;0,5;1,0;0,0;0,0;3,586;huvudbärlinje under yttervägg plan 11, spann 6.9 m;1;0
+RB003;Balk;RB 400x800;Plan 10 (under bjälklag 11);Hus 8;24,6;2,575;0,4;0,8;0,0;0,0;0,824;huvudbärlinje under yttervägg plan 11, spann 2.3 m;1;0
+RB004;Balk;RB 400x800;Plan 10 (under bjälklag 11);Hus 8;24,6;1,251;0,4;0,8;0,0;0,0;0,4;huvudbärlinje under yttervägg plan 11, spann 1.0 m;1;0
+RB005;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 8;24,4;7,649;0,5;1,0;0,0;0,0;3,825;huvudbärlinje under yttervägg plan 11, spann 7.3 m;1;0
+RB006;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 8;24,4;5,557;0,5;1,0;0,0;0,0;2,778;huvudbärlinje under innervägg plan 11, spann 5.3 m;1;0
+RB007;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 8;24,4;5,98;0,5;1,0;0,0;0,0;2,99;huvudbärlinje under innervägg plan 11, spann 5.7 m;1;0
+RB008;Balk;RB 400x800;Plan 10 (under bjälklag 11);Hus 8;24,6;2,311;0,4;0,8;0,0;0,0;0,74;huvudbärlinje under innervägg plan 11, spann 2.0 m;1;0
+RB009;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 8;24,4;6,019;0,5;1,0;0,0;0,0;3,009;huvudbärlinje under innervägg plan 11, spann 5.7 m;1;0
+RB010;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 8;24,4;6,389;0,5;1,0;0,0;0,0;3,195;huvudbärlinje under innervägg plan 11, spann 6.1 m;1;0
+RB011;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 8;24,4;5,583;0,5;1,0;0,0;0,0;2,792;huvudbärlinje under innervägg plan 11, spann 5.3 m;1;0
+RB012;Balk;RB 400x800;Plan 10 (under bjälklag 11);Hus 8;24,6;3,446;0,4;0,8;0,0;0,0;1,103;huvudbärlinje under innervägg plan 11, spann 3.1 m;1;0
+RB013;Balk;RB 400x800;Plan 10 (under bjälklag 11);Hus 8;24,6;2,347;0,4;0,8;0,0;0,0;0,751;huvudbärlinje under innervägg plan 11, spann 2.0 m;1;0
+RB014;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 8;24,4;8,492;0,5;1,0;0,0;0,0;4,246;huvudbärlinje under innervägg plan 11, spann 8.2 m;1;0
+RB015;Balk;RB 400x800;Plan 10 (under bjälklag 11);Hus 8;24,6;2,345;0,4;0,8;0,0;0,0;0,751;huvudbärlinje under innervägg plan 11, spann 2.0 m;1;0
+RB016;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 8;24,4;5,119;0,5;1,0;0,0;0,0;2,56;huvudbärlinje under innervägg plan 11, spann 4.8 m;1;0
+RB017;Balk;RB 400x800;Plan 10 (under bjälklag 11);Hus 8;24,6;1,098;0,4;0,8;0,0;0,0;0,351;huvudbärlinje under innervägg plan 11, spann 0.8 m;1;0
+RB018;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 8;24,4;9,604;0,5;1,0;0,0;0,0;4,802;huvudbärlinje under innervägg plan 11, spann 9.3 m;1;0
+RB019;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 8;24,4;8,622;0,5;1,0;0,0;0,0;4,311;huvudbärlinje under innervägg plan 11, spann 8.3 m;1;0
+RB020;Balk;RB 400x800;Plan 10 (under bjälklag 11);Hus 7;24,6;1,273;0,4;0,8;0,0;0,0;0,407;huvudbärlinje under yttervägg plan 11, spann 1.0 m;1;0
+RB021;Balk;RB 400x800;Plan 10 (under bjälklag 11);Hus 7;24,6;1,8;0,4;0,8;0,0;0,0;0,576;huvudbärlinje under yttervägg plan 11, spann 1.5 m;1;0
+RB022;Balk;RB 400x800;Plan 10 (under bjälklag 11);Hus 7;24,6;3,801;0,4;0,8;0,0;0,0;1,216;huvudbärlinje under yttervägg plan 11, spann 3.5 m;1;0
+RB023;Balk;RB 400x800;Plan 10 (under bjälklag 11);Hus 7;24,6;1,471;0,4;0,8;0,0;0,0;0,471;huvudbärlinje under yttervägg plan 11, spann 1.2 m;1;0
+RB024;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 7;24,4;6,67;0,5;1,0;0,0;0,0;3,335;huvudbärlinje under yttervägg plan 11, spann 6.4 m;1;0
+RB025;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 7;24,4;6,67;0,5;1,0;0,0;0,0;3,335;huvudbärlinje under yttervägg plan 11, spann 6.4 m;1;0
+RB026;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 7;24,4;6,67;0,5;1,0;0,0;0,0;3,335;huvudbärlinje under yttervägg plan 11, spann 6.4 m;1;0
+RB027;Balk;RB 400x800;Plan 10 (under bjälklag 11);Hus 7;24,6;2,322;0,4;0,8;0,0;0,0;0,743;huvudbärlinje under yttervägg plan 11, spann 2.0 m;1;0
+RB028;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 7;24,4;5,804;0,5;1,0;0,0;0,0;2,902;huvudbärlinje under innervägg plan 11, spann 5.5 m;1;0
+RB029;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 7;24,4;6,176;0,5;1,0;0,0;0,0;3,088;huvudbärlinje under innervägg plan 11, spann 5.9 m;1;0
+RB030;Balk;RB 400x800;Plan 10 (under bjälklag 11);Hus 7;24,6;2,358;0,4;0,8;0,0;0,0;0,754;huvudbärlinje under innervägg plan 11, spann 2.1 m;1;0
+RB031;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 7;24,4;6,19;0,5;1,0;0,0;0,0;3,095;huvudbärlinje under innervägg plan 11, spann 5.9 m;1;0
+RB032;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 7;24,4;6,074;0,5;1,0;0,0;0,0;3,037;huvudbärlinje under innervägg plan 11, spann 5.8 m;1;0
+RB033;Balk;RB 400x800;Plan 10 (under bjälklag 11);Hus 7;24,6;1,322;0,4;0,8;0,0;0,0;0,423;huvudbärlinje under innervägg plan 11, spann 1.0 m;1;0
+RB034;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 7;24,4;9,088;0,5;1,0;0,0;0,0;4,544;huvudbärlinje under innervägg plan 11, spann 8.8 m;1;0
+RB035;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 7;24,4;9,088;0,5;1,0;0,0;0,0;4,544;huvudbärlinje under innervägg plan 11, spann 8.8 m;1;0
+RB036;Balk;RB 400x800;Plan 10 (under bjälklag 11);Hus 7;24,6;4,251;0,4;0,8;0,0;0,0;1,36;huvudbärlinje under innervägg plan 11, spann 4.0 m;1;0
+RB037;Balk;RB 500x1000;Plan 10 (under bjälklag 11);Hus 7;24,4;5,384;0,5;1,0;0,0;0,0;2,692;huvudbärlinje under innervägg plan 11, spann 5.1 m;1;0
+FB001;Balk;FB L-balk 400/700;Plan 10 (under bjälklag 11);Gård;24,7;7,578;0,4;0,7;0,0;0,0;1,591;upplag HDF vid gårdskant utan vägg under;1;0
+FB002;Balk;FB L-balk 400/700;Plan 10 (under bjälklag 11);Gård;24,7;6,293;0,4;0,7;0,0;0,0;1,322;upplag HDF vid gårdskant utan vägg under;1;0
+FB003;Balk;FB L-balk 400/700;Plan 10 (under bjälklag 11);Gård;24,7;6,332;0,4;0,7;0,0;0,0;1,33;upplag HDF vid gårdskant utan vägg under;1;0
+FB004;Balk;FB L-balk 400/700;Plan 10 (under bjälklag 11);Gård;24,7;1,808;0,4;0,7;0,0;0,0;0,38;upplag HDF vid gårdskant utan vägg under;1;0
+FB005;Balk;FB L-balk 400/700;Plan 10 (under bjälklag 11);Gård;24,7;6,133;0,4;0,7;0,0;0,0;1,288;upplag HDF vid gårdskant utan vägg under;1;0
+FB006;Balk;FB L-balk 400/700;Plan 10 (under bjälklag 11);Gård;24,7;9,087;0,4;0,7;0,0;0,0;1,908;upplag HDF vid gårdskant utan vägg under;1;0
+FB007;Balk;FB L-balk 400/700;Plan 10 (under bjälklag 11);Gård;24,7;8,69;0,4;0,7;0,0;0,0;1,825;upplag HDF vid gårdskant utan vägg under;1;0
+FB008;Balk;FB L-balk 400/700;Plan 10 (under bjälklag 11);Gård;24,7;5,352;0,4;0,7;0,0;0,0;1,124;upplag HDF vid gårdskant utan vägg under;1;0
+FB009;Balk;FB L-balk 400/700;Plan 10 (under bjälklag 11);Gård;24,7;2,011;0,4;0,7;0,0;0,0;0,422;upplag HDF vid gårdskant utan vägg under;1;0
+FB010;Balk;FB L-balk 400/700;Plan 10 (under bjälklag 11);Gård;24,7;3,4;0,4;0,7;0,0;0,0;0,714;upplag HDF vid gårdskant utan vägg under;1;0
+RP001;Pelare;RP 500x500;Plan 10;Podium;21,45;0,0;0,5;3,95;0,0;0,0;0,987;ritad i A-plan;1;0
+RP002;Pelare;RP 450x450;Plan 10;Podium;21,45;0,0;0,45;3,95;0,0;0,0;0,8;ritad i A-plan;1;0
+RP003;Pelare;RP 450x450;Plan 10;Podium;21,45;0,0;0,45;3,95;0,0;0,0;0,8;ritad i A-plan;1;0
+RP004;Pelare;RP 450x450;Plan 10;Podium;21,45;0,0;0,45;3,95;0,0;0,0;0,8;ritad i A-plan;1;0
+RP005;Pelare;RP 450x450;Plan 10;Podium;21,45;0,0;0,45;3,95;0,0;0,0;0,8;ritad i A-plan;1;0
+RP006;Pelare;RP 450x450;Plan 10;Podium;21,45;0,0;0,45;3,95;0,0;0,0;0,8;ritad i A-plan;1;0
+RP007;Pelare;RP 450x450;Plan 10;Podium;21,45;0,0;0,45;3,95;0,0;0,0;0,8;ritad i A-plan;1;0
+RP008;Pelare;RP 450x450;Plan 10;Podium;21,45;0,0;0,45;3,95;0,0;0,0;0,8;ritad i A-plan;1;0
+RP009;Pelare;RP 450x450;Plan 10;Podium;21,45;0,0;0,45;3,95;0,0;0,0;0,8;ritad i A-plan;1;0
+RP010;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände utan stöd;1;0
+RP011;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände utan stöd;1;0
+RP012;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände utan stöd;1;0
+RP013;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände utan stöd;1;0
+RP014;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände utan stöd;1;0
+RP015;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände utan stöd;1;0
+RP016;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände utan stöd;1;0
+RP017;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände utan stöd;1;0
+RP018;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände utan stöd;1;0
+RP019;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände utan stöd;1;0
+RP020;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände utan stöd;1;0
+RP021;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände utan stöd;1;0
+RP022;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände utan stöd;1;0
+RP023;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände utan stöd;1;0
+RP024;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände utan stöd;1;0
+RP025;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände utan stöd;1;0
+RP026;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände utan stöd;1;0
+RP027;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände utan stöd;1;0
+RP028;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände utan stöd;1;0
+RP029;Pelare;RP 400x400;Plan 10;Podium;21,45;0,0;0,4;3,95;0,0;0,0;0,632;tillagd: balkände utan stöd;1;0
+TP001;Pelare (trä/stål);Pelare 300x450 enl. A;Plan 10;Podium;21,45;0,0;0,301;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP002;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,302;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP003;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,3;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP004;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,3;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP005;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,3;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP006;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,3;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP007;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,301;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP008;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,301;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP009;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,3;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP010;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,301;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP011;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,301;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP012;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,3;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP013;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,3;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP014;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,298;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP015;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,298;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP016;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,3;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP017;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,3;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP018;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,298;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP019;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,298;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP020;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,298;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP021;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,298;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP022;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,298;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP023;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,298;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP024;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,298;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+TP025;Pelare (trä/stål);Pelare 300x300 enl. A;Plan 10;Podium;21,45;0,0;0,298;3,95;0,0;0,0;0,0;liten ritad pelare: trä/stål, ej betong;1;0
+SP001;Pelare (trä/stål);Stålpelare VKR150 (hörnloggia);Plan 11;Hus 8;25,8;0,0;0,15;2,76;0,0;0,0;0,0;hörn utan vägg vid loggia;1;0
+SP002;Pelare (trä/stål);Stålpelare VKR150 (hörnloggia);Plan 11;Hus 8;25,8;0,0;0,15;2,76;0,0;0,0;0,0;hörn utan vägg vid loggia;1;0
+SP003;Pelare (trä/stål);Stålpelare VKR150 (hörnloggia);Plan 11;Hus 7;25,8;0,0;0,15;2,76;0,0;0,0;0,0;hörn utan vägg vid loggia;1;0
+SP004;Pelare (trä/stål);Stålpelare VKR150 (hörnloggia);Plan 11;Hus 7;25,8;0,0;0,15;2,76;0,0;0,0;0,0;hörn utan vägg vid loggia;1;0
+SP005;Pelare (trä/stål);Stålpelare VKR150 (hörnloggia);Plan 12;Hus 8;28,83;0,0;0,15;2,76;0,0;0,0;0,0;hörn utan vägg vid loggia;1;0
+SP006;Pelare (trä/stål);Stålpelare VKR150 (hörnloggia);Plan 12;Hus 7;28,83;0,0;0,15;2,76;0,0;0,0;0,0;hörn utan vägg vid loggia;1;0
+SP007;Pelare (trä/stål);Stålpelare VKR150 (hörnloggia);Plan 12;Hus 7;28,83;0,0;0,15;2,76;0,0;0,0;0,0;hörn utan vägg vid loggia;1;0
+SP008;Pelare (trä/stål);Stålpelare VKR150 (hörnloggia);Plan 13;Hus 8;31,86;0,0;0,15;2,76;0,0;0,0;0,0;hörn utan vägg vid loggia;1;0
+SP009;Pelare (trä/stål);Stålpelare VKR150 (hörnloggia);Plan 13;Hus 7;31,86;0,0;0,15;2,76;0,0;0,0;0,0;hörn utan vägg vid loggia;1;0
+SP010;Pelare (trä/stål);Stålpelare VKR150 (hörnloggia);Plan 13;Hus 7;31,86;0,0;0,15;2,76;0,0;0,0;0,0;hörn utan vägg vid loggia;1;0
+SP011;Pelare (trä/stål);Stålpelare VKR150 (hörnloggia);Plan 14;Hus 8;34,89;0,0;0,15;2,76;0,0;0,0;0,0;hörn utan vägg vid loggia;1;0
+SP012;Pelare (trä/stål);Stålpelare VKR150 (hörnloggia);Plan 14;Hus 7;34,89;0,0;0,15;2,76;0,0;0,0;0,0;hörn utan vägg vid loggia;1;0
+SP013;Pelare (trä/stål);Stålpelare VKR150 (hörnloggia);Plan 14;Hus 7;34,89;0,0;0,15;2,76;0,0;0,0;0,0;hörn utan vägg vid loggia;1;0
+SP014;Pelare (trä/stål);Stålpelare VKR150 (hörnloggia);Plan 15;Hus 8;37,92;0,0;0,15;2,76;0,0;0,0;0,0;hörn utan vägg vid loggia;1;0
+SP015;Pelare (trä/stål);Stålpelare VKR150 (hörnloggia);Plan 15;Hus 7;37,92;0,0;0,15;2,76;0,0;0,0;0,0;hörn utan vägg vid loggia;1;0
+SP016;Pelare (trä/stål);Stålpelare VKR150 (hörnloggia);Plan 15;Hus 7;37,92;0,0;0,15;2,76;0,0;0,0;0,0;hörn utan vägg vid loggia;1;0
