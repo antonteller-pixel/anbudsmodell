@@ -1,0 +1,463 @@
+{
+ "projekt": "Bärnstenen 1 & 2 (Täby Park, Reliwe/Consto) – stomentreprenad",
+ "modell": "ifc-v1",
+ "stampel": "Anbudsmodell (A-IFC + Structor stomsystem)",
+ "underlag_dir": "/mnt/project-files",
+ "kommentar": "Anbudsmodell ur arkitektens Revit-IFC A-40-V-00 (Kaminsky arkitektur, 2026-09-25) och Structors stomsystemsritningar 2026-09-29 (Bluebeam-markeringar). Förfrågningsbrev Consto 2026-11-30.",
+ "fastighet": "Täby Park, Bärnstenen 1 & 2",
+ "byggnad": "Bärnstenen 1 & 2",
+ "hus_namn": {
+  "B1": "Bärnstenen 1",
+  "B2": "Bärnstenen 2"
+ },
+ "ifc": {
+  "fil": "A-40-V-00.ifc",
+  "cache": "/home/user/bw/ia.pkl",
+  "trapp_cache": "/home/user/bw/stairs.pkl"
+ },
+ "vaningar": [
+  [
+   "^HUS 1",
+   "B1"
+  ],
+  [
+   "^HUS 2",
+   "B2"
+  ],
+  [
+   "^TORNET",
+   "B2"
+  ],
+  [
+   "^FLÄKTRUM|^ENTRE",
+   "B2"
+  ]
+ ],
+ "hus_polygon": {
+  "B1": [
+   [
+    155270,
+    6592215
+   ],
+   [
+    155352,
+    6592215
+   ],
+   [
+    155352,
+    6592330
+   ],
+   [
+    155270,
+    6592330
+   ]
+  ]
+ },
+ "vaning_plan": {
+  "FLÄKTRUM OCH UC": 9,
+  "ENTRE TR8": 9
+ },
+ "stomsystem": [
+  {
+   "pdf": "barnstenen/underlag/Bärnstenen1 stomme 260929.pdf",
+   "hus": "B1",
+   "plan_forsta": 9,
+   "transform": {
+    "1": [
+     0.07057,
+     19.3,
+     155216.842,
+     6592286.985
+    ],
+    "2": [
+     0.07057,
+     19.3,
+     155217.912,
+     6592287.414
+    ],
+    "3": [
+     0.07057,
+     19.3,
+     155211.762,
+     6592289.281
+    ],
+    "4": [
+     0.07057,
+     19.3,
+     155217.627,
+     6592287.292
+    ],
+    "5": [
+     0.07057,
+     19.3,
+     155217.626,
+     6592287.29
+    ],
+    "6": [
+     0.07057,
+     19.3,
+     155213.11,
+     6592285.698
+    ],
+    "7": [
+     0.07057,
+     19.3,
+     155217.646,
+     6592287.298
+    ],
+    "8": [
+     0.07057,
+     19.3,
+     155217.617,
+     6592287.278
+    ],
+    "9": [
+     0.07057,
+     19.3,
+     155217.93,
+     6592286.358
+    ],
+    "10": [
+     0.07057,
+     19.3,
+     155217.916,
+     6592286.461
+    ]
+   }
+  },
+  {
+   "pdf": "barnstenen/underlag/Bärnstenen2 stomme 260929.pdf",
+   "hus": "B2",
+   "plan_forsta": 9,
+   "transform": {
+    "1": [
+     0.07057,
+     19.3,
+     155276.461,
+     6592306.731
+    ],
+    "2": [
+     0.07057,
+     19.3,
+     155275.971,
+     6592308.129
+    ],
+    "3": [
+     0.07057,
+     19.3,
+     155276.523,
+     6592306.534
+    ],
+    "4": [
+     0.07057,
+     19.3,
+     155275.971,
+     6592308.084
+    ],
+    "5": [
+     0.07057,
+     19.3,
+     155276.463,
+     6592306.74
+    ],
+    "6": [
+     0.07057,
+     19.3,
+     155276.456,
+     6592306.748
+    ],
+    "7": [
+     0.07057,
+     19.3,
+     155276.46,
+     6592306.735
+    ],
+    "8": [
+     0.07057,
+     19.3,
+     155276.465,
+     6592306.757
+    ],
+    "9": [
+     0.07057,
+     19.3,
+     155276.421,
+     6592306.724
+    ],
+    "10": [
+     0.07057,
+     19.3,
+     155276.451,
+     6592306.735
+    ],
+    "11": [
+     0.07057,
+     19.3,
+     155276.434,
+     6592306.727
+    ],
+    "12": [
+     0.07057,
+     19.3,
+     155277.493,
+     6592307.144
+    ],
+    "13": [
+     0.07057,
+     19.3,
+     155276.51,
+     6592306.846
+    ],
+    "14": [
+     0.07057,
+     19.3,
+     155276.523,
+     6592306.856
+    ]
+   }
+  }
+ ],
+ "vaggtyper": [
+  [
+   "Balk|Kantbalk|KANTSTÖD|Sarg",
+   null,
+   null
+  ],
+  [
+   "helsandwich",
+   "Yttervägg",
+   "Helsandwich"
+  ],
+  [
+   "IVB 300 \\+1[45]0",
+   "Yttervägg",
+   "Källarvägg 300"
+  ],
+  [
+   "IVB 300",
+   "Innervägg",
+   "V300"
+  ],
+  [
+   "IVB 200",
+   "Innervägg",
+   "V200"
+  ],
+  [
+   "YV 310 FLÄKTRUM",
+   "Yttervägg",
+   "Halvsandwich (fläktrum)"
+  ],
+  [
+   "UTFACKNING",
+   null,
+   null
+  ],
+  [
+   "Yttervägg (Puts|puts|Klinker|tegel)",
+   "Yttervägg",
+   "Halvsandwich"
+  ]
+ ],
+ "balktyper": [
+  [
+   "0- Balk \\d",
+   "Balk {b}x{h} (inkl bjlk 250)"
+  ],
+  [
+   "Balk garage",
+   "Balk garage {t}x{hh}"
+  ],
+  [
+   "Kantbalk",
+   "Kantbalk fasad {t}x{hh}"
+  ],
+  [
+   "Balk ovan entre",
+   "Balk ovan entré {b}x{h}"
+  ],
+  [
+   "Balk takterass",
+   "Balk takterrass {t}x{hh}"
+  ]
+ ],
+ "bjalklagstyper": [
+  [
+   "Balkongplatta",
+   "Balkong",
+   0.2
+  ],
+  [
+   "Gårdsbjälklag",
+   "HDF",
+   1.15,
+   0.38
+  ],
+  [
+   "håldäck",
+   "HDF",
+   0.32,
+   0.32
+  ],
+  [
+   "Terassbjälklag",
+   "PB",
+   0.62,
+   0.27
+  ],
+  [
+   "Bjälklag 300",
+   "PB",
+   0.3,
+   0.3
+  ],
+  [
+   "Bjälklag 350",
+   "PB",
+   0.37,
+   0.35
+  ],
+  [
+   "Bjälklag 500",
+   "Platsgjutet",
+   0.5
+  ],
+  [
+   "Bjälklag 27",
+   "PB",
+   0.27
+  ],
+  [
+   "Bjälklag 250",
+   "PB",
+   0.25
+  ],
+  [
+   "Hisstopp",
+   "RD",
+   0.2
+  ]
+ ],
+ "trapp_typer": ".",
+ "antaganden": {
+  "bjalklag_typ": "Plattbärlag 50 + pågjutning (tjocklek enligt A-modellens bjälklagstyp), HDF i garage/gård och där Structor ritat HDf",
+  "plattbarlag_bredd": 2.4,
+  "plattbarlag_max_spann": 7.8,
+  "plattbarlag_max_spann_350": 9.0,
+  "plattbarlag_max_langd": 12.0,
+  "hdf_max_spann": 14.0,
+  "hdf_passbit_min": 0.6,
+  "hdf_pagjutning": 0.05,
+  "passbit_min": 1.2,
+  "rd_zon": 0.8,
+  "rd_max_falt": 18,
+  "trapphus_min_area": 4.0,
+  "hal_min_area": 1.0,
+  "dorrhal_slut_bjalklag": 1.0,
+  "stod_z_tol": 0.35,
+  "omarkerad_innervagg_bar": true,
+  "element_max_langd_yttervagg": 9.0,
+  "element_max_langd_innervagg": 9.0,
+  "element_min_langd": 1.2,
+  "skarv_avstand_oppning": 0.3,
+  "vagg_min_langd": 0.4,
+  "betong_tjocklek": {
+   "Halvsandwich": 0.15,
+   "Halvsandwich (fläktrum)": 0.15,
+   "Helsandwich": 0.25,
+   "V200": 0.2,
+   "V300": 0.3,
+   "Källarvägg 300": 0.3
+  },
+  "flansbalk": "Flänsbalk (HSQ/RB) 500x400"
+ },
+ "armering": [
+  {
+   "kategori": "Innervägg",
+   "typ": "V200",
+   "kg_m2": 5.5,
+   "kg_lm_oppning": 2.0,
+   "kg_st": 10,
+   "anm": "centriskt nät + kantarmering + skarvjärn/lyft"
+  },
+  {
+   "kategori": "Innervägg",
+   "typ": "V300",
+   "kg_m2": 8.0,
+   "kg_lm_oppning": 2.0,
+   "kg_st": 12,
+   "anm": "garage/källare"
+  },
+  {
+   "kategori": "Yttervägg",
+   "typ": "Halvsandwich",
+   "kg_m2": 5.5,
+   "kg_lm_oppning": 2.0,
+   "kg_st": 10,
+   "anm": "bärande innerskiva"
+  },
+  {
+   "kategori": "Yttervägg",
+   "typ": "Helsandwich",
+   "kg_m2": 10.0,
+   "kg_lm_oppning": 4.0,
+   "kg_st": 8,
+   "anm": "inner + ytterskiva"
+  },
+  {
+   "kategori": "Yttervägg",
+   "typ": "Källarvägg",
+   "kg_m3": 45,
+   "anm": "jordtryck"
+  },
+  {
+   "kategori": "Plattbärlag",
+   "kg_m2": 6.0,
+   "anm": "underkant + gitterbalkar"
+  },
+  {
+   "kategori": "Pågjutning",
+   "typ": "på plattbärlag",
+   "kg_m2": 4.5,
+   "anm": "stödarmering över väggar + fördelning"
+  },
+  {
+   "kategori": "Pågjutning",
+   "typ": "på HDF",
+   "kg_m2": 2.0,
+   "anm": "nät"
+  },
+  {
+   "kategori": "HDF",
+   "kg_m2": 1.5,
+   "anm": "fogarmering/kantjärn"
+  },
+  {
+   "kategori": "RD",
+   "kg_m3": 70
+  },
+  {
+   "kategori": "Bjälklag",
+   "kg_m3": 60,
+   "anm": "igjutning/platsgjutet"
+  },
+  {
+   "kategori": "Balkong",
+   "kg_m3": 85
+  },
+  {
+   "kategori": "Balk",
+   "typ": "i plattbärlag",
+   "kg_m3": 150,
+   "anm": "armerad zon i pågjutning"
+  },
+  {
+   "kategori": "Balk",
+   "kg_m3": 130
+  },
+  {
+   "kategori": "Pelare",
+   "kg_m3": 130
+  }
+ ]
+}
